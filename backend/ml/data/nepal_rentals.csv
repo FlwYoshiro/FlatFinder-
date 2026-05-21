@@ -1,0 +1,851 @@
+id,listing_year,listing_month,city,district,latitude,longitude,distance_from_center_km,property_type,rooms,area_sqft,furnishing,condition,amenities,amenity_score,amenity_count,nearby_facilities,demand_index,availability,booking_frequency,location_popularity,monthly_rent_npr,monthly_rent_2026_npr
+NP-0001,2025,5,Biratnagar,Main Road,26.48589,87.3422,7.93,Apartment,5,795,Semi-Furnished,Excellent,wifi|parking|water|security,0.73,5,0.49,0.92,0.61,0.63,0.56,18000,24500
+NP-0002,2025,9,Lalitpur,Patan,27.60004,85.29278,7.251,House,2,1671,Fully Furnished,Average,wifi|parking|water|security,0.53,3,0.68,0.51,0.68,0.31,0.77,27500,38000
+NP-0003,2023,6,Biratnagar,Main Road,26.37791,87.31895,9.531,Flat,2,740,Fully Furnished,Good,wifi|parking|water|security,0.9,9,0.93,0.93,0.19,0.21,0.83,15500,19000
+NP-0004,2026,4,Chitwan,Sauraha,27.47437,84.37734,6.499,Villa,5,2044,Fully Furnished,Average,wifi|parking|water|security,0.71,5,0.42,0.5,0.47,0.68,0.65,24000,35000
+NP-0005,2022,1,Biratnagar,Main Road,26.46498,87.26059,1.781,House,5,966,Fully Furnished,Average,wifi|parking|water|security,0.42,8,0.86,0.65,0.16,0.78,0.9,24000,27000
+NP-0006,2025,7,Biratnagar,Main Road,26.39041,87.33528,9.361,Villa,5,3066,Semi-Furnished,Excellent,wifi|parking|water|security,0.94,5,0.58,0.59,0.32,0.43,0.5,33000,45500
+NP-0007,2025,5,Chitwan,Bharatpur,27.54504,84.33966,2.28,House,4,1446,Semi-Furnished,Average,wifi|parking|water|security,0.88,3,0.61,0.46,0.71,0.82,0.74,18000,25000
+NP-0008,2026,3,Kathmandu,Baneshwor,27.67094,85.33368,5.231,Flat,3,1009,Semi-Furnished,Excellent,wifi|parking|water|security,0.57,5,0.43,0.34,0.66,0.63,0.91,27500,40000
+NP-0009,2025,9,Kathmandu,Kalanki,27.65122,85.37109,8.679,Apartment,5,888,Semi-Furnished,Good,wifi|parking|water|security,0.9,9,0.95,0.4,0.52,0.18,0.74,27500,38000
+NP-0010,2023,12,Biratnagar,Main Road,26.52213,87.21865,9.377,House,2,1447,Fully Furnished,Good,wifi|parking|water|security,0.63,5,0.94,0.42,0.21,0.66,0.46,19500,23500
+NP-0011,2024,4,Butwal,Devinagar,27.62029,83.42281,9.212,Villa,4,1849,Unfurnished,Excellent,wifi|parking|water|security,0.36,9,0.63,0.56,0.41,0.3,0.86,19000,24500
+NP-0012,2022,2,Pokhara,Mahendrapul,28.21498,83.9292,5.559,Flat,2,688,Unfurnished,Average,wifi|parking|water|security,0.55,9,0.9,0.52,0.16,0.44,0.44,15000,17000
+NP-0013,2024,9,Biratnagar,Main Road,26.49865,87.30303,6,Apartment,4,1226,Unfurnished,Excellent,wifi|parking|water|security,0.62,8,0.87,0.52,0.55,0.35,0.88,17000,22000
+NP-0014,2026,12,Butwal,Devinagar,27.62124,83.44041,8.792,Apartment,4,762,Semi-Furnished,Good,wifi|parking|water|security,0.58,4,0.61,0.67,0.73,0.4,0.93,11500,17000
+NP-0015,2022,6,Kathmandu,Balaju,27.74923,85.4034,8.589,House,2,1193,Unfurnished,Good,wifi|parking|water|security,0.58,3,0.64,0.3,0.18,0.28,0.58,27000,30500
+NP-0016,2024,7,Bhaktapur,Suryabinayak,27.6478,85.37606,5.888,Apartment,4,1182,Fully Furnished,Average,wifi|parking|water|security,0.35,5,0.8,0.66,0.59,0.63,0.76,28500,36500
+NP-0017,2023,9,Biratnagar,Main Road,26.48075,87.29209,3.735,Villa,5,2346,Fully Furnished,Excellent,wifi|parking|water|security,0.65,7,0.62,0.59,0.65,0.7,0.58,34500,41500
+NP-0018,2020,4,Butwal,Devinagar,27.77089,83.44893,7.883,Apartment,3,704,Unfurnished,Excellent,wifi|parking|water|security,0.56,4,0.56,0.41,0.46,0.79,0.88,15000,15000
+NP-0019,2026,3,Bhaktapur,Suryabinayak,27.6276,85.43209,4.831,Apartment,5,1013,Semi-Furnished,Excellent,wifi|parking|water|security,0.53,5,0.67,0.79,0.29,0.36,0.92,28500,41500
+NP-0020,2025,1,Pokhara,Lakeside,28.25746,84.04172,7.652,House,3,1137,Fully Furnished,Average,wifi|parking|water|security,0.81,3,0.5,0.42,0.67,0.52,0.94,19500,27000
+NP-0021,2024,9,Bhaktapur,Durbar Square,27.62058,85.35036,9.626,House,4,1367,Semi-Furnished,Average,wifi|parking|water|security,0.66,5,0.94,0.56,0.79,0.52,0.94,24000,31000
+NP-0022,2026,10,Biratnagar,Main Road,26.49671,87.29674,5.507,House,3,1291,Semi-Furnished,Excellent,wifi|parking|water|security,0.44,5,0.52,0.42,0.34,0.55,0.48,16500,24000
+NP-0023,2025,4,Biratnagar,Main Road,26.51517,87.34139,9.825,House,5,1689,Fully Furnished,Good,wifi|parking|water|security,0.6,5,0.49,0.85,0.61,0.44,0.87,26500,36500
+NP-0024,2025,5,Bhaktapur,Suryabinayak,27.64568,85.50844,8.241,Apartment,2,1027,Semi-Furnished,Good,wifi|parking|water|security,0.44,3,0.82,0.66,0.82,0.48,0.59,18000,25000
+NP-0025,2024,4,Lalitpur,Jawalakhel,27.68712,85.28307,5.169,Villa,3,1898,Fully Furnished,Good,wifi|parking|water|security,0.76,6,0.86,0.58,0.27,0.49,0.68,35500,45500
+NP-0026,2021,3,Bhaktapur,Durbar Square,27.63845,85.48522,6.549,House,3,899,Unfurnished,Excellent,wifi|parking|water|security,0.42,6,0.8,0.5,0.18,0.69,0.81,24000,25500
+NP-0027,2025,7,Chitwan,Bharatpur,27.48853,84.37767,5.07,Flat,3,691,Unfurnished,Average,wifi|parking|water|security,0.67,3,0.68,0.26,0.66,0.19,0.4,9500,13000
+NP-0028,2026,6,Pokhara,Lakeside,28.1694,84.06491,8.966,Flat,3,550,Unfurnished,Good,wifi|parking|water|security,0.69,3,0.84,0.5,0.64,0.79,0.87,12000,17500
+NP-0029,2024,8,Pokhara,Mahendrapul,28.21477,84.05865,7.181,House,3,1681,Semi-Furnished,Average,wifi|parking|water|security,0.6,3,0.82,0.53,0.39,0.31,0.72,24000,31000
+NP-0030,2024,9,Butwal,Devinagar,27.68548,83.50148,5.48,Apartment,4,1364,Fully Furnished,Average,wifi|parking|water|security,0.6,8,0.56,0.26,0.42,0.31,0.54,18500,24000
+NP-0031,2026,10,Biratnagar,Main Road,26.4058,87.26069,5.309,House,3,1480,Semi-Furnished,Excellent,wifi|parking|water|security,0.87,7,0.55,0.78,0.59,0.7,0.75,18500,27000
+NP-0032,2026,9,Biratnagar,Main Road,26.4177,87.25087,4.395,Flat,2,574,Unfurnished,Excellent,wifi|parking|water|security,0.62,8,0.89,0.68,0.2,0.52,0.97,10500,15000
+NP-0033,2025,1,Lalitpur,Kupondole,27.66764,85.39545,7.036,House,3,1077,Fully Furnished,Good,wifi|parking|water|security,0.87,5,0.42,0.87,0.57,0.3,0.75,29000,39500
+NP-0034,2020,12,Lalitpur,Jawalakhel,27.59926,85.34925,7.048,House,5,1057,Semi-Furnished,Good,wifi|parking|water|security,0.61,8,0.5,0.87,0.75,0.75,0.42,38500,38500
+NP-0035,2024,12,Kathmandu,Kalanki,27.79281,85.25553,10.774,House,5,1398,Fully Furnished,Good,wifi|parking|water|security,0.92,8,0.58,0.66,0.46,0.48,0.95,44500,57500
+NP-0036,2026,7,Kathmandu,Baneshwor,27.78819,85.31712,7.923,Apartment,4,1201,Semi-Furnished,Excellent,wifi|parking|water|security,0.94,4,0.88,0.37,0.47,0.18,0.55,31000,45500
+NP-0037,2022,12,Biratnagar,Main Road,26.48306,87.27825,3.458,Villa,4,2023,Semi-Furnished,Good,wifi|parking|water|security,0.49,4,0.8,0.8,0.52,0.41,0.91,25500,29000
+NP-0038,2026,5,Bhaktapur,Suryabinayak,27.63186,85.44275,4.535,Apartment,5,850,Unfurnished,Average,wifi|parking|water|security,0.66,4,0.63,0.72,0.63,0.43,0.41,16000,23500
+NP-0039,2023,3,Biratnagar,Main Road,26.42335,87.20462,7.433,House,5,1416,Semi-Furnished,Good,wifi|parking|water|security,0.59,9,0.57,0.39,0.7,0.63,0.95,20500,25000
+NP-0040,2025,11,Kathmandu,Thamel,27.74793,85.30245,4.022,Apartment,3,1080,Semi-Furnished,Good,wifi|parking|water|security,0.92,6,0.94,0.56,0.74,0.73,0.41,24000,33000
+NP-0041,2023,11,Butwal,Devinagar,27.72035,83.40482,4.842,Flat,1,828,Semi-Furnished,Excellent,wifi|parking|water|security,0.75,9,0.45,0.8,0.71,0.71,0.51,12500,15000
+NP-0042,2021,1,Kathmandu,Balaju,27.72596,85.28836,3.641,Apartment,4,827,Semi-Furnished,Excellent,wifi|parking|water|security,0.95,3,0.89,0.52,0.42,0.42,0.96,37500,40000
+NP-0043,2026,4,Lalitpur,Kupondole,27.58968,85.3272,7.69,Flat,3,948,Unfurnished,Excellent,wifi|parking|water|security,0.51,7,0.52,0.9,0.54,0.43,0.46,23000,33500
+NP-0044,2024,4,Lalitpur,Kupondole,27.6318,85.38055,6.267,Apartment,5,1176,Fully Furnished,Average,wifi|parking|water|security,0.38,9,0.67,0.82,0.82,0.59,0.9,34000,44000
+NP-0045,2025,8,Pokhara,Lakeside,28.15262,83.98761,6.339,Flat,1,648,Unfurnished,Good,wifi|parking|water|security,0.79,8,0.47,0.47,0.69,0.54,0.97,9000,12500
+NP-0046,2024,9,Butwal,Devinagar,27.66524,83.48861,5.54,Apartment,3,644,Fully Furnished,Average,wifi|parking|water|security,0.69,6,0.62,0.72,0.79,0.47,0.97,13500,17500
+NP-0047,2022,11,Chitwan,Sauraha,27.49366,84.41173,6.908,Apartment,4,956,Unfurnished,Good,wifi|parking|water|security,0.7,3,0.45,0.89,0.47,0.78,0.64,19000,21500
+NP-0048,2026,1,Lalitpur,Jawalakhel,27.62809,85.32827,3.433,Villa,5,1846,Semi-Furnished,Average,wifi|parking|water|security,0.53,3,0.45,0.81,0.39,0.35,0.48,32000,46500
+NP-0049,2025,7,Chitwan,Sauraha,27.49423,84.33522,4.306,Flat,1,862,Unfurnished,Excellent,wifi|parking|water|security,0.48,9,0.42,0.68,0.61,0.31,0.94,11500,15500
+NP-0050,2025,7,Chitwan,Sauraha,27.50677,84.32894,3.518,Flat,3,969,Fully Furnished,Good,wifi|parking|water|security,0.73,4,0.82,0.72,0.22,0.64,0.86,18500,25500
+NP-0051,2026,3,Lalitpur,Kupondole,27.63209,85.27361,5.843,Villa,4,2178,Semi-Furnished,Excellent,wifi|parking|water|security,0.7,4,0.86,0.48,0.32,0.22,0.8,35500,52000
+NP-0052,2026,6,Biratnagar,Main Road,26.38501,87.28924,7.702,House,2,1039,Semi-Furnished,Average,wifi|parking|water|security,0.79,6,0.72,0.6,0.73,0.66,0.82,11500,17000
+NP-0053,2023,10,Kathmandu,Thamel,27.6654,85.34086,5.994,House,2,1069,Fully Furnished,Average,wifi|parking|water|security,0.36,8,0.51,0.78,0.36,0.37,0.79,29500,35500
+NP-0054,2025,10,Lalitpur,Patan,27.72394,85.32994,7.261,Villa,2,2694,Fully Furnished,Excellent,wifi|parking|water|security,0.56,4,0.55,0.57,0.84,0.56,0.48,38500,53000
+NP-0055,2026,6,Pokhara,Lakeside,28.15128,83.90982,9.859,Villa,2,1691,Semi-Furnished,Excellent,wifi|parking|water|security,0.64,9,0.68,0.59,0.66,0.55,0.89,21500,31500
+NP-0056,2026,4,Bhaktapur,Durbar Square,27.59882,85.45796,8.492,Apartment,4,1075,Unfurnished,Good,wifi|parking|water|security,0.53,4,0.42,0.51,0.68,0.28,0.62,17000,25000
+NP-0057,2025,8,Pokhara,Mahendrapul,28.28322,84.055,10.64,Apartment,5,1153,Fully Furnished,Average,wifi|parking|water|security,0.41,6,0.53,0.65,0.32,0.77,0.75,26000,35500
+NP-0058,2023,2,Pokhara,Lakeside,28.17702,83.99611,3.766,Villa,4,2092,Fully Furnished,Good,wifi|parking|water|security,0.57,9,0.66,0.26,0.26,0.28,0.9,34000,41000
+NP-0059,2025,12,Kathmandu,Thamel,27.78829,85.4007,10.93,House,5,1558,Fully Furnished,Average,wifi|parking|water|security,0.78,5,0.71,0.37,0.17,0.5,0.66,40000,55000
+NP-0060,2025,9,Bhaktapur,Suryabinayak,27.59438,85.38331,9.672,Villa,3,2318,Semi-Furnished,Excellent,wifi|parking|water|security,0.76,9,0.69,0.76,0.82,0.61,0.55,31500,43500
+NP-0061,2022,10,Lalitpur,Kupondole,27.58749,85.3178,7.958,Villa,5,2499,Unfurnished,Good,wifi|parking|water|security,0.63,9,0.79,0.6,0.48,0.78,0.71,39500,45000
+NP-0062,2024,7,Pokhara,Mahendrapul,28.27442,84.02064,7.984,Apartment,2,1004,Unfurnished,Average,wifi|parking|water|security,0.93,8,0.6,0.89,0.62,0.43,0.86,15500,20000
+NP-0063,2026,9,Bhaktapur,Durbar Square,27.70555,85.47332,5.755,Apartment,4,1208,Unfurnished,Excellent,wifi|parking|water|security,0.57,7,0.61,0.49,0.35,0.7,0.59,22000,32000
+NP-0064,2024,8,Pokhara,Lakeside,28.18847,83.9971,2.606,Villa,3,2560,Fully Furnished,Good,wifi|parking|water|security,0.53,3,0.4,0.56,0.78,0.63,0.66,33500,43000
+NP-0065,2024,9,Kathmandu,Thamel,27.67616,85.4013,8.873,Flat,2,884,Semi-Furnished,Excellent,wifi|parking|water|security,0.58,9,0.81,0.53,0.21,0.68,0.53,26000,33500
+NP-0066,2022,3,Pokhara,Lakeside,28.22512,84.00696,2.713,Apartment,4,1089,Semi-Furnished,Average,wifi|parking|water|security,0.69,9,0.6,0.94,0.35,0.65,0.59,24000,27500
+NP-0067,2022,3,Kathmandu,Baneshwor,27.75951,85.33401,4.807,Apartment,4,848,Semi-Furnished,Good,wifi|parking|water|security,0.49,5,0.92,0.77,0.17,0.45,0.58,33000,37500
+NP-0068,2025,2,Bhaktapur,Suryabinayak,27.64377,85.4369,3.107,Flat,1,555,Unfurnished,Excellent,wifi|parking|water|security,0.44,4,0.46,0.37,0.5,0.36,0.46,10500,14500
+NP-0069,2020,7,Bhaktapur,Suryabinayak,27.66861,85.4292,0.272,Villa,5,2553,Unfurnished,Average,wifi|parking|water|security,0.36,3,0.92,0.48,0.51,0.19,0.98,35000,35000
+NP-0070,2022,8,Chitwan,Sauraha,27.5391,84.37475,2.312,Villa,5,2587,Fully Furnished,Good,wifi|parking|water|security,0.6,5,0.63,0.92,0.79,0.26,0.43,42000,47500
+NP-0071,2025,5,Biratnagar,Main Road,26.42292,87.31808,5.661,House,3,1617,Unfurnished,Good,wifi|parking|water|security,0.42,6,0.47,0.93,0.69,0.42,0.54,17000,23000
+NP-0072,2026,2,Butwal,Devinagar,27.69581,83.37815,6.923,House,5,1522,Semi-Furnished,Excellent,wifi|parking|water|security,0.5,5,0.75,0.61,0.71,0.49,0.65,20000,29500
+NP-0073,2026,4,Lalitpur,Patan,27.60272,85.36608,7.45,Apartment,4,804,Semi-Furnished,Good,wifi|parking|water|security,0.87,8,0.93,0.39,0.21,0.43,0.71,21000,31000
+NP-0074,2022,10,Butwal,Devinagar,27.72561,83.3741,7.84,Apartment,2,739,Semi-Furnished,Good,wifi|parking|water|security,0.73,5,0.86,0.88,0.68,0.16,0.61,13500,15500
+NP-0075,2025,2,Chitwan,Sauraha,27.57251,84.37136,5.115,House,5,1619,Unfurnished,Excellent,wifi|parking|water|security,0.62,8,0.59,0.78,0.35,0.64,0.62,24500,33500
+NP-0076,2023,1,Bhaktapur,Suryabinayak,27.66184,85.39836,3.26,Villa,5,2671,Fully Furnished,Average,wifi|parking|water|security,0.84,3,0.83,0.58,0.57,0.64,0.52,39500,47500
+NP-0077,2026,9,Bhaktapur,Suryabinayak,27.63238,85.50674,8.711,Apartment,4,713,Semi-Furnished,Excellent,wifi|parking|water|security,0.89,9,0.81,0.77,0.83,0.59,0.55,20000,29000
+NP-0078,2022,9,Pokhara,Mahendrapul,28.18935,83.92921,5.967,House,5,1255,Semi-Furnished,Average,wifi|parking|water|security,0.45,3,0.88,0.42,0.5,0.42,0.52,27500,31000
+NP-0079,2022,3,Butwal,Devinagar,27.75497,83.49875,7.875,House,5,1296,Semi-Furnished,Excellent,wifi|parking|water|security,0.83,4,0.88,0.41,0.76,0.21,0.97,24500,28000
+NP-0080,2026,10,Kathmandu,Balaju,27.7684,85.30059,6.141,House,5,814,Semi-Furnished,Excellent,wifi|parking|water|security,0.8,9,0.69,0.73,0.18,0.81,0.57,32500,47500
+NP-0081,2026,5,Pokhara,Mahendrapul,28.13783,83.96605,8.207,Flat,3,964,Fully Furnished,Excellent,wifi|parking|water|security,0.43,6,0.47,0.34,0.66,0.32,0.71,21000,31000
+NP-0082,2021,1,Pokhara,Mahendrapul,28.28354,84.0072,8.49,Flat,2,1068,Fully Furnished,Good,wifi|parking|water|security,0.73,4,0.55,0.9,0.78,0.59,0.87,28000,30000
+NP-0083,2023,6,Kathmandu,Thamel,27.67795,85.39321,8.092,House,3,1275,Unfurnished,Excellent,wifi|parking|water|security,0.73,6,0.63,0.29,0.49,0.43,0.44,31500,38000
+NP-0084,2022,8,Kathmandu,Kalanki,27.6409,85.27098,9.962,Villa,5,2587,Unfurnished,Excellent,wifi|parking|water|security,0.42,7,0.6,0.46,0.26,0.24,0.73,48500,55000
+NP-0085,2023,1,Butwal,Devinagar,27.66538,83.45348,3.883,House,4,1463,Unfurnished,Excellent,wifi|parking|water|security,0.55,3,0.83,0.9,0.4,0.4,0.45,21500,26000
+NP-0086,2020,12,Chitwan,Sauraha,27.52476,84.31285,4.106,Villa,5,1906,Semi-Furnished,Excellent,wifi|parking|water|security,0.72,8,0.77,0.66,0.71,0.77,0.91,40000,40000
+NP-0087,2025,7,Bhaktapur,Durbar Square,27.66149,85.49371,6.382,Apartment,3,710,Fully Furnished,Good,wifi|parking|water|security,0.75,9,0.92,0.71,0.38,0.31,0.61,21500,29500
+NP-0088,2025,4,Bhaktapur,Durbar Square,27.69059,85.46964,4.487,House,4,1550,Fully Furnished,Excellent,wifi|parking|water|security,0.61,7,0.49,0.34,0.84,0.29,0.51,31000,42500
+NP-0089,2026,2,Pokhara,Mahendrapul,28.22079,83.97744,1.479,House,2,1075,Unfurnished,Good,wifi|parking|water|security,0.36,6,0.93,0.6,0.61,0.18,0.53,15000,22000
+NP-0090,2023,4,Biratnagar,Main Road,26.50937,87.34075,9.332,Villa,3,2831,Fully Furnished,Average,wifi|parking|water|security,0.92,3,0.82,0.26,0.56,0.53,0.67,24500,29500
+NP-0091,2022,8,Bhaktapur,Durbar Square,27.63558,85.49072,7.177,Flat,2,993,Semi-Furnished,Average,wifi|parking|water|security,0.37,5,0.84,0.67,0.35,0.61,0.72,20500,23500
+NP-0092,2026,3,Chitwan,Bharatpur,27.53051,84.37074,1.638,House,4,931,Semi-Furnished,Average,wifi|parking|water|security,0.46,6,0.61,0.45,0.68,0.43,0.56,14500,21500
+NP-0093,2025,4,Chitwan,Bharatpur,27.60703,84.36433,8.723,Villa,2,3071,Semi-Furnished,Average,wifi|parking|water|security,0.37,9,0.55,0.31,0.5,0.82,0.89,22000,30000
+NP-0094,2024,9,Lalitpur,Patan,27.68124,85.31699,2.608,Villa,3,1502,Semi-Furnished,Excellent,wifi|parking|water|security,0.52,3,0.47,0.58,0.58,0.68,0.68,34000,43500
+NP-0095,2024,4,Bhaktapur,Durbar Square,27.6849,85.47639,4.841,Apartment,3,1215,Fully Furnished,Good,wifi|parking|water|security,0.82,8,0.62,0.82,0.25,0.6,0.63,28000,36000
+NP-0096,2023,2,Bhaktapur,Durbar Square,27.70513,85.40169,4.697,House,5,1225,Semi-Furnished,Average,wifi|parking|water|security,0.52,7,0.6,0.92,0.31,0.73,0.42,30000,36000
+NP-0097,2022,6,Lalitpur,Jawalakhel,27.62854,85.38621,6.93,Flat,2,929,Semi-Furnished,Average,wifi|parking|water|security,0.54,7,0.74,0.6,0.47,0.18,0.74,23500,26500
+NP-0098,2025,4,Bhaktapur,Suryabinayak,27.70991,85.43752,4.393,Apartment,2,993,Unfurnished,Good,wifi|parking|water|security,0.87,4,0.88,0.8,0.16,0.65,0.73,17000,23000
+NP-0099,2023,11,Butwal,Devinagar,27.7133,83.43545,1.946,Apartment,3,862,Fully Furnished,Good,wifi|parking|water|security,0.86,3,0.64,0.31,0.68,0.25,0.96,15000,18000
+NP-0100,2021,7,Lalitpur,Patan,27.68567,85.29025,4.52,Apartment,2,948,Fully Furnished,Excellent,wifi|parking|water|security,0.77,9,0.9,0.46,0.56,0.58,0.92,33500,35500
+NP-0101,2023,4,Biratnagar,Main Road,26.40705,87.20413,8.423,Flat,3,797,Semi-Furnished,Average,wifi|parking|water|security,0.88,7,0.42,0.39,0.57,0.52,0.83,13000,16000
+NP-0102,2024,9,Biratnagar,Main Road,26.49444,87.33587,7.901,Flat,1,619,Unfurnished,Excellent,wifi|parking|water|security,0.37,8,0.9,0.84,0.4,0.63,0.59,9500,12500
+NP-0103,2023,2,Biratnagar,Main Road,26.44112,87.24312,3.124,Villa,5,2452,Unfurnished,Excellent,wifi|parking|water|security,0.37,7,0.54,0.62,0.55,0.17,0.8,26000,31500
+NP-0104,2023,3,Pokhara,Lakeside,28.13476,84.02514,9.181,Flat,2,1011,Semi-Furnished,Average,wifi|parking|water|security,0.45,8,0.84,0.86,0.69,0.43,0.83,20000,24000
+NP-0105,2026,1,Lalitpur,Patan,27.64988,85.39486,6.982,Flat,2,1009,Semi-Furnished,Good,wifi|parking|water|security,0.92,7,0.52,0.82,0.67,0.47,0.43,20000,29500
+NP-0106,2023,8,Bhaktapur,Durbar Square,27.6612,85.46652,3.777,Villa,4,2471,Semi-Furnished,Excellent,wifi|parking|water|security,0.95,4,0.7,0.38,0.25,0.34,0.76,38500,46500
+NP-0107,2025,5,Biratnagar,Main Road,26.48891,87.24819,4.682,Flat,3,677,Semi-Furnished,Average,wifi|parking|water|security,0.46,7,0.52,0.78,0.56,0.63,0.76,11500,15500
+NP-0108,2025,7,Chitwan,Bharatpur,27.50551,84.38571,4.066,Flat,1,504,Fully Furnished,Average,wifi|parking|water|security,0.9,5,0.64,0.9,0.64,0.48,0.94,10000,13500
+NP-0109,2022,11,Butwal,Devinagar,27.63768,83.52446,10.212,Flat,1,611,Fully Furnished,Excellent,wifi|parking|water|security,0.93,4,0.47,0.59,0.68,0.49,0.76,13000,14500
+NP-0110,2024,8,Bhaktapur,Suryabinayak,27.65832,85.50022,7.077,Villa,4,2470,Unfurnished,Excellent,wifi|parking|water|security,0.57,3,0.87,0.69,0.17,0.67,0.51,32500,42000
+NP-0111,2022,7,Pokhara,Mahendrapul,28.19059,84.00516,2.854,Apartment,5,735,Fully Furnished,Excellent,wifi|parking|water|security,0.61,7,0.78,0.64,0.8,0.49,0.74,32000,36500
+NP-0112,2023,3,Kathmandu,Kalanki,27.78714,85.30588,7.979,Villa,2,1887,Fully Furnished,Excellent,wifi|parking|water|security,0.48,6,0.54,0.92,0.58,0.84,0.95,47500,57500
+NP-0113,2026,7,Lalitpur,Patan,27.66449,85.30201,2.323,Flat,2,660,Fully Furnished,Excellent,wifi|parking|water|security,0.62,6,0.55,0.72,0.48,0.28,0.48,21000,31000
+NP-0114,2026,2,Pokhara,Lakeside,28.27276,83.9705,7.177,House,5,1524,Fully Furnished,Good,wifi|parking|water|security,0.47,9,0.86,0.79,0.67,0.57,0.72,30000,44000
+NP-0115,2022,4,Lalitpur,Kupondole,27.71137,85.32704,5.85,Villa,4,2517,Fully Furnished,Excellent,wifi|parking|water|security,0.48,9,0.6,0.38,0.52,0.4,0.46,54000,61500
+NP-0116,2024,12,Biratnagar,Main Road,26.39556,87.20473,9.203,Apartment,4,1336,Unfurnished,Average,wifi|parking|water|security,0.62,3,0.58,0.86,0.77,0.18,0.71,15500,20000
+NP-0117,2024,2,Biratnagar,Main Road,26.5039,87.3484,9.529,Apartment,3,655,Semi-Furnished,Good,wifi|parking|water|security,0.48,6,0.94,0.35,0.34,0.69,0.48,13000,17000
+NP-0118,2025,9,Butwal,Devinagar,27.63121,83.52046,10.441,Apartment,3,1357,Unfurnished,Average,wifi|parking|water|security,0.65,4,0.46,0.91,0.78,0.65,0.54,13500,18500
+NP-0119,2026,11,Butwal,Devinagar,27.6672,83.41204,5.104,House,4,1732,Unfurnished,Good,wifi|parking|water|security,0.45,3,0.51,0.65,0.26,0.47,0.58,16000,23000
+NP-0120,2021,11,Lalitpur,Jawalakhel,27.62151,85.25043,8.409,Apartment,2,942,Semi-Furnished,Good,wifi|parking|water|security,0.77,7,0.5,0.36,0.51,0.66,0.83,27000,28500
+NP-0121,2022,7,Pokhara,Mahendrapul,28.23409,84.05844,7.639,Villa,5,3063,Fully Furnished,Excellent,wifi|parking|water|security,0.56,8,0.74,0.66,0.34,0.38,0.43,58500,66500
+NP-0122,2023,8,Biratnagar,Main Road,26.43894,87.32725,5.723,Apartment,3,1270,Unfurnished,Good,wifi|parking|water|security,0.63,9,0.88,0.64,0.66,0.52,0.4,16500,20000
+NP-0123,2026,2,Chitwan,Sauraha,27.49694,84.34016,3.835,Flat,2,601,Semi-Furnished,Good,wifi|parking|water|security,0.77,8,0.52,0.51,0.29,0.19,0.85,11500,16500
+NP-0124,2024,11,Bhaktapur,Suryabinayak,27.67437,85.44934,1.96,House,3,1387,Unfurnished,Average,wifi|parking|water|security,0.67,7,0.67,0.84,0.37,0.51,0.68,22000,28000
+NP-0125,2025,3,Biratnagar,Main Road,26.52374,87.24935,8.231,Flat,2,755,Unfurnished,Good,wifi|parking|water|security,0.75,4,0.79,0.56,0.77,0.63,0.4,9500,13000
+NP-0126,2024,6,Kathmandu,Kalanki,27.74273,85.33338,2.985,Apartment,5,698,Semi-Furnished,Excellent,wifi|parking|water|security,0.95,3,0.72,0.93,0.29,0.55,0.7,33000,42500
+NP-0127,2024,2,Butwal,Devinagar,27.65978,83.42965,4.834,House,2,1379,Fully Furnished,Good,wifi|parking|water|security,0.55,7,0.68,0.6,0.33,0.8,0.42,18500,24000
+NP-0128,2026,9,Kathmandu,Kalanki,27.67743,85.28472,5.875,Flat,1,585,Fully Furnished,Good,wifi|parking|water|security,0.78,5,0.51,0.93,0.71,0.61,0.53,16000,23500
+NP-0129,2025,4,Butwal,Devinagar,27.65227,83.46647,5.601,Villa,5,2980,Fully Furnished,Excellent,wifi|parking|water|security,0.94,6,0.68,0.41,0.67,0.77,0.8,30500,41500
+NP-0130,2024,8,Bhaktapur,Suryabinayak,27.64555,85.4094,3.471,Villa,3,2271,Semi-Furnished,Excellent,wifi|parking|water|security,0.93,6,0.48,0.87,0.4,0.58,0.47,36000,46000
+NP-0131,2024,8,Chitwan,Bharatpur,27.48913,84.39904,6.27,Apartment,4,865,Semi-Furnished,Good,wifi|parking|water|security,0.83,8,0.74,0.31,0.73,0.72,0.69,16500,21000
+NP-0132,2026,9,Biratnagar,Main Road,26.40704,87.26181,5.152,House,3,1232,Fully Furnished,Good,wifi|parking|water|security,0.77,4,0.77,0.28,0.68,0.3,0.83,15000,22000
+NP-0133,2024,3,Chitwan,Bharatpur,27.47146,84.38597,7.134,Apartment,4,1166,Unfurnished,Average,wifi|parking|water|security,0.49,7,0.61,0.5,0.33,0.83,0.44,15000,19500
+NP-0134,2026,12,Biratnagar,Main Road,26.52845,87.30431,9.044,Villa,2,3145,Unfurnished,Good,wifi|parking|water|security,0.66,3,0.44,0.37,0.17,0.16,0.78,18000,26000
+NP-0135,2022,5,Bhaktapur,Suryabinayak,27.72098,85.36777,8.257,Flat,2,786,Fully Furnished,Good,wifi|parking|water|security,0.94,8,0.56,0.74,0.49,0.78,0.87,24000,27500
+NP-0136,2025,7,Pokhara,Lakeside,28.15194,83.9239,8.813,Apartment,2,1010,Semi-Furnished,Excellent,wifi|parking|water|security,0.88,6,0.54,0.3,0.2,0.42,0.5,19000,26000
+NP-0137,2024,5,Butwal,Devinagar,27.624,83.50271,10.007,House,3,1152,Unfurnished,Excellent,wifi|parking|water|security,0.45,3,0.42,0.47,0.58,0.57,0.94,14000,18000
+NP-0138,2023,2,Pokhara,Lakeside,28.13464,83.94626,9.184,Flat,2,825,Unfurnished,Excellent,wifi|parking|water|security,0.93,5,0.67,0.56,0.28,0.54,0.75,17500,21000
+NP-0139,2025,9,Butwal,Devinagar,27.75567,83.50049,8.044,Villa,3,2211,Semi-Furnished,Average,wifi|parking|water|security,0.41,7,0.45,0.35,0.34,0.44,0.61,17000,23500
+NP-0140,2023,6,Biratnagar,Main Road,26.5316,87.25158,9.022,House,2,1393,Fully Furnished,Average,wifi|parking|water|security,0.39,5,0.5,0.57,0.41,0.49,0.79,19000,23000
+NP-0141,2024,7,Kathmandu,Balaju,27.75188,85.3681,5.806,Villa,3,2454,Semi-Furnished,Good,wifi|parking|water|security,0.45,6,0.75,0.28,0.24,0.35,0.87,38500,49500
+NP-0142,2022,6,Butwal,Devinagar,27.6732,83.46187,3.266,Apartment,3,1285,Unfurnished,Excellent,wifi|parking|water|security,0.83,4,0.78,0.77,0.44,0.66,0.76,20000,22500
+NP-0143,2023,5,Kathmandu,Kalanki,27.72938,85.36033,3.824,Flat,3,1039,Fully Furnished,Good,wifi|parking|water|security,0.4,3,0.53,0.61,0.74,0.46,0.87,32000,38500
+NP-0144,2023,10,Bhaktapur,Suryabinayak,27.64938,85.46774,4.444,Apartment,3,1230,Fully Furnished,Average,wifi|parking|water|security,0.67,6,0.45,0.63,0.62,0.36,0.67,26500,32000
+NP-0145,2026,6,Kathmandu,Baneshwor,27.76478,85.3301,5.324,Flat,1,730,Semi-Furnished,Excellent,wifi|parking|water|security,0.42,9,0.92,0.41,0.33,0.18,0.79,17500,25500
+NP-0146,2021,3,Chitwan,Sauraha,27.56957,84.36029,4.54,Apartment,3,961,Fully Furnished,Average,wifi|parking|water|security,0.7,9,0.44,0.58,0.47,0.67,0.59,21000,22500
+NP-0147,2025,12,Lalitpur,Patan,27.72074,85.30978,7.043,Villa,4,2529,Semi-Furnished,Good,wifi|parking|water|security,0.62,3,0.91,0.27,0.77,0.61,0.47,35500,48500
+NP-0148,2024,2,Bhaktapur,Durbar Square,27.67513,85.37843,5.08,House,4,1529,Unfurnished,Average,wifi|parking|water|security,0.92,3,0.66,0.54,0.41,0.74,0.64,22000,28000
+NP-0149,2024,1,Butwal,Devinagar,27.71389,83.39795,5.192,Apartment,3,850,Semi-Furnished,Average,wifi|parking|water|security,0.37,6,0.76,0.92,0.7,0.62,0.88,12500,16000
+NP-0150,2025,3,Pokhara,Lakeside,28.24177,84.03972,6.396,House,2,1657,Semi-Furnished,Good,wifi|parking|water|security,0.84,5,0.51,0.51,0.21,0.18,0.48,22500,30500
+NP-0151,2023,5,Pokhara,Mahendrapul,28.24708,83.94955,5.463,Villa,4,2678,Unfurnished,Good,wifi|parking|water|security,0.69,9,0.54,0.69,0.27,0.41,0.68,32500,39500
+NP-0152,2025,5,Butwal,Devinagar,27.65346,83.42177,5.797,Flat,2,620,Unfurnished,Good,wifi|parking|water|security,0.44,5,0.77,0.42,0.22,0.24,0.53,9000,12000
+NP-0153,2025,9,Pokhara,Mahendrapul,28.2146,83.9546,3.088,Villa,3,1913,Fully Furnished,Excellent,wifi|parking|water|security,0.59,9,0.5,0.93,0.64,0.3,0.5,32500,44500
+NP-0154,2025,4,Chitwan,Bharatpur,27.59074,84.30209,8.565,Flat,1,1060,Fully Furnished,Good,wifi|parking|water|security,0.62,5,0.73,0.65,0.82,0.53,0.83,14000,19500
+NP-0155,2025,11,Pokhara,Lakeside,28.16216,84.02749,6.685,Flat,3,983,Unfurnished,Excellent,wifi|parking|water|security,0.35,5,0.42,0.55,0.6,0.45,0.71,18000,24500
+NP-0156,2026,9,Pokhara,Mahendrapul,28.16118,84.03932,7.53,Villa,2,2788,Unfurnished,Average,wifi|parking|water|security,0.74,6,0.82,0.28,0.47,0.41,0.43,18500,27000
+NP-0157,2026,6,Pokhara,Mahendrapul,28.22905,83.94679,4.374,Apartment,2,1263,Fully Furnished,Good,wifi|parking|water|security,0.84,9,0.44,0.77,0.16,0.44,0.81,21000,31000
+NP-0158,2025,5,Chitwan,Bharatpur,27.53768,84.30691,4.759,Villa,3,1570,Semi-Furnished,Excellent,wifi|parking|water|security,0.87,9,0.4,0.32,0.57,0.73,0.58,19500,27000
+NP-0159,2025,1,Chitwan,Bharatpur,27.45766,84.39606,8.952,Flat,2,548,Unfurnished,Average,wifi|parking|water|security,0.58,9,0.87,0.84,0.51,0.34,0.61,9000,12000
+NP-0160,2023,3,Butwal,Devinagar,27.76177,83.4164,7.552,House,4,879,Semi-Furnished,Average,wifi|parking|water|security,0.91,4,0.54,0.93,0.83,0.64,0.48,16000,19500
+NP-0161,2026,3,Butwal,Devinagar,27.63169,83.39349,9.318,Apartment,2,1158,Unfurnished,Good,wifi|parking|water|security,0.8,5,0.61,0.68,0.28,0.4,0.8,11500,16500
+NP-0162,2023,10,Bhaktapur,Durbar Square,27.6491,85.50471,7.769,Apartment,4,715,Unfurnished,Average,wifi|parking|water|security,0.38,5,0.73,0.47,0.53,0.55,0.73,17000,20500
+NP-0163,2025,11,Bhaktapur,Durbar Square,27.59258,85.37509,10.251,Apartment,4,1028,Semi-Furnished,Good,wifi|parking|water|security,0.62,7,0.42,0.3,0.49,0.77,0.73,20000,27500
+NP-0164,2021,5,Chitwan,Bharatpur,27.58753,84.30768,7.953,Apartment,3,1016,Semi-Furnished,Good,wifi|parking|water|security,0.69,5,0.54,0.78,0.49,0.27,0.48,22000,23500
+NP-0165,2024,10,Chitwan,Sauraha,27.47019,84.4321,10.096,Flat,3,994,Unfurnished,Average,wifi|parking|water|security,0.44,6,0.9,0.81,0.51,0.27,0.41,15000,19000
+NP-0166,2026,7,Butwal,Devinagar,27.77697,83.40429,9.593,Flat,1,1076,Unfurnished,Average,wifi|parking|water|security,0.51,8,0.55,0.92,0.69,0.54,0.43,8500,12500
+NP-0167,2024,1,Pokhara,Mahendrapul,28.14847,83.92707,8.895,Villa,3,2812,Fully Furnished,Average,wifi|parking|water|security,0.37,8,0.86,0.79,0.29,0.77,0.89,34000,43500
+NP-0168,2020,4,Lalitpur,Patan,27.64172,85.36115,4.062,Apartment,2,780,Semi-Furnished,Excellent,wifi|parking|water|security,0.8,9,0.67,0.41,0.34,0.73,0.96,28000,28000
+NP-0169,2026,3,Lalitpur,Kupondole,27.71361,85.28705,7.133,House,2,943,Unfurnished,Good,wifi|parking|water|security,0.94,4,0.62,0.61,0.76,0.54,0.73,17000,24500
+NP-0170,2026,4,Butwal,Devinagar,27.67439,83.45924,3.045,House,4,1659,Semi-Furnished,Excellent,wifi|parking|water|security,0.43,4,0.58,0.51,0.64,0.22,0.83,20000,29500
+NP-0171,2026,8,Lalitpur,Jawalakhel,27.61086,85.30926,5.544,Flat,1,941,Fully Furnished,Good,wifi|parking|water|security,0.8,6,0.9,0.36,0.22,0.27,0.58,18000,26000
+NP-0172,2024,1,Lalitpur,Patan,27.68094,85.37552,5.577,Villa,3,1456,Unfurnished,Good,wifi|parking|water|security,0.88,4,0.73,0.48,0.3,0.77,0.72,23500,30000
+NP-0173,2025,10,Chitwan,Sauraha,27.57316,84.36507,5.016,House,4,1441,Unfurnished,Good,wifi|parking|water|security,0.85,8,0.9,0.94,0.7,0.79,0.84,18500,25500
+NP-0174,2022,2,Butwal,Devinagar,27.77618,83.4702,8.74,Flat,2,763,Unfurnished,Good,wifi|parking|water|security,0.5,6,0.74,0.61,0.35,0.36,0.56,11500,13000
+NP-0175,2025,2,Chitwan,Sauraha,27.4837,84.35393,5.048,House,3,1624,Semi-Furnished,Good,wifi|parking|water|security,0.78,4,0.9,0.47,0.81,0.65,0.71,19500,26500
+NP-0176,2023,11,Lalitpur,Jawalakhel,27.65043,85.27381,5.097,Flat,1,647,Unfurnished,Good,wifi|parking|water|security,0.87,4,0.84,0.66,0.23,0.38,0.41,15500,18500
+NP-0177,2023,1,Biratnagar,Main Road,26.48843,87.26744,4.018,Apartment,2,911,Unfurnished,Excellent,wifi|parking|water|security,0.51,5,0.79,0.61,0.54,0.52,0.43,14500,17500
+NP-0178,2021,9,Chitwan,Sauraha,27.52876,84.38404,2.942,Villa,4,2679,Fully Furnished,Good,wifi|parking|water|security,0.43,5,0.79,0.55,0.22,0.79,0.73,42000,44500
+NP-0179,2026,8,Butwal,Devinagar,27.69288,83.49633,4.795,Apartment,4,1257,Semi-Furnished,Good,wifi|parking|water|security,0.93,6,0.82,0.4,0.41,0.61,0.68,14500,21500
+NP-0180,2026,5,Lalitpur,Jawalakhel,27.6313,85.32831,3.079,Villa,4,2601,Semi-Furnished,Average,wifi|parking|water|security,0.62,7,0.8,0.3,0.74,0.2,0.73,30000,43500
+NP-0181,2023,7,Lalitpur,Kupondole,27.69914,85.30224,5.001,House,2,1360,Fully Furnished,Average,wifi|parking|water|security,0.51,4,0.54,0.42,0.34,0.39,0.45,27500,33000
+NP-0182,2025,8,Chitwan,Sauraha,27.52073,84.32109,3.394,House,3,947,Unfurnished,Good,wifi|parking|water|security,0.93,5,0.46,0.9,0.24,0.25,0.44,14000,19500
+NP-0183,2025,5,Lalitpur,Patan,27.65294,85.33586,1.278,Flat,1,490,Semi-Furnished,Excellent,wifi|parking|water|security,0.52,3,0.72,0.58,0.67,0.81,0.41,14000,19500
+NP-0184,2025,3,Chitwan,Bharatpur,27.60738,84.35771,8.711,Apartment,5,1177,Unfurnished,Excellent,wifi|parking|water|security,0.4,5,0.83,0.77,0.59,0.26,0.7,20500,28000
+NP-0185,2023,9,Bhaktapur,Suryabinayak,27.60486,85.37825,8.937,Flat,2,860,Fully Furnished,Good,wifi|parking|water|security,0.43,5,0.94,0.82,0.84,0.29,0.81,23000,27500
+NP-0186,2025,3,Butwal,Devinagar,27.63833,83.41676,7.528,Villa,3,2879,Unfurnished,Average,wifi|parking|water|security,0.7,7,0.63,0.6,0.51,0.33,0.81,16500,22500
+NP-0187,2020,1,Bhaktapur,Durbar Square,27.64092,85.35949,7.69,Apartment,3,998,Fully Furnished,Good,wifi|parking|water|security,0.56,8,0.43,0.58,0.82,0.44,0.56,29500,29500
+NP-0188,2026,3,Lalitpur,Jawalakhel,27.67058,85.25244,7.236,Flat,1,1068,Semi-Furnished,Average,wifi|parking|water|security,0.35,6,0.67,0.66,0.35,0.38,0.5,16500,24000
+NP-0189,2024,2,Kathmandu,Kalanki,27.63858,85.27523,9.974,House,2,949,Fully Furnished,Excellent,wifi|parking|water|security,0.7,7,0.51,0.33,0.17,0.43,0.8,32000,41000
+NP-0190,2026,5,Lalitpur,Kupondole,27.62114,85.3645,5.737,House,5,1163,Semi-Furnished,Average,wifi|parking|water|security,0.5,6,0.91,0.87,0.23,0.35,0.5,28000,40500
+NP-0191,2025,4,Biratnagar,Main Road,26.41281,87.28791,4.696,House,3,951,Fully Furnished,Average,wifi|parking|water|security,0.64,9,0.76,0.57,0.8,0.45,0.55,15500,21000
+NP-0192,2023,9,Butwal,Devinagar,27.75938,83.45501,6.636,Flat,2,845,Fully Furnished,Excellent,wifi|parking|water|security,0.39,9,0.7,0.79,0.32,0.4,0.63,18000,22000
+NP-0193,2026,4,Butwal,Devinagar,27.72955,83.45092,3.296,Apartment,4,759,Unfurnished,Good,wifi|parking|water|security,0.35,5,0.63,0.42,0.32,0.31,0.94,10500,15500
+NP-0194,2026,8,Bhaktapur,Suryabinayak,27.64291,85.41495,3.449,House,5,1427,Fully Furnished,Good,wifi|parking|water|security,0.73,4,0.83,0.48,0.3,0.34,0.72,30500,44500
+NP-0195,2021,3,Butwal,Devinagar,27.64059,83.50916,8.92,House,5,1480,Unfurnished,Good,wifi|parking|water|security,0.79,5,0.52,0.93,0.34,0.35,0.48,21500,23000
+NP-0196,2026,4,Butwal,Devinagar,27.77219,83.49518,9.259,Apartment,3,741,Fully Furnished,Excellent,wifi|parking|water|security,0.58,4,0.81,0.51,0.64,0.8,0.77,14500,21000
+NP-0197,2024,7,Bhaktapur,Suryabinayak,27.64673,85.49439,6.91,Flat,3,688,Semi-Furnished,Excellent,wifi|parking|water|security,0.82,6,0.88,0.31,0.19,0.68,0.68,20000,26000
+NP-0198,2023,10,Chitwan,Sauraha,27.51486,84.43383,8.01,Apartment,2,738,Fully Furnished,Average,wifi|parking|water|security,0.69,7,0.49,0.32,0.18,0.5,0.79,16000,19500
+NP-0199,2025,12,Bhaktapur,Suryabinayak,27.67296,85.44504,1.516,Flat,3,722,Fully Furnished,Average,wifi|parking|water|security,0.41,4,0.41,0.92,0.56,0.28,0.5,19500,27000
+NP-0200,2024,4,Pokhara,Lakeside,28.25524,83.91468,8.604,Apartment,3,1085,Unfurnished,Good,wifi|parking|water|security,0.92,7,0.45,0.57,0.45,0.43,0.63,19000,24500
+NP-0201,2022,3,Biratnagar,Main Road,26.48497,87.35089,8.661,Apartment,4,997,Unfurnished,Average,wifi|parking|water|security,0.47,4,0.7,0.89,0.23,0.39,0.89,17000,19500
+NP-0202,2023,7,Kathmandu,Kalanki,27.79104,85.32694,8.215,Villa,4,2751,Fully Furnished,Excellent,wifi|parking|water|security,0.74,7,0.67,0.32,0.5,0.2,0.71,61500,74500
+NP-0203,2026,6,Bhaktapur,Suryabinayak,27.65451,85.42377,1.927,Flat,3,576,Unfurnished,Excellent,wifi|parking|water|security,0.94,7,0.71,0.46,0.77,0.55,0.81,13500,20000
+NP-0204,2025,6,Butwal,Devinagar,27.64539,83.46313,6.245,Villa,2,1486,Fully Furnished,Average,wifi|parking|water|security,0.51,4,0.55,0.47,0.45,0.82,0.89,15500,21500
+NP-0205,2026,7,Lalitpur,Jawalakhel,27.61165,85.26483,7.891,Apartment,5,940,Semi-Furnished,Good,wifi|parking|water|security,0.78,5,0.87,0.58,0.42,0.28,0.83,25000,36500
+NP-0206,2026,7,Kathmandu,Kalanki,27.75941,85.30898,4.921,Flat,2,922,Fully Furnished,Average,wifi|parking|water|security,0.73,6,0.8,0.85,0.24,0.65,0.68,23000,33500
+NP-0207,2026,6,Chitwan,Sauraha,27.45835,84.31058,8.967,House,4,986,Semi-Furnished,Excellent,wifi|parking|water|security,0.5,7,0.72,0.61,0.52,0.62,0.46,18000,26500
+NP-0208,2026,5,Bhaktapur,Durbar Square,27.7371,85.35305,10.541,Flat,2,549,Semi-Furnished,Excellent,wifi|parking|water|security,0.72,7,0.65,0.46,0.2,0.27,0.82,15000,22000
+NP-0209,2025,6,Bhaktapur,Suryabinayak,27.73625,85.3792,8.801,House,3,1114,Fully Furnished,Excellent,wifi|parking|water|security,0.74,8,0.74,0.31,0.57,0.29,0.76,26000,35500
+NP-0210,2025,6,Pokhara,Mahendrapul,28.22705,84.0268,4.479,Villa,3,2003,Semi-Furnished,Excellent,wifi|parking|water|security,0.52,5,0.85,0.94,0.21,0.5,0.46,30500,42000
+NP-0211,2024,11,Pokhara,Lakeside,28.28632,83.9845,8.532,House,5,1158,Fully Furnished,Good,wifi|parking|water|security,0.52,9,0.64,0.9,0.75,0.71,0.93,32500,41500
+NP-0212,2026,2,Biratnagar,Main Road,26.475,87.25651,2.929,House,4,974,Semi-Furnished,Good,wifi|parking|water|security,0.38,4,0.73,0.57,0.53,0.73,0.89,14500,21000
+NP-0213,2024,12,Kathmandu,Kalanki,27.70202,85.2973,3.123,House,4,1454,Fully Furnished,Good,wifi|parking|water|security,0.67,4,0.92,0.35,0.18,0.84,0.83,38500,49500
+NP-0214,2021,6,Pokhara,Lakeside,28.2555,84.0373,7.191,House,3,1655,Unfurnished,Excellent,wifi|parking|water|security,0.6,3,0.83,0.45,0.33,0.23,0.78,32000,34000
+NP-0215,2024,6,Biratnagar,Main Road,26.51556,87.22694,8.313,Villa,3,2680,Fully Furnished,Good,wifi|parking|water|security,0.66,4,0.84,0.39,0.25,0.62,0.52,27000,34500
+NP-0216,2023,3,Pokhara,Mahendrapul,28.19085,83.99087,2.148,Flat,1,928,Unfurnished,Good,wifi|parking|water|security,0.75,7,0.76,0.57,0.23,0.27,0.71,13500,16500
+NP-0217,2020,3,Lalitpur,Jawalakhel,27.73478,85.39254,10.77,Villa,4,1577,Semi-Furnished,Good,wifi|parking|water|security,0.59,6,0.92,0.78,0.3,0.77,0.92,41500,41500
+NP-0218,2021,3,Pokhara,Lakeside,28.28002,84.00024,7.961,Flat,3,763,Unfurnished,Good,wifi|parking|water|security,0.57,3,0.6,0.28,0.74,0.75,0.77,18500,19500
+NP-0219,2026,4,Butwal,Devinagar,27.65112,83.42342,5.962,House,5,1671,Unfurnished,Average,wifi|parking|water|security,0.76,8,0.64,0.41,0.59,0.81,0.42,15000,22000
+NP-0220,2026,1,Chitwan,Bharatpur,27.45051,84.38144,9.143,Villa,5,2989,Unfurnished,Good,wifi|parking|water|security,0.4,5,0.43,0.34,0.48,0.46,0.5,24500,35500
+NP-0221,2026,6,Bhaktapur,Durbar Square,27.7286,85.37723,8.235,Apartment,4,730,Unfurnished,Good,wifi|parking|water|security,0.9,6,0.87,0.58,0.77,0.31,0.78,14500,21000
+NP-0222,2023,9,Pokhara,Mahendrapul,28.23221,83.96532,3.205,House,5,1306,Semi-Furnished,Average,wifi|parking|water|security,0.58,9,0.59,0.63,0.45,0.45,0.82,27000,32500
+NP-0223,2026,6,Bhaktapur,Durbar Square,27.70079,85.44759,3.747,Apartment,3,1182,Semi-Furnished,Excellent,wifi|parking|water|security,0.84,4,0.8,0.61,0.16,0.63,0.47,25000,36500
+NP-0224,2025,10,Kathmandu,Balaju,27.71952,85.35115,2.685,Villa,2,2693,Unfurnished,Excellent,wifi|parking|water|security,0.91,4,0.74,0.89,0.72,0.59,0.47,33500,46000
+NP-0225,2024,9,Biratnagar,Main Road,26.3963,87.34611,9.686,Villa,3,1500,Unfurnished,Excellent,wifi|parking|water|security,0.46,5,0.41,0.64,0.24,0.84,0.47,18500,23500
+NP-0226,2026,2,Lalitpur,Jawalakhel,27.62268,85.28199,5.816,Flat,1,1072,Unfurnished,Average,wifi|parking|water|security,0.36,6,0.43,0.74,0.65,0.55,0.58,13500,19500
+NP-0227,2023,6,Pokhara,Lakeside,28.17153,84.05394,7.923,Apartment,5,1356,Semi-Furnished,Good,wifi|parking|water|security,0.89,7,0.94,0.77,0.16,0.21,0.5,33500,40500
+NP-0228,2025,4,Butwal,Devinagar,27.6643,83.402,6.046,Flat,1,973,Semi-Furnished,Average,wifi|parking|water|security,0.62,3,0.74,0.92,0.17,0.62,0.62,10000,14000
+NP-0229,2022,9,Pokhara,Lakeside,28.15933,83.93493,7.478,Flat,1,703,Semi-Furnished,Good,wifi|parking|water|security,0.5,7,0.87,0.29,0.19,0.26,0.55,13500,15500
+NP-0230,2026,12,Chitwan,Sauraha,27.55008,84.35304,2.336,Villa,5,1845,Fully Furnished,Excellent,wifi|parking|water|security,0.68,6,0.65,0.42,0.41,0.79,0.57,29000,42500
+NP-0231,2024,1,Biratnagar,Main Road,26.47888,87.31586,5.276,Apartment,2,1044,Semi-Furnished,Excellent,wifi|parking|water|security,0.74,3,0.72,0.69,0.79,0.55,0.49,16000,20500
+NP-0232,2026,5,Biratnagar,Main Road,26.51456,87.20844,9.348,Flat,1,1079,Fully Furnished,Good,wifi|parking|water|security,0.39,3,0.52,0.63,0.36,0.43,0.52,13000,19000
+NP-0233,2025,10,Biratnagar,Main Road,26.38719,87.34905,10.579,Flat,1,913,Fully Furnished,Average,wifi|parking|water|security,0.76,3,0.53,0.59,0.38,0.38,0.7,11500,16000
+NP-0234,2025,12,Kathmandu,Baneshwor,27.76316,85.32085,5.12,House,4,1535,Unfurnished,Good,wifi|parking|water|security,0.59,4,0.55,0.77,0.77,0.82,0.61,31000,42500
+NP-0235,2021,11,Pokhara,Lakeside,28.22838,83.93492,5.387,Villa,3,2598,Fully Furnished,Excellent,wifi|parking|water|security,0.56,7,0.85,0.59,0.36,0.45,0.73,45500,48500
+NP-0236,2025,1,Bhaktapur,Suryabinayak,27.67351,85.45309,2.31,Flat,3,803,Fully Furnished,Average,wifi|parking|water|security,0.68,8,0.48,0.6,0.61,0.27,0.62,19000,26000
+NP-0237,2026,10,Biratnagar,Main Road,26.42168,87.19685,8.212,Apartment,2,1313,Fully Furnished,Good,wifi|parking|water|security,0.8,5,0.83,0.91,0.61,0.58,0.69,16500,24000
+NP-0238,2021,2,Biratnagar,Main Road,26.51908,87.24074,8.022,Apartment,4,1366,Semi-Furnished,Excellent,wifi|parking|water|security,0.61,6,0.87,0.66,0.62,0.63,0.52,27500,29500
+NP-0239,2022,1,Kathmandu,Balaju,27.75652,85.34476,4.826,House,3,911,Semi-Furnished,Excellent,wifi|parking|water|security,0.54,7,0.73,0.3,0.57,0.15,0.71,32000,36500
+NP-0240,2026,12,Pokhara,Lakeside,28.21886,83.9364,4.929,Villa,3,1618,Semi-Furnished,Average,wifi|parking|water|security,0.47,9,0.46,0.82,0.45,0.4,0.58,20000,29000
+NP-0241,2023,12,Biratnagar,Main Road,26.44098,87.24921,2.588,Apartment,5,1191,Fully Furnished,Good,wifi|parking|water|security,0.53,3,0.49,0.51,0.22,0.64,0.44,26000,31500
+NP-0242,2026,6,Butwal,Devinagar,27.75563,83.40064,7.764,Apartment,2,936,Unfurnished,Good,wifi|parking|water|security,0.51,3,0.43,0.79,0.7,0.44,0.48,10000,14500
+NP-0243,2021,10,Lalitpur,Jawalakhel,27.62009,85.24636,8.836,Villa,4,2483,Fully Furnished,Excellent,wifi|parking|water|security,0.7,5,0.89,0.32,0.45,0.32,0.78,59500,63500
+NP-0244,2026,9,Lalitpur,Jawalakhel,27.66719,85.29073,3.473,House,5,1501,Fully Furnished,Excellent,wifi|parking|water|security,0.36,5,0.92,0.66,0.75,0.45,0.8,39000,57000
+NP-0245,2024,2,Butwal,Devinagar,27.74444,83.39881,6.939,Apartment,5,1318,Unfurnished,Good,wifi|parking|water|security,0.91,7,0.59,0.75,0.25,0.54,0.51,18000,23000
+NP-0246,2022,11,Chitwan,Bharatpur,27.59132,84.39611,8.058,Villa,4,1782,Unfurnished,Good,wifi|parking|water|security,0.53,4,0.66,0.7,0.5,0.64,0.52,24500,28000
+NP-0247,2026,7,Bhaktapur,Durbar Square,27.73509,85.48179,8.774,Apartment,3,904,Fully Furnished,Average,wifi|parking|water|security,0.7,7,0.6,0.55,0.39,0.16,0.66,18000,26500
+NP-0248,2025,12,Kathmandu,Kalanki,27.7567,85.3087,4.643,Villa,3,1764,Fully Furnished,Excellent,wifi|parking|water|security,0.92,7,0.57,0.75,0.33,0.84,0.71,41500,57000
+NP-0249,2022,8,Pokhara,Lakeside,28.22036,84.01361,2.994,Villa,4,3086,Semi-Furnished,Average,wifi|parking|water|security,0.42,9,0.58,0.34,0.65,0.32,0.74,35000,39500
+NP-0250,2021,8,Kathmandu,Baneshwor,27.7735,85.39333,9.26,Apartment,4,1237,Unfurnished,Average,wifi|parking|water|security,0.63,8,0.8,0.62,0.52,0.31,0.56,30000,32000
+NP-0251,2025,9,Kathmandu,Balaju,27.65223,85.26582,9.22,Apartment,3,1090,Fully Furnished,Average,wifi|parking|water|security,0.38,7,0.6,0.89,0.4,0.62,0.7,28500,39000
+NP-0252,2024,9,Butwal,Devinagar,27.77888,83.4964,9.967,Flat,2,618,Semi-Furnished,Good,wifi|parking|water|security,0.63,5,0.73,0.89,0.38,0.31,0.72,11000,14000
+NP-0253,2023,9,Kathmandu,Baneshwor,27.76472,85.2932,6.091,House,2,999,Semi-Furnished,Excellent,wifi|parking|water|security,0.66,9,0.63,0.78,0.57,0.74,0.74,29500,35500
+NP-0254,2026,3,Bhaktapur,Suryabinayak,27.71716,85.45818,5.844,Flat,2,840,Fully Furnished,Excellent,wifi|parking|water|security,0.42,3,0.45,0.41,0.73,0.7,0.85,20000,29000
+NP-0255,2024,11,Butwal,Devinagar,27.75577,83.44834,6.201,Flat,1,945,Unfurnished,Good,wifi|parking|water|security,0.67,6,0.66,0.85,0.74,0.66,0.71,9500,12500
+NP-0256,2022,3,Kathmandu,Kalanki,27.66627,85.39716,9.163,Villa,2,2687,Semi-Furnished,Average,wifi|parking|water|security,0.47,4,0.74,0.73,0.48,0.73,0.97,38500,43500
+NP-0257,2024,12,Bhaktapur,Suryabinayak,27.7287,85.46014,7.078,Apartment,2,924,Fully Furnished,Average,wifi|parking|water|security,0.39,9,0.61,0.39,0.67,0.79,0.58,20000,25500
+NP-0258,2024,5,Pokhara,Lakeside,28.18742,84.0519,6.95,Apartment,4,922,Semi-Furnished,Good,wifi|parking|water|security,0.82,5,0.81,0.3,0.47,0.81,0.43,21000,27000
+NP-0259,2024,12,Lalitpur,Patan,27.5829,85.32827,8.447,Flat,2,1044,Unfurnished,Average,wifi|parking|water|security,0.55,6,0.95,0.29,0.56,0.46,0.96,18500,23500
+NP-0260,2026,4,Chitwan,Bharatpur,27.56555,84.43143,8.626,Apartment,5,1111,Fully Furnished,Good,wifi|parking|water|security,0.8,3,0.51,0.91,0.61,0.36,0.9,22500,33000
+NP-0261,2022,11,Bhaktapur,Suryabinayak,27.61213,85.45106,6.873,Apartment,3,1216,Semi-Furnished,Average,wifi|parking|water|security,0.57,7,0.81,0.53,0.67,0.32,0.86,23500,26500
+NP-0262,2026,4,Lalitpur,Patan,27.66857,85.25079,7.359,House,5,1428,Semi-Furnished,Average,wifi|parking|water|security,0.41,9,0.52,0.35,0.62,0.2,0.5,27000,39500
+NP-0263,2025,7,Biratnagar,Main Road,26.38698,87.26368,7.33,Flat,1,850,Unfurnished,Excellent,wifi|parking|water|security,0.65,9,0.73,0.62,0.81,0.48,0.58,10000,13500
+NP-0264,2022,9,Bhaktapur,Durbar Square,27.65879,85.50008,7.053,Apartment,4,1089,Semi-Furnished,Average,wifi|parking|water|security,0.82,6,0.84,0.53,0.34,0.46,0.53,25500,29000
+NP-0265,2024,6,Bhaktapur,Suryabinayak,27.67396,85.40854,2.119,Villa,3,2044,Semi-Furnished,Average,wifi|parking|water|security,0.64,4,0.7,0.69,0.29,0.18,0.9,25500,33000
+NP-0266,2025,9,Biratnagar,Main Road,26.37788,87.25947,8.388,House,2,1120,Unfurnished,Good,wifi|parking|water|security,0.37,6,0.95,0.81,0.47,0.83,0.86,13000,18000
+NP-0267,2026,12,Biratnagar,Main Road,26.43887,87.22735,4.678,House,2,1505,Fully Furnished,Excellent,wifi|parking|water|security,0.41,6,0.65,0.85,0.72,0.44,0.47,20000,29500
+NP-0268,2024,2,Kathmandu,Thamel,27.69868,85.39101,6.911,Flat,2,571,Semi-Furnished,Average,wifi|parking|water|security,0.52,6,0.71,0.66,0.21,0.77,0.94,18000,23000
+NP-0269,2024,6,Bhaktapur,Durbar Square,27.61013,85.42179,6.814,House,3,845,Fully Furnished,Excellent,wifi|parking|water|security,0.43,8,0.61,0.56,0.28,0.26,0.54,27000,35000
+NP-0270,2024,3,Kathmandu,Baneshwor,27.73759,85.28574,4.395,Apartment,2,860,Unfurnished,Good,wifi|parking|water|security,0.45,5,0.87,0.92,0.19,0.6,0.53,22500,29000
+NP-0271,2026,6,Kathmandu,Balaju,27.69411,85.27673,5.315,Villa,4,1994,Fully Furnished,Excellent,wifi|parking|water|security,0.88,8,0.58,0.34,0.64,0.33,0.48,43500,63500
+NP-0272,2026,5,Lalitpur,Patan,27.64255,85.32898,1.855,House,2,1449,Unfurnished,Excellent,wifi|parking|water|security,0.7,8,0.88,0.85,0.5,0.37,0.62,25000,36500
+NP-0273,2022,10,Bhaktapur,Suryabinayak,27.71637,85.48023,7.079,Villa,2,2713,Fully Furnished,Average,wifi|parking|water|security,0.5,3,0.95,0.35,0.38,0.2,0.44,34500,39000
+NP-0274,2022,3,Chitwan,Bharatpur,27.51505,84.31329,4.326,Villa,4,2741,Unfurnished,Average,wifi|parking|water|security,0.52,6,0.52,0.72,0.78,0.27,0.51,26000,29500
+NP-0275,2023,2,Pokhara,Lakeside,28.25853,83.96039,5.975,House,3,1509,Semi-Furnished,Excellent,wifi|parking|water|security,0.57,6,0.44,0.79,0.44,0.63,0.71,32500,39000
+NP-0276,2025,7,Biratnagar,Main Road,26.4525,87.33783,6.573,Apartment,5,777,Fully Furnished,Excellent,wifi|parking|water|security,0.87,3,0.42,0.88,0.68,0.16,0.96,21500,29500
+NP-0277,2020,1,Pokhara,Mahendrapul,28.19942,83.96479,2.333,House,4,1585,Unfurnished,Average,wifi|parking|water|security,0.53,8,0.76,0.31,0.31,0.28,0.73,27500,27500
+NP-0278,2025,2,Lalitpur,Kupondole,27.70854,85.26838,7.833,Apartment,5,1076,Unfurnished,Good,wifi|parking|water|security,0.56,9,0.94,0.75,0.35,0.74,0.41,26000,35500
+NP-0279,2026,7,Butwal,Devinagar,27.7344,83.5143,7.539,Apartment,4,652,Unfurnished,Excellent,wifi|parking|water|security,0.85,3,0.43,0.83,0.8,0.35,0.89,12000,17500
+NP-0280,2025,12,Butwal,Devinagar,27.66193,83.43905,4.33,Villa,3,2548,Semi-Furnished,Average,wifi|parking|water|security,0.86,5,0.66,0.63,0.54,0.65,0.51,17000,23500
+NP-0281,2022,7,Chitwan,Bharatpur,27.45695,84.40349,9.381,Flat,1,620,Fully Furnished,Excellent,wifi|parking|water|security,0.56,5,0.93,0.66,0.19,0.71,0.59,16000,18000
+NP-0282,2026,4,Pokhara,Lakeside,28.18246,83.96406,3.683,House,3,814,Fully Furnished,Average,wifi|parking|water|security,0.69,6,0.64,0.84,0.46,0.77,0.76,18000,26000
+NP-0283,2024,1,Lalitpur,Jawalakhel,27.61799,85.36555,6.065,Flat,3,604,Unfurnished,Good,wifi|parking|water|security,0.43,4,0.79,0.91,0.43,0.28,0.91,18500,23500
+NP-0284,2020,12,Pokhara,Lakeside,28.21707,84.00714,2.268,Apartment,3,1174,Unfurnished,Average,wifi|parking|water|security,0.42,8,0.72,0.64,0.4,0.83,0.6,21500,21500
+NP-0285,2020,11,Chitwan,Bharatpur,27.49556,84.4128,6.878,Villa,4,2534,Semi-Furnished,Good,wifi|parking|water|security,0.85,9,0.88,0.71,0.55,0.74,0.53,34000,34000
+NP-0286,2024,6,Kathmandu,Balaju,27.644,85.39001,10.416,House,4,1481,Unfurnished,Average,wifi|parking|water|security,0.6,7,0.78,0.33,0.41,0.5,0.42,26000,33500
+NP-0287,2023,1,Bhaktapur,Suryabinayak,27.6389,85.38354,5.788,Flat,3,914,Semi-Furnished,Average,wifi|parking|water|security,0.38,6,0.92,0.87,0.26,0.27,0.56,20500,25000
+NP-0288,2025,5,Chitwan,Sauraha,27.60328,84.35808,8.257,Flat,3,1064,Semi-Furnished,Average,wifi|parking|water|security,0.6,7,0.66,0.3,0.6,0.47,0.72,15000,20500
+NP-0289,2025,2,Lalitpur,Patan,27.59699,85.39495,9.754,Flat,3,777,Semi-Furnished,Excellent,wifi|parking|water|security,0.76,9,0.58,0.45,0.55,0.49,0.42,23500,32000
+NP-0290,2025,8,Kathmandu,Thamel,27.68853,85.3649,5.135,Villa,4,2768,Unfurnished,Average,wifi|parking|water|security,0.65,5,0.68,0.52,0.43,0.39,0.87,32000,44000
+NP-0291,2024,4,Chitwan,Bharatpur,27.50394,84.29251,6.696,Flat,3,922,Unfurnished,Good,wifi|parking|water|security,0.78,7,0.52,0.39,0.2,0.77,0.97,13500,17500
+NP-0292,2023,5,Biratnagar,Main Road,26.39386,87.22895,7.793,Villa,2,1618,Fully Furnished,Average,wifi|parking|water|security,0.89,6,0.49,0.84,0.36,0.62,0.62,20500,24500
+NP-0293,2022,2,Butwal,Devinagar,27.76289,83.39044,9.019,Apartment,5,757,Unfurnished,Average,wifi|parking|water|security,0.91,9,0.59,0.75,0.68,0.71,0.57,14500,16500
+NP-0294,2023,11,Kathmandu,Baneshwor,27.64399,85.28613,8.954,Apartment,2,1070,Semi-Furnished,Excellent,wifi|parking|water|security,0.77,4,0.68,0.35,0.59,0.55,0.48,31000,37500
+NP-0295,2022,9,Bhaktapur,Durbar Square,27.66067,85.38321,4.73,Apartment,4,1373,Semi-Furnished,Average,wifi|parking|water|security,0.37,3,0.46,0.84,0.32,0.48,0.8,28500,32500
+NP-0296,2024,4,Bhaktapur,Suryabinayak,27.70722,85.4788,6.285,Villa,5,2528,Unfurnished,Average,wifi|parking|water|security,0.41,4,0.68,0.37,0.75,0.5,0.4,26000,33500
+NP-0297,2026,2,Lalitpur,Kupondole,27.66662,85.25444,6.974,Apartment,2,798,Unfurnished,Average,wifi|parking|water|security,0.75,3,0.59,0.32,0.19,0.15,0.58,14000,20500
+NP-0298,2026,4,Kathmandu,Thamel,27.69707,85.36041,4.226,Apartment,4,964,Semi-Furnished,Good,wifi|parking|water|security,0.53,6,0.69,0.36,0.52,0.6,0.59,24500,36000
+NP-0299,2026,7,Butwal,Devinagar,27.74449,83.43155,5.215,Flat,2,562,Fully Furnished,Average,wifi|parking|water|security,0.9,4,0.62,0.37,0.41,0.25,0.68,9000,13000
+NP-0300,2023,2,Biratnagar,Main Road,26.38542,87.26044,7.544,House,4,1731,Fully Furnished,Excellent,wifi|parking|water|security,0.94,3,0.85,0.56,0.47,0.7,0.89,32500,39000
+NP-0301,2021,8,Biratnagar,Main Road,26.39936,87.24251,6.59,Villa,5,1992,Semi-Furnished,Average,wifi|parking|water|security,0.84,7,0.89,0.55,0.78,0.42,0.87,26500,28000
+NP-0302,2024,4,Biratnagar,Main Road,26.46598,87.21173,6.165,Flat,3,558,Unfurnished,Good,wifi|parking|water|security,0.74,4,0.92,0.93,0.4,0.81,0.69,11500,14500
+NP-0303,2024,3,Chitwan,Sauraha,27.5125,84.37599,2.832,Flat,1,944,Unfurnished,Good,wifi|parking|water|security,0.88,7,0.95,0.58,0.24,0.42,0.69,11500,15000
+NP-0304,2020,10,Chitwan,Bharatpur,27.53338,84.39762,4.308,Apartment,5,1227,Semi-Furnished,Good,wifi|parking|water|security,0.56,8,0.72,0.32,0.43,0.43,0.43,28000,28000
+NP-0305,2021,3,Lalitpur,Jawalakhel,27.59322,85.35096,7.737,Apartment,2,1072,Fully Furnished,Good,wifi|parking|water|security,0.83,3,0.53,0.84,0.53,0.7,0.8,33000,35000
+NP-0306,2026,5,Butwal,Devinagar,27.74142,83.38591,7.677,House,3,1721,Unfurnished,Good,wifi|parking|water|security,0.5,3,0.67,0.83,0.53,0.73,0.84,14500,21000
+NP-0307,2025,3,Butwal,Devinagar,27.65026,83.47441,6.099,Villa,2,1619,Semi-Furnished,Excellent,wifi|parking|water|security,0.52,8,0.55,0.75,0.24,0.61,0.4,18000,24500
+NP-0308,2026,2,Lalitpur,Jawalakhel,27.6143,85.33945,5.157,Flat,3,644,Semi-Furnished,Excellent,wifi|parking|water|security,0.67,6,0.79,0.42,0.82,0.34,0.61,18500,27000
+NP-0309,2022,1,Bhaktapur,Suryabinayak,27.73114,85.47945,8.284,Flat,1,960,Fully Furnished,Average,wifi|parking|water|security,0.43,8,0.85,0.55,0.82,0.67,0.96,18500,21000
+NP-0310,2024,5,Kathmandu,Thamel,27.68185,85.32363,3.931,Flat,3,491,Fully Furnished,Excellent,wifi|parking|water|security,0.61,8,0.47,0.4,0.57,0.69,0.68,26000,33500
+NP-0311,2026,11,Lalitpur,Kupondole,27.64979,85.34606,2.33,Apartment,3,795,Fully Furnished,Good,wifi|parking|water|security,0.53,4,0.69,0.74,0.62,0.17,0.49,23500,34000
+NP-0312,2026,4,Pokhara,Mahendrapul,28.2397,83.93458,6.016,Apartment,3,665,Fully Furnished,Average,wifi|parking|water|security,0.69,4,0.56,0.9,0.59,0.38,0.76,17000,25000
+NP-0313,2025,12,Bhaktapur,Suryabinayak,27.67746,85.37147,5.789,Villa,4,2085,Semi-Furnished,Good,wifi|parking|water|security,0.51,6,0.88,0.62,0.51,0.63,0.87,30500,41500
+NP-0314,2026,9,Biratnagar,Main Road,26.50166,87.20274,8.782,Apartment,2,1275,Semi-Furnished,Good,wifi|parking|water|security,0.92,8,0.82,0.49,0.68,0.85,0.98,13000,19000
+NP-0315,2025,1,Bhaktapur,Suryabinayak,27.69254,85.4041,3.484,Villa,4,2786,Semi-Furnished,Excellent,wifi|parking|water|security,0.51,6,0.93,0.4,0.61,0.71,0.44,34000,46500
+NP-0316,2026,6,Chitwan,Sauraha,27.49532,84.37034,4.08,House,5,1433,Semi-Furnished,Average,wifi|parking|water|security,0.51,6,0.62,0.42,0.7,0.79,0.88,18500,27000
+NP-0317,2026,2,Kathmandu,Balaju,27.79619,85.24633,11.643,Flat,1,498,Unfurnished,Average,wifi|parking|water|security,0.76,9,0.82,0.53,0.25,0.25,0.42,11500,16500
+NP-0318,2024,8,Pokhara,Lakeside,28.2449,84.05949,8.235,Villa,5,2308,Fully Furnished,Average,wifi|parking|water|security,0.9,3,0.72,0.7,0.65,0.38,0.53,36500,47000
+NP-0319,2024,9,Biratnagar,Main Road,26.52575,87.34329,10.815,Villa,4,2927,Semi-Furnished,Average,wifi|parking|water|security,0.93,4,0.49,0.76,0.21,0.37,0.62,26500,34000
+NP-0320,2025,11,Chitwan,Sauraha,27.45409,84.32186,8.93,House,4,1574,Unfurnished,Excellent,wifi|parking|water|security,0.82,4,0.42,0.59,0.34,0.81,0.87,22500,31000
+NP-0321,2025,1,Bhaktapur,Durbar Square,27.63286,85.41154,4.606,Flat,1,831,Semi-Furnished,Good,wifi|parking|water|security,0.37,9,0.69,0.27,0.5,0.56,0.75,13000,18000
+NP-0322,2025,1,Biratnagar,Main Road,26.41129,87.22704,6.392,Apartment,4,1317,Unfurnished,Average,wifi|parking|water|security,0.73,4,0.95,0.66,0.8,0.63,0.6,15000,20500
+NP-0323,2025,7,Bhaktapur,Durbar Square,27.70573,85.49883,7.817,House,2,1448,Unfurnished,Average,wifi|parking|water|security,0.6,5,0.74,0.25,0.47,0.26,0.44,15500,21000
+NP-0324,2026,4,Lalitpur,Jawalakhel,27.71198,85.29832,6.459,House,3,921,Fully Furnished,Average,wifi|parking|water|security,0.45,5,0.53,0.78,0.28,0.19,0.48,25500,37000
+NP-0325,2022,10,Chitwan,Sauraha,27.51157,84.27665,7.892,House,4,1387,Semi-Furnished,Average,wifi|parking|water|security,0.42,9,0.69,0.85,0.42,0.72,0.46,24000,27500
+NP-0326,2024,4,Kathmandu,Balaju,27.73487,85.28266,4.519,Apartment,5,793,Unfurnished,Good,wifi|parking|water|security,0.45,7,0.79,0.5,0.4,0.43,0.46,25000,32000
+NP-0327,2026,4,Chitwan,Sauraha,27.46608,84.37787,7.386,Flat,1,998,Fully Furnished,Average,wifi|parking|water|security,0.81,7,0.84,0.67,0.41,0.28,0.6,12500,18500
+NP-0328,2021,3,Kathmandu,Balaju,27.66351,85.29847,6.477,House,2,1634,Semi-Furnished,Excellent,wifi|parking|water|security,0.82,7,0.77,0.5,0.22,0.76,0.53,43000,46000
+NP-0329,2025,3,Butwal,Devinagar,27.70241,83.51405,6.479,Apartment,4,881,Fully Furnished,Excellent,wifi|parking|water|security,0.4,6,0.52,0.28,0.54,0.79,0.53,17000,23000
+NP-0330,2025,3,Butwal,Devinagar,27.72967,83.41367,4.744,Villa,2,1869,Fully Furnished,Good,wifi|parking|water|security,0.59,7,0.66,0.41,0.58,0.35,0.45,17000,23000
+NP-0331,2024,7,Lalitpur,Kupondole,27.6473,85.32691,1.297,House,4,823,Semi-Furnished,Excellent,wifi|parking|water|security,0.5,8,0.7,0.91,0.79,0.77,0.47,29500,38000
+NP-0332,2021,10,Butwal,Devinagar,27.73687,83.45202,4.116,Apartment,4,1241,Unfurnished,Excellent,wifi|parking|water|security,0.55,6,0.67,0.79,0.24,0.57,0.93,22500,24000
+NP-0333,2022,4,Butwal,Devinagar,27.72777,83.50566,6.436,Flat,2,762,Semi-Furnished,Excellent,wifi|parking|water|security,0.79,5,0.85,0.77,0.83,0.57,0.76,15000,17000
+NP-0334,2024,5,Butwal,Devinagar,27.62121,83.40911,9.574,Villa,3,2748,Unfurnished,Excellent,wifi|parking|water|security,0.56,5,0.61,0.85,0.47,0.29,0.89,23500,30500
+NP-0335,2025,2,Bhaktapur,Durbar Square,27.7206,85.47479,7.074,Flat,3,896,Fully Furnished,Average,wifi|parking|water|security,0.69,3,0.5,0.92,0.51,0.38,0.45,22000,30000
+NP-0336,2021,9,Pokhara,Lakeside,28.17666,84.03372,5.971,Apartment,2,980,Semi-Furnished,Good,wifi|parking|water|security,0.56,9,0.56,0.52,0.21,0.54,0.69,23000,24500
+NP-0337,2026,5,Lalitpur,Jawalakhel,27.73344,85.28062,9.366,Apartment,3,1364,Fully Furnished,Excellent,wifi|parking|water|security,0.71,4,0.92,0.5,0.39,0.48,0.71,32000,47000
+NP-0338,2024,2,Chitwan,Bharatpur,27.58182,84.39539,7.132,House,3,1609,Semi-Furnished,Average,wifi|parking|water|security,0.63,9,0.71,0.42,0.24,0.16,0.45,19000,24500
+NP-0339,2022,8,Pokhara,Mahendrapul,28.14675,83.94692,7.951,Flat,1,772,Semi-Furnished,Good,wifi|parking|water|security,0.42,6,0.64,0.58,0.59,0.65,0.73,15000,17000
+NP-0340,2024,5,Biratnagar,Main Road,26.51395,87.33489,9.28,House,3,863,Semi-Furnished,Average,wifi|parking|water|security,0.77,7,0.55,0.33,0.17,0.61,0.77,14000,18000
+NP-0341,2024,10,Pokhara,Mahendrapul,28.22634,83.94459,4.428,Flat,1,1065,Semi-Furnished,Good,wifi|parking|water|security,0.62,7,0.6,0.88,0.71,0.56,0.52,17000,22000
+NP-0342,2025,12,Kathmandu,Thamel,27.66011,85.4013,9.91,Villa,3,1689,Fully Furnished,Average,wifi|parking|water|security,0.69,7,0.94,0.47,0.83,0.42,0.96,30500,42000
+NP-0343,2025,9,Bhaktapur,Suryabinayak,27.71724,85.47445,6.765,Villa,3,1616,Semi-Furnished,Good,wifi|parking|water|security,0.86,6,0.84,0.36,0.76,0.17,0.85,22500,30500
+NP-0344,2022,9,Butwal,Devinagar,27.73445,83.40503,5.729,Flat,2,502,Fully Furnished,Excellent,wifi|parking|water|security,0.55,4,0.56,0.31,0.71,0.77,0.51,14000,16000
+NP-0345,2025,11,Pokhara,Lakeside,28.18631,83.95185,4.201,Flat,3,848,Semi-Furnished,Good,wifi|parking|water|security,0.36,9,0.77,0.4,0.6,0.64,0.81,17000,23000
+NP-0346,2026,6,Kathmandu,Balaju,27.72775,85.32945,1.29,Villa,2,2142,Fully Furnished,Average,wifi|parking|water|security,0.46,4,0.52,0.76,0.19,0.63,0.52,33500,49000
+NP-0347,2025,1,Pokhara,Lakeside,28.26851,83.93689,8.104,House,2,1522,Unfurnished,Excellent,wifi|parking|water|security,0.79,7,0.52,0.57,0.81,0.43,0.93,21000,29000
+NP-0348,2026,6,Biratnagar,Main Road,26.37563,87.19943,11.181,Villa,4,2905,Unfurnished,Good,wifi|parking|water|security,0.92,3,0.55,0.54,0.85,0.29,0.51,19000,28000
+NP-0349,2024,3,Bhaktapur,Suryabinayak,27.66748,85.42529,0.592,Apartment,3,700,Unfurnished,Excellent,wifi|parking|water|security,0.89,6,0.49,0.45,0.76,0.35,0.49,16500,21500
+NP-0350,2026,10,Kathmandu,Baneshwor,27.67971,85.34697,4.743,House,3,1270,Unfurnished,Excellent,wifi|parking|water|security,0.9,5,0.62,0.91,0.54,0.36,0.86,27500,40000
+NP-0351,2022,5,Chitwan,Bharatpur,27.59923,84.40888,9.48,Villa,5,1551,Semi-Furnished,Good,wifi|parking|water|security,0.9,5,0.52,0.39,0.58,0.3,0.78,26000,29500
+NP-0352,2025,5,Chitwan,Bharatpur,27.59495,84.29647,9.274,Villa,2,2044,Unfurnished,Average,wifi|parking|water|security,0.61,6,0.9,0.25,0.72,0.45,0.95,15000,20500
+NP-0353,2021,4,Kathmandu,Balaju,27.73621,85.29854,3.278,Apartment,2,1017,Unfurnished,Excellent,wifi|parking|water|security,0.42,7,0.94,0.49,0.49,0.26,0.92,30500,32500
+NP-0354,2026,8,Kathmandu,Balaju,27.76179,85.2448,9.238,Flat,2,870,Fully Furnished,Average,wifi|parking|water|security,0.47,9,0.62,0.89,0.32,0.59,0.67,23500,34000
+NP-0355,2025,12,Chitwan,Bharatpur,27.4993,84.40429,5.948,Apartment,5,1356,Semi-Furnished,Good,wifi|parking|water|security,0.53,5,0.85,0.55,0.25,0.76,0.75,21500,29500
+NP-0356,2024,9,Bhaktapur,Durbar Square,27.62835,85.4827,7.046,Villa,5,3070,Semi-Furnished,Excellent,wifi|parking|water|security,0.63,9,0.62,0.25,0.74,0.79,0.57,40500,52000
+NP-0357,2025,9,Butwal,Devinagar,27.67487,83.47232,3.662,Flat,2,728,Semi-Furnished,Good,wifi|parking|water|security,0.41,8,0.47,0.56,0.22,0.66,0.51,11500,15500
+NP-0358,2022,3,Biratnagar,Main Road,26.5078,87.33321,8.67,Villa,4,2007,Semi-Furnished,Average,wifi|parking|water|security,0.43,6,0.89,0.4,0.72,0.54,0.56,20500,23500
+NP-0359,2025,11,Lalitpur,Kupondole,27.663,85.29643,2.823,Villa,3,3038,Semi-Furnished,Excellent,wifi|parking|water|security,0.54,9,0.45,0.93,0.54,0.71,0.64,45500,62500
+NP-0360,2024,11,Bhaktapur,Durbar Square,27.64668,85.4229,2.788,House,4,1123,Fully Furnished,Excellent,wifi|parking|water|security,0.56,3,0.58,0.7,0.56,0.8,0.43,33500,43000
+NP-0361,2025,3,Butwal,Devinagar,27.64123,83.48853,7.643,Flat,3,625,Semi-Furnished,Excellent,wifi|parking|water|security,0.73,5,0.7,0.37,0.53,0.32,0.81,12500,17000
+NP-0362,2025,8,Biratnagar,Main Road,26.423,87.2856,3.557,Apartment,3,1321,Fully Furnished,Average,wifi|parking|water|security,0.87,3,0.82,0.31,0.62,0.47,0.55,16000,22000
+NP-0363,2026,11,Bhaktapur,Suryabinayak,27.66117,85.46484,3.62,House,2,1457,Unfurnished,Excellent,wifi|parking|water|security,0.38,3,0.42,0.68,0.52,0.53,0.71,21000,30500
+NP-0364,2025,8,Butwal,Devinagar,27.63698,83.43723,7.092,Apartment,5,925,Fully Furnished,Excellent,wifi|parking|water|security,0.89,7,0.41,0.41,0.63,0.28,0.81,19500,26500
+NP-0365,2026,11,Bhaktapur,Suryabinayak,27.62126,85.36341,8.564,Apartment,2,925,Unfurnished,Excellent,wifi|parking|water|security,0.4,6,0.49,0.73,0.76,0.4,0.49,16000,23500
+NP-0366,2024,11,Biratnagar,Main Road,26.39718,87.33271,8.638,Villa,2,1976,Unfurnished,Good,wifi|parking|water|security,0.72,4,0.86,0.6,0.51,0.72,0.46,15500,20000
+NP-0367,2024,4,Butwal,Devinagar,27.65386,83.52246,8.925,House,2,1052,Unfurnished,Average,wifi|parking|water|security,0.7,3,0.8,0.46,0.81,0.56,0.91,11000,14000
+NP-0368,2023,1,Biratnagar,Main Road,26.42707,87.23641,4.518,Villa,2,2210,Semi-Furnished,Excellent,wifi|parking|water|security,0.53,3,0.7,0.46,0.82,0.29,0.58,21000,25500
+NP-0369,2026,3,Pokhara,Mahendrapul,28.2494,83.92851,7.132,House,3,1608,Unfurnished,Average,wifi|parking|water|security,0.75,4,0.74,0.35,0.3,0.73,0.49,18000,26500
+NP-0370,2025,2,Lalitpur,Kupondole,27.67563,85.29979,3.086,House,5,1123,Semi-Furnished,Good,wifi|parking|water|security,0.52,7,0.76,0.75,0.27,0.81,0.43,31500,43500
+NP-0371,2023,3,Pokhara,Mahendrapul,28.14603,84.03208,8.41,Apartment,3,884,Semi-Furnished,Excellent,wifi|parking|water|security,0.74,9,0.62,0.76,0.25,0.54,0.9,23000,28000
+NP-0372,2021,1,Lalitpur,Kupondole,27.7325,85.39215,10.548,Apartment,3,901,Semi-Furnished,Good,wifi|parking|water|security,0.4,5,0.75,0.73,0.66,0.31,0.97,30000,32000
+NP-0373,2024,6,Bhaktapur,Durbar Square,27.63009,85.42886,4.55,Flat,1,1034,Fully Furnished,Excellent,wifi|parking|water|security,0.36,8,0.75,0.62,0.74,0.48,0.94,20000,26000
+NP-0374,2024,12,Biratnagar,Main Road,26.4533,87.25468,1.706,Villa,4,2883,Unfurnished,Good,wifi|parking|water|security,0.58,6,0.67,0.92,0.43,0.81,0.81,25000,32000
+NP-0375,2023,12,Butwal,Devinagar,27.62258,83.49091,9.577,House,2,1633,Semi-Furnished,Excellent,wifi|parking|water|security,0.48,5,0.92,0.6,0.27,0.35,0.71,21500,26000
+NP-0376,2026,5,Bhaktapur,Suryabinayak,27.7432,85.49154,10.069,Flat,1,560,Unfurnished,Average,wifi|parking|water|security,0.7,3,0.78,0.59,0.19,0.16,0.47,8500,12500
+NP-0377,2024,10,Butwal,Devinagar,27.66119,83.41592,5.366,House,4,832,Unfurnished,Excellent,wifi|parking|water|security,0.88,9,0.9,0.88,0.73,0.33,0.61,15000,19500
+NP-0378,2022,5,Pokhara,Lakeside,28.14012,83.93273,9.302,House,4,1388,Unfurnished,Excellent,wifi|parking|water|security,0.88,6,0.8,0.66,0.32,0.52,0.91,31500,35500
+NP-0379,2026,5,Pokhara,Lakeside,28.2728,84.03155,8.346,House,2,938,Unfurnished,Average,wifi|parking|water|security,0.76,3,0.53,0.62,0.66,0.29,0.46,13500,19500
+NP-0380,2021,9,Bhaktapur,Suryabinayak,27.68397,85.45778,3.11,Flat,2,551,Semi-Furnished,Average,wifi|parking|water|security,0.49,9,0.67,0.9,0.62,0.23,0.48,17000,18000
+NP-0381,2025,9,Biratnagar,Main Road,26.44071,87.20218,7.054,House,5,936,Semi-Furnished,Good,wifi|parking|water|security,0.87,6,0.86,0.76,0.77,0.43,0.45,18000,24500
+NP-0382,2025,3,Chitwan,Bharatpur,27.58319,84.34039,6.166,Villa,2,2467,Semi-Furnished,Good,wifi|parking|water|security,0.46,4,0.9,0.51,0.71,0.47,0.67,21000,29000
+NP-0383,2023,12,Lalitpur,Kupondole,27.66802,85.34864,2.571,Flat,1,962,Semi-Furnished,Excellent,wifi|parking|water|security,0.77,5,0.6,0.67,0.22,0.26,0.44,24000,29000
+NP-0384,2026,2,Pokhara,Mahendrapul,28.14942,83.9124,9.812,House,3,945,Fully Furnished,Excellent,wifi|parking|water|security,0.85,5,0.94,0.54,0.75,0.25,0.58,21500,31500
+NP-0385,2025,9,Biratnagar,Main Road,26.50394,87.25688,5.91,Apartment,5,993,Fully Furnished,Excellent,wifi|parking|water|security,0.52,6,0.5,0.34,0.17,0.76,0.8,22000,30000
+NP-0386,2026,1,Pokhara,Lakeside,28.1846,83.93462,5.717,Apartment,3,1110,Semi-Furnished,Good,wifi|parking|water|security,0.61,3,0.66,0.91,0.45,0.45,0.79,20500,30000
+NP-0387,2022,11,Lalitpur,Kupondole,27.73353,85.32854,8.319,Apartment,3,1035,Fully Furnished,Excellent,wifi|parking|water|security,0.38,9,0.63,0.92,0.33,0.32,0.92,40500,46000
+NP-0388,2024,10,Lalitpur,Kupondole,27.61963,85.28806,5.656,Flat,1,890,Fully Furnished,Average,wifi|parking|water|security,0.54,3,0.71,0.81,0.37,0.56,0.84,20000,25500
+NP-0389,2025,2,Pokhara,Lakeside,28.28701,84.03729,9.986,Villa,5,2046,Semi-Furnished,Average,wifi|parking|water|security,0.59,4,0.62,0.9,0.54,0.42,0.68,28500,39000
+NP-0390,2021,8,Chitwan,Bharatpur,27.51293,84.40814,5.614,Villa,3,2393,Unfurnished,Excellent,wifi|parking|water|security,0.64,6,0.72,0.55,0.61,0.78,0.58,27500,29500
+NP-0391,2025,7,Biratnagar,Main Road,26.37935,87.1958,11.11,Flat,3,765,Fully Furnished,Average,wifi|parking|water|security,0.81,3,0.74,0.4,0.82,0.4,0.76,13000,17500
+NP-0392,2020,5,Bhaktapur,Suryabinayak,27.66753,85.48923,5.865,Flat,3,895,Unfurnished,Good,wifi|parking|water|security,0.92,3,0.51,0.49,0.6,0.5,0.57,23000,23000
+NP-0393,2024,11,Pokhara,Mahendrapul,28.23327,83.94175,5.038,House,3,1533,Semi-Furnished,Excellent,wifi|parking|water|security,0.77,3,0.51,0.81,0.3,0.41,0.66,31000,40000
+NP-0394,2022,11,Kathmandu,Balaju,27.64948,85.24804,10.613,Apartment,4,1198,Unfurnished,Good,wifi|parking|water|security,0.54,9,0.8,0.61,0.23,0.84,0.5,31500,36000
+NP-0395,2026,2,Kathmandu,Kalanki,27.70942,85.33537,1.415,Apartment,4,1065,Unfurnished,Average,wifi|parking|water|security,0.49,8,0.48,0.45,0.77,0.16,0.67,20500,30000
+NP-0396,2021,9,Bhaktapur,Suryabinayak,27.73028,85.38443,7.962,House,5,1731,Semi-Furnished,Good,wifi|parking|water|security,0.75,3,0.73,0.84,0.75,0.28,0.91,42500,45500
+NP-0397,2024,9,Biratnagar,Main Road,26.50104,87.27686,5.421,Flat,2,891,Semi-Furnished,Excellent,wifi|parking|water|security,0.84,9,0.93,0.93,0.47,0.38,0.98,16500,21000
+NP-0398,2024,10,Lalitpur,Patan,27.70797,85.38088,7.778,Apartment,2,707,Fully Furnished,Good,wifi|parking|water|security,0.69,7,0.61,0.5,0.48,0.21,0.86,22500,29000
+NP-0399,2023,1,Kathmandu,Baneshwor,27.74944,85.28474,5.271,Apartment,4,761,Unfurnished,Good,wifi|parking|water|security,0.89,7,0.48,0.76,0.43,0.19,0.47,25000,30500
+NP-0400,2026,3,Butwal,Devinagar,27.76732,83.51514,9.965,Flat,3,509,Fully Furnished,Excellent,wifi|parking|water|security,0.68,5,0.69,0.49,0.3,0.38,0.84,12500,18000
+NP-0401,2024,8,Butwal,Devinagar,27.751,83.52724,9.619,Apartment,5,1157,Semi-Furnished,Good,wifi|parking|water|security,0.66,6,0.67,0.84,0.32,0.84,0.86,18500,24000
+NP-0402,2021,8,Kathmandu,Balaju,27.75369,85.30515,4.462,Villa,4,2276,Fully Furnished,Excellent,wifi|parking|water|security,0.94,4,0.71,0.66,0.51,0.5,0.53,62500,66500
+NP-0403,2024,8,Chitwan,Bharatpur,27.5212,84.33493,2.093,House,3,1325,Unfurnished,Average,wifi|parking|water|security,0.91,7,0.4,0.83,0.32,0.28,0.75,17000,22000
+NP-0404,2025,11,Butwal,Devinagar,27.70601,83.49459,4.605,Flat,1,849,Fully Furnished,Average,wifi|parking|water|security,0.61,4,0.49,0.38,0.6,0.62,0.78,9500,13000
+NP-0405,2024,8,Bhaktapur,Durbar Square,27.62021,85.41693,5.788,Apartment,2,1194,Semi-Furnished,Excellent,wifi|parking|water|security,0.85,8,0.77,0.57,0.83,0.17,0.86,23500,30000
+NP-0406,2025,7,Lalitpur,Kupondole,27.68242,85.32925,2.664,Villa,5,1484,Semi-Furnished,Average,wifi|parking|water|security,0.62,5,0.86,0.79,0.75,0.23,0.95,30500,42000
+NP-0407,2023,12,Butwal,Devinagar,27.65954,83.38301,7.847,Apartment,3,1034,Fully Furnished,Excellent,wifi|parking|water|security,0.61,4,0.5,0.73,0.48,0.2,0.5,20000,24000
+NP-0408,2023,11,Biratnagar,Main Road,26.39309,87.30527,7.399,Apartment,3,1250,Unfurnished,Excellent,wifi|parking|water|security,0.57,8,0.81,0.35,0.58,0.22,0.98,17000,20500
+NP-0409,2024,7,Butwal,Devinagar,27.73717,83.49751,6.368,Villa,5,2084,Semi-Furnished,Average,wifi|parking|water|security,0.78,6,0.83,0.45,0.69,0.51,0.76,18500,24000
+NP-0410,2026,5,Biratnagar,Main Road,26.38189,87.25195,8.097,Villa,4,1496,Fully Furnished,Excellent,wifi|parking|water|security,0.73,6,0.65,0.48,0.31,0.55,0.89,23000,33500
+NP-0411,2025,7,Butwal,Devinagar,27.68319,83.48473,4.044,Apartment,4,679,Semi-Furnished,Average,wifi|parking|water|security,0.44,5,0.48,0.55,0.48,0.45,0.5,11000,15000
+NP-0412,2026,4,Bhaktapur,Suryabinayak,27.65354,85.44143,2.254,Flat,1,1081,Semi-Furnished,Good,wifi|parking|water|security,0.51,5,0.92,0.61,0.34,0.36,0.49,16000,23000
+NP-0413,2023,4,Pokhara,Mahendrapul,28.26246,83.99746,5.992,Flat,2,754,Fully Furnished,Excellent,wifi|parking|water|security,0.77,5,0.91,0.26,0.8,0.78,0.5,20000,24000
+NP-0414,2025,4,Butwal,Devinagar,27.6552,83.44183,5.023,Apartment,4,780,Unfurnished,Excellent,wifi|parking|water|security,0.52,3,0.68,0.38,0.54,0.81,0.84,12500,17000
+NP-0415,2023,9,Chitwan,Sauraha,27.52553,84.34627,0.877,Villa,3,2399,Fully Furnished,Good,wifi|parking|water|security,0.62,6,0.48,0.91,0.66,0.47,0.75,30500,37000
+NP-0416,2020,3,Bhaktapur,Durbar Square,27.64159,85.44338,3.533,Flat,3,750,Semi-Furnished,Good,wifi|parking|water|security,0.49,8,0.89,0.76,0.37,0.18,0.5,23500,23500
+NP-0417,2020,5,Pokhara,Mahendrapul,28.26833,83.97516,6.61,House,2,1231,Fully Furnished,Average,wifi|parking|water|security,0.78,9,0.48,0.72,0.83,0.36,0.76,26000,26000
+NP-0418,2022,4,Butwal,Devinagar,27.63751,83.47703,7.502,Flat,2,733,Unfurnished,Excellent,wifi|parking|water|security,0.75,4,0.91,0.6,0.42,0.5,0.97,13000,15000
+NP-0419,2026,1,Butwal,Devinagar,27.67273,83.44106,3.115,Villa,4,1729,Semi-Furnished,Excellent,wifi|parking|water|security,0.9,6,0.87,0.84,0.32,0.45,0.43,19500,28500
+NP-0420,2022,11,Bhaktapur,Suryabinayak,27.73578,85.44094,7.286,Villa,2,2608,Fully Furnished,Good,wifi|parking|water|security,0.52,7,0.56,0.64,0.41,0.33,0.76,38500,43500
+NP-0421,2024,10,Chitwan,Bharatpur,27.58759,84.36731,6.631,Villa,5,2349,Semi-Furnished,Good,wifi|parking|water|security,0.43,5,0.81,0.34,0.4,0.41,0.58,28500,36500
+NP-0422,2024,2,Chitwan,Sauraha,27.59382,84.30559,8.647,Flat,3,629,Fully Furnished,Good,wifi|parking|water|security,0.48,6,0.51,0.59,0.43,0.38,0.79,15500,20000
+NP-0423,2023,5,Lalitpur,Jawalakhel,27.63577,85.39051,6.97,Flat,1,622,Unfurnished,Excellent,wifi|parking|water|security,0.72,6,0.7,0.71,0.2,0.46,0.48,16000,19500
+NP-0424,2025,10,Lalitpur,Jawalakhel,27.62626,85.26582,6.836,Flat,2,939,Semi-Furnished,Good,wifi|parking|water|security,0.64,8,0.8,0.53,0.65,0.22,0.53,19500,26500
+NP-0425,2024,9,Butwal,Devinagar,27.74771,83.37576,8.895,Apartment,3,643,Semi-Furnished,Average,wifi|parking|water|security,0.47,3,0.6,0.7,0.31,0.17,0.61,12000,15500
+NP-0426,2026,2,Lalitpur,Patan,27.63088,85.39013,7.154,Villa,2,2569,Semi-Furnished,Average,wifi|parking|water|security,0.92,9,0.88,0.55,0.34,0.41,0.42,26500,39000
+NP-0427,2025,11,Biratnagar,Main Road,26.51033,87.24471,6.973,Villa,2,2355,Unfurnished,Excellent,wifi|parking|water|security,0.92,5,0.41,0.55,0.35,0.24,0.5,18500,25500
+NP-0428,2024,5,Lalitpur,Patan,27.68945,85.26765,6.571,House,4,926,Semi-Furnished,Good,wifi|parking|water|security,0.62,9,0.67,0.92,0.26,0.74,0.93,29000,37500
+NP-0429,2026,3,Butwal,Devinagar,27.63644,83.39284,8.932,Flat,2,890,Fully Furnished,Excellent,wifi|parking|water|security,0.47,5,0.94,0.64,0.22,0.73,0.55,14500,21000
+NP-0430,2025,10,Pokhara,Mahendrapul,28.17655,84.02111,5.062,Villa,2,1883,Semi-Furnished,Good,wifi|parking|water|security,0.89,3,0.84,0.62,0.28,0.47,0.69,23000,31500
+NP-0431,2024,11,Lalitpur,Patan,27.71716,85.30129,6.886,Apartment,5,1194,Semi-Furnished,Excellent,wifi|parking|water|security,0.47,3,0.55,0.61,0.35,0.38,0.71,37000,47500
+NP-0432,2026,9,Pokhara,Lakeside,28.17864,83.96149,4.175,House,3,902,Unfurnished,Good,wifi|parking|water|security,0.81,5,0.69,0.8,0.75,0.7,0.68,15000,22000
+NP-0433,2024,6,Chitwan,Bharatpur,27.45457,84.29576,10.095,Apartment,2,910,Semi-Furnished,Excellent,wifi|parking|water|security,0.38,8,0.74,0.61,0.63,0.49,0.52,17000,22000
+NP-0434,2026,9,Biratnagar,Main Road,26.43637,87.22641,4.862,Flat,1,588,Unfurnished,Good,wifi|parking|water|security,0.81,4,0.44,0.72,0.23,0.68,0.92,8000,11000
+NP-0435,2026,7,Bhaktapur,Suryabinayak,27.66607,85.40834,2.183,Villa,2,1743,Unfurnished,Average,wifi|parking|water|security,0.83,4,0.46,0.27,0.56,0.43,0.69,15000,22000
+NP-0436,2025,3,Pokhara,Lakeside,28.25454,84.03519,6.97,Flat,3,833,Unfurnished,Good,wifi|parking|water|security,0.73,8,0.91,0.79,0.46,0.34,0.79,15500,21500
+NP-0437,2025,8,Kathmandu,Balaju,27.67145,85.2783,6.792,House,5,805,Fully Furnished,Good,wifi|parking|water|security,0.88,4,0.53,0.79,0.46,0.7,0.68,34500,47500
+NP-0438,2022,1,Chitwan,Sauraha,27.52749,84.27623,7.691,House,3,1591,Fully Furnished,Good,wifi|parking|water|security,0.52,5,0.63,0.32,0.45,0.76,0.53,26500,30000
+NP-0439,2022,12,Biratnagar,Main Road,26.46785,87.30156,3.419,Apartment,4,1123,Unfurnished,Excellent,wifi|parking|water|security,0.86,5,0.6,0.82,0.38,0.4,0.81,20500,23000
+NP-0440,2022,9,Kathmandu,Thamel,27.78575,85.30248,7.911,Apartment,5,731,Semi-Furnished,Good,wifi|parking|water|security,0.42,9,0.74,0.37,0.5,0.53,0.94,30500,34500
+NP-0441,2024,4,Chitwan,Sauraha,27.47844,84.35845,5.649,Flat,2,1076,Semi-Furnished,Average,wifi|parking|water|security,0.82,7,0.83,0.52,0.81,0.62,0.48,14000,18000
+NP-0442,2023,2,Bhaktapur,Durbar Square,27.67941,85.43518,1.075,House,3,1596,Unfurnished,Excellent,wifi|parking|water|security,0.7,9,0.47,0.62,0.35,0.71,0.66,30000,36000
+NP-0443,2024,8,Biratnagar,Main Road,26.39248,87.21299,8.879,Villa,5,3142,Fully Furnished,Excellent,wifi|parking|water|security,0.38,7,0.65,0.4,0.7,0.73,0.85,36000,46000
+NP-0444,2026,3,Chitwan,Sauraha,27.53662,84.37933,2.615,Villa,2,2987,Fully Furnished,Average,wifi|parking|water|security,0.64,4,0.67,0.74,0.41,0.63,0.7,24500,36000
+NP-0445,2025,9,Bhaktapur,Durbar Square,27.62869,85.48004,6.828,House,3,1388,Fully Furnished,Good,wifi|parking|water|security,0.74,3,0.4,0.88,0.62,0.51,0.64,28000,38500
+NP-0446,2026,9,Lalitpur,Jawalakhel,27.59595,85.31201,7.1,House,5,878,Semi-Furnished,Excellent,wifi|parking|water|security,0.61,8,0.41,0.83,0.28,0.83,0.95,29500,43000
+NP-0447,2020,11,Lalitpur,Jawalakhel,27.62312,85.3976,8.204,Apartment,3,904,Unfurnished,Excellent,wifi|parking|water|security,0.93,7,0.78,0.61,0.27,0.58,0.56,30000,30000
+NP-0448,2024,11,Kathmandu,Baneshwor,27.76143,85.36022,6.074,Flat,1,1074,Fully Furnished,Excellent,wifi|parking|water|security,0.75,4,0.66,0.75,0.18,0.54,0.59,31000,40000
+NP-0449,2026,5,Biratnagar,Main Road,26.38587,87.25431,7.611,House,4,1274,Fully Furnished,Average,wifi|parking|water|security,0.76,7,0.79,0.52,0.67,0.41,0.66,18000,26000
+NP-0450,2021,4,Pokhara,Lakeside,28.25212,84.00821,5.221,Apartment,3,1054,Semi-Furnished,Average,wifi|parking|water|security,0.55,9,0.49,0.6,0.75,0.18,0.93,24000,25500
+NP-0451,2024,9,Kathmandu,Kalanki,27.6543,85.28592,7.936,Flat,3,531,Semi-Furnished,Good,wifi|parking|water|security,0.6,4,0.9,0.65,0.42,0.67,0.47,20000,25500
+NP-0452,2026,12,Bhaktapur,Suryabinayak,27.64599,85.42329,2.854,House,5,1329,Fully Furnished,Good,wifi|parking|water|security,0.74,6,0.56,0.75,0.49,0.47,0.48,29000,42000
+NP-0453,2024,2,Bhaktapur,Durbar Square,27.74294,85.44225,8.093,Villa,2,2074,Fully Furnished,Average,wifi|parking|water|security,0.86,7,0.68,0.7,0.58,0.17,0.9,28000,36000
+NP-0454,2025,5,Pokhara,Lakeside,28.22127,83.97121,1.916,Villa,3,2397,Fully Furnished,Excellent,wifi|parking|water|security,0.68,5,0.43,0.78,0.29,0.76,0.93,38000,52000
+NP-0455,2024,4,Kathmandu,Balaju,27.69899,85.26444,6.203,Apartment,4,1324,Semi-Furnished,Excellent,wifi|parking|water|security,0.88,7,0.88,0.65,0.61,0.19,0.81,39000,50000
+NP-0456,2024,6,Lalitpur,Jawalakhel,27.72667,85.38474,9.587,House,3,952,Fully Furnished,Average,wifi|parking|water|security,0.49,4,0.73,0.57,0.19,0.68,0.8,25500,32500
+NP-0457,2024,3,Kathmandu,Baneshwor,27.74711,85.28124,5.364,Flat,1,929,Semi-Furnished,Excellent,wifi|parking|water|security,0.64,5,0.66,0.83,0.47,0.49,0.8,22000,28500
+NP-0458,2022,5,Lalitpur,Jawalakhel,27.65866,85.27713,4.685,Villa,5,2683,Semi-Furnished,Excellent,wifi|parking|water|security,0.81,5,0.55,0.73,0.43,0.45,0.8,59500,67500
+NP-0459,2021,7,Biratnagar,Main Road,26.4789,87.19289,8.385,House,2,1372,Semi-Furnished,Excellent,wifi|parking|water|security,0.86,3,0.66,0.74,0.77,0.82,0.78,24000,25500
+NP-0460,2021,11,Bhaktapur,Suryabinayak,27.59677,85.49533,10.479,Apartment,2,822,Unfurnished,Excellent,wifi|parking|water|security,0.56,7,0.41,0.74,0.82,0.62,0.81,20000,21500
+NP-0461,2025,1,Kathmandu,Baneshwor,27.64783,85.3966,10.517,Flat,2,709,Fully Furnished,Good,wifi|parking|water|security,0.56,9,0.86,0.28,0.57,0.62,0.57,21000,28500
+NP-0462,2024,3,Kathmandu,Kalanki,27.7151,85.35505,3.066,Apartment,2,1335,Unfurnished,Good,wifi|parking|water|security,0.78,8,0.6,0.52,0.78,0.47,0.51,22500,29000
+NP-0463,2023,10,Butwal,Devinagar,27.63121,83.39393,9.337,Flat,2,772,Fully Furnished,Excellent,wifi|parking|water|security,0.92,9,0.72,0.44,0.37,0.22,0.57,15500,18500
+NP-0464,2024,10,Lalitpur,Jawalakhel,27.72336,85.26353,9.37,House,2,824,Semi-Furnished,Average,wifi|parking|water|security,0.8,5,0.88,0.32,0.85,0.62,0.44,19500,25000
+NP-0465,2026,8,Pokhara,Lakeside,28.26719,84.0157,7.05,Apartment,4,1114,Unfurnished,Good,wifi|parking|water|security,0.6,7,0.62,0.54,0.54,0.76,0.89,18000,26500
+NP-0466,2024,2,Kathmandu,Kalanki,27.74635,85.28313,5.166,House,4,1724,Fully Furnished,Good,wifi|parking|water|security,0.41,5,0.54,0.75,0.8,0.62,0.41,42500,54500
+NP-0467,2026,7,Pokhara,Mahendrapul,28.25801,84.04794,8.141,Villa,3,3095,Semi-Furnished,Good,wifi|parking|water|security,0.51,3,0.68,0.42,0.55,0.63,0.79,26500,38500
+NP-0468,2026,6,Kathmandu,Balaju,27.71908,85.34374,1.955,Villa,3,1667,Unfurnished,Excellent,wifi|parking|water|security,0.93,9,0.76,0.51,0.51,0.67,0.73,28000,41000
+NP-0469,2025,12,Butwal,Devinagar,27.77838,83.42745,8.954,Flat,3,859,Fully Furnished,Excellent,wifi|parking|water|security,0.46,3,0.77,0.62,0.53,0.74,0.76,15500,21500
+NP-0470,2022,8,Butwal,Devinagar,27.66988,83.39309,6.385,Apartment,3,824,Semi-Furnished,Good,wifi|parking|water|security,0.53,7,0.78,0.89,0.3,0.62,0.79,16000,18000
+NP-0471,2022,4,Kathmandu,Baneshwor,27.74743,85.38238,6.657,Villa,3,1474,Unfurnished,Excellent,wifi|parking|water|security,0.82,5,0.46,0.95,0.36,0.25,0.9,35500,40500
+NP-0472,2026,12,Chitwan,Bharatpur,27.58181,84.34209,5.981,Apartment,3,1244,Semi-Furnished,Average,wifi|parking|water|security,0.87,6,0.91,0.29,0.21,0.29,0.87,16000,23000
+NP-0473,2026,1,Biratnagar,Main Road,26.51995,87.26727,7.514,Villa,4,2454,Semi-Furnished,Good,wifi|parking|water|security,0.72,4,0.56,0.92,0.34,0.66,0.42,23500,34500
+NP-0474,2025,10,Lalitpur,Jawalakhel,27.58228,85.32579,8.51,Villa,2,2056,Unfurnished,Excellent,wifi|parking|water|security,0.74,4,0.67,0.41,0.41,0.74,0.66,28000,38500
+NP-0475,2022,4,Bhaktapur,Durbar Square,27.74172,85.47223,8.904,Flat,3,624,Unfurnished,Excellent,wifi|parking|water|security,0.52,3,0.53,0.56,0.56,0.64,0.84,19500,22000
+NP-0476,2025,10,Biratnagar,Main Road,26.49447,87.26578,4.705,Flat,2,849,Fully Furnished,Average,wifi|parking|water|security,0.62,8,0.5,0.89,0.79,0.84,0.56,14000,19000
+NP-0477,2024,8,Butwal,Devinagar,27.63346,83.48479,8.226,Villa,4,1468,Semi-Furnished,Average,wifi|parking|water|security,0.8,3,0.68,0.63,0.75,0.21,0.81,17000,22000
+NP-0478,2023,5,Butwal,Devinagar,27.71031,83.52026,7.176,House,3,1023,Unfurnished,Excellent,wifi|parking|water|security,0.74,4,0.81,0.33,0.19,0.53,0.95,15000,18000
+NP-0479,2022,5,Kathmandu,Kalanki,27.76988,85.2627,8.409,Apartment,5,1063,Fully Furnished,Average,wifi|parking|water|security,0.78,4,0.41,0.55,0.57,0.33,0.86,40500,46000
+NP-0480,2023,7,Bhaktapur,Durbar Square,27.64866,85.4862,6.085,Flat,1,795,Unfurnished,Good,wifi|parking|water|security,0.47,7,0.57,0.64,0.64,0.33,0.68,13500,16500
+NP-0481,2026,7,Kathmandu,Balaju,27.73742,85.38846,6.731,Apartment,5,1056,Unfurnished,Excellent,wifi|parking|water|security,0.87,5,0.54,0.75,0.83,0.39,0.93,28000,40500
+NP-0482,2024,9,Biratnagar,Main Road,26.42079,87.32526,6.385,Flat,2,832,Unfurnished,Good,wifi|parking|water|security,0.71,4,0.42,0.77,0.49,0.4,0.9,11500,14500
+NP-0483,2026,9,Chitwan,Bharatpur,27.48085,84.33695,5.628,Villa,3,2692,Unfurnished,Excellent,wifi|parking|water|security,0.45,5,0.87,0.71,0.23,0.7,0.75,24000,35000
+NP-0484,2023,12,Pokhara,Mahendrapul,28.23427,83.97989,2.8,Villa,2,1711,Fully Furnished,Average,wifi|parking|water|security,0.77,5,0.58,0.47,0.41,0.68,0.69,24500,29500
+NP-0485,2026,7,Bhaktapur,Durbar Square,27.74469,85.40341,8.596,Flat,3,522,Fully Furnished,Excellent,wifi|parking|water|security,0.7,7,0.67,0.71,0.46,0.45,0.53,18500,27000
+NP-0486,2026,8,Pokhara,Mahendrapul,28.16207,83.93982,6.933,Villa,2,1933,Unfurnished,Excellent,wifi|parking|water|security,0.41,9,0.45,0.55,0.47,0.15,0.42,20000,29000
+NP-0487,2024,3,Butwal,Devinagar,27.65838,83.42937,4.989,House,5,1457,Fully Furnished,Excellent,wifi|parking|water|security,0.72,3,0.9,0.94,0.28,0.74,0.57,29000,37000
+NP-0488,2026,11,Chitwan,Sauraha,27.46242,84.43231,10.693,House,2,1374,Semi-Furnished,Excellent,wifi|parking|water|security,0.9,6,0.64,0.46,0.25,0.37,0.64,19000,27500
+NP-0489,2025,1,Biratnagar,Main Road,26.42772,87.27186,2.756,Villa,5,3070,Unfurnished,Excellent,wifi|parking|water|security,0.85,4,0.91,0.63,0.36,0.57,0.6,25500,35000
+NP-0490,2024,10,Butwal,Devinagar,27.66232,83.52144,8.332,Flat,1,563,Fully Furnished,Average,wifi|parking|water|security,0.59,9,0.49,0.31,0.26,0.84,0.52,9000,11500
+NP-0491,2024,12,Biratnagar,Main Road,26.50448,87.21243,8.266,Apartment,5,1222,Semi-Furnished,Excellent,wifi|parking|water|security,0.4,6,0.43,0.31,0.34,0.78,0.8,21000,27000
+NP-0492,2026,7,Biratnagar,Main Road,26.47139,87.24987,3.029,Apartment,2,1054,Semi-Furnished,Average,wifi|parking|water|security,0.56,8,0.78,0.62,0.24,0.37,0.93,12500,18500
+NP-0493,2025,8,Butwal,Devinagar,27.71596,83.43567,2.167,House,2,1553,Fully Furnished,Average,wifi|parking|water|security,0.76,4,0.7,0.85,0.75,0.66,0.69,17000,23000
+NP-0494,2025,10,Kathmandu,Baneshwor,27.68935,85.38823,7.041,Apartment,5,1085,Unfurnished,Excellent,wifi|parking|water|security,0.71,6,0.59,0.64,0.71,0.6,0.59,30000,41000
+NP-0495,2025,8,Bhaktapur,Durbar Square,27.68798,85.38675,4.641,Flat,3,935,Fully Furnished,Good,wifi|parking|water|security,0.44,9,0.6,0.86,0.5,0.46,0.55,22500,30500
+NP-0496,2024,9,Butwal,Devinagar,27.72879,83.49536,5.631,House,2,1534,Unfurnished,Average,wifi|parking|water|security,0.64,4,0.87,0.31,0.22,0.24,0.95,13000,16500
+NP-0497,2024,5,Kathmandu,Baneshwor,27.71655,85.2491,7.373,Villa,5,2070,Unfurnished,Excellent,wifi|parking|water|security,0.85,7,0.7,0.85,0.4,0.5,0.98,45000,58000
+NP-0498,2024,5,Pokhara,Mahendrapul,28.24751,84.04532,7.211,Flat,3,513,Unfurnished,Good,wifi|parking|water|security,0.53,9,0.79,0.29,0.16,0.58,0.59,12500,16000
+NP-0499,2021,5,Butwal,Devinagar,27.7597,83.50982,8.985,House,5,1293,Semi-Furnished,Good,wifi|parking|water|security,0.5,8,0.62,0.86,0.27,0.65,0.68,24000,25500
+NP-0500,2023,6,Biratnagar,Main Road,26.50805,87.24432,6.756,Apartment,2,1292,Fully Furnished,Excellent,wifi|parking|water|security,0.74,6,0.49,0.35,0.23,0.64,0.58,22000,26500
+NP-0501,2020,10,Lalitpur,Patan,27.67274,85.40263,7.83,Villa,5,2001,Fully Furnished,Average,wifi|parking|water|security,0.42,7,0.86,0.56,0.58,0.54,0.66,52500,52500
+NP-0502,2026,12,Pokhara,Lakeside,28.19874,83.98786,1.227,Flat,2,789,Fully Furnished,Excellent,wifi|parking|water|security,0.48,3,0.55,0.44,0.45,0.82,0.68,19500,28500
+NP-0503,2023,6,Bhaktapur,Durbar Square,27.69494,85.39062,4.687,Apartment,3,893,Unfurnished,Excellent,wifi|parking|water|security,0.62,5,0.65,0.63,0.29,0.29,0.68,21500,26000
+NP-0504,2023,12,Biratnagar,Main Road,26.44689,87.25765,1.541,Apartment,3,1293,Semi-Furnished,Average,wifi|parking|water|security,0.72,7,0.43,0.74,0.58,0.28,0.76,18000,21500
+NP-0505,2024,7,Butwal,Devinagar,27.64489,83.49324,7.559,Apartment,5,619,Unfurnished,Excellent,wifi|parking|water|security,0.7,3,0.54,0.29,0.49,0.52,0.78,12500,16000
+NP-0506,2026,8,Kathmandu,Kalanki,27.65707,85.34411,6.973,House,4,1345,Fully Furnished,Average,wifi|parking|water|security,0.92,9,0.52,0.78,0.15,0.34,0.79,32000,46500
+NP-0507,2025,3,Kathmandu,Baneshwor,27.79461,85.26789,10.226,Flat,1,653,Semi-Furnished,Good,wifi|parking|water|security,0.71,3,0.78,0.37,0.39,0.43,0.57,14500,20000
+NP-0508,2026,10,Bhaktapur,Durbar Square,27.62652,85.38618,6.551,House,2,1209,Unfurnished,Good,wifi|parking|water|security,0.68,4,0.68,0.43,0.69,0.79,0.98,14500,21500
+NP-0509,2024,8,Pokhara,Lakeside,28.28724,83.91344,11.158,Flat,2,564,Fully Furnished,Average,wifi|parking|water|security,0.44,8,0.58,0.33,0.58,0.82,0.76,15000,19000
+NP-0510,2025,10,Pokhara,Lakeside,28.14038,83.94457,8.684,Apartment,4,940,Unfurnished,Average,wifi|parking|water|security,0.44,9,0.54,0.78,0.73,0.43,0.47,17000,23000
+NP-0511,2024,1,Pokhara,Mahendrapul,28.25353,84.00401,5.207,Apartment,2,1293,Unfurnished,Average,wifi|parking|water|security,0.52,6,0.86,0.86,0.23,0.39,0.92,18500,24000
+NP-0512,2026,2,Kathmandu,Balaju,27.7437,85.30032,3.757,Apartment,4,780,Unfurnished,Excellent,wifi|parking|water|security,0.78,7,0.94,0.82,0.6,0.3,0.55,23500,34500
+NP-0513,2022,12,Pokhara,Mahendrapul,28.28041,83.98069,7.889,Apartment,2,703,Semi-Furnished,Excellent,wifi|parking|water|security,0.37,8,0.48,0.44,0.39,0.3,0.93,20000,22500
+NP-0514,2026,2,Biratnagar,Main Road,26.44342,87.20224,6.999,Villa,2,2322,Unfurnished,Average,wifi|parking|water|security,0.45,5,0.82,0.94,0.64,0.83,0.96,14000,20500
+NP-0515,2025,3,Biratnagar,Main Road,26.4519,87.34302,7.091,Apartment,5,1156,Fully Furnished,Average,wifi|parking|water|security,0.53,8,0.59,0.56,0.57,0.73,0.48,19500,26500
+NP-0516,2025,1,Kathmandu,Thamel,27.71134,85.36428,4.018,Apartment,2,1089,Fully Furnished,Excellent,wifi|parking|water|security,0.76,6,0.88,0.69,0.76,0.77,0.89,33000,45000
+NP-0517,2024,12,Biratnagar,Main Road,26.40837,87.24932,5.394,Flat,3,793,Semi-Furnished,Average,wifi|parking|water|security,0.74,8,0.72,0.4,0.38,0.46,0.67,11500,15000
+NP-0518,2021,1,Bhaktapur,Durbar Square,27.67167,85.3634,6.539,Apartment,2,1376,Semi-Furnished,Excellent,wifi|parking|water|security,0.38,5,0.9,0.35,0.29,0.41,0.88,29500,31500
+NP-0519,2026,8,Butwal,Devinagar,27.62681,83.43639,8.222,Flat,3,992,Unfurnished,Average,wifi|parking|water|security,0.42,4,0.61,0.84,0.44,0.17,0.85,11000,16000
+NP-0520,2022,4,Biratnagar,Main Road,26.49025,87.19892,8.381,House,2,1377,Unfurnished,Average,wifi|parking|water|security,0.49,8,0.86,0.55,0.34,0.19,0.88,15500,17500
+NP-0521,2026,12,Kathmandu,Baneshwor,27.71234,85.26515,5.818,Apartment,5,1304,Unfurnished,Average,wifi|parking|water|security,0.68,4,0.56,0.58,0.55,0.62,0.48,24500,35500
+NP-0522,2026,4,Chitwan,Sauraha,27.55177,84.37657,3.35,Flat,2,923,Unfurnished,Average,wifi|parking|water|security,0.73,9,0.64,0.44,0.73,0.65,0.85,9500,14000
+NP-0523,2025,8,Pokhara,Mahendrapul,28.16885,83.91058,8.636,House,4,1271,Unfurnished,Excellent,wifi|parking|water|security,0.59,5,0.89,0.88,0.64,0.82,0.71,23500,32500
+NP-0524,2025,1,Pokhara,Lakeside,28.19245,84.04391,6.023,House,3,1481,Unfurnished,Good,wifi|parking|water|security,0.47,6,0.8,0.47,0.83,0.73,0.94,19000,26000
+NP-0525,2023,9,Butwal,Devinagar,27.74595,83.4086,6.432,Flat,1,590,Fully Furnished,Excellent,wifi|parking|water|security,0.46,7,0.58,0.88,0.78,0.36,0.89,12500,15000
+NP-0526,2025,6,Lalitpur,Jawalakhel,27.64665,85.34672,2.555,Villa,3,1472,Fully Furnished,Good,wifi|parking|water|security,0.67,3,0.45,0.45,0.44,0.61,0.64,29000,39500
+NP-0527,2023,12,Butwal,Devinagar,27.74537,83.41647,5.939,Villa,5,3104,Unfurnished,Good,wifi|parking|water|security,0.83,9,0.92,0.89,0.8,0.29,0.81,25000,30000
+NP-0528,2026,3,Bhaktapur,Suryabinayak,27.74996,85.38288,9.92,Flat,1,893,Semi-Furnished,Good,wifi|parking|water|security,0.73,4,0.69,0.84,0.22,0.28,0.88,15000,22000
+NP-0529,2025,5,Butwal,Devinagar,27.6559,83.49427,6.674,Apartment,4,647,Fully Furnished,Average,wifi|parking|water|security,0.58,6,0.92,0.62,0.6,0.76,0.6,13500,18500
+NP-0530,2024,9,Biratnagar,Main Road,26.49904,87.22368,7.052,Apartment,2,668,Fully Furnished,Excellent,wifi|parking|water|security,0.44,3,0.59,0.62,0.47,0.62,0.44,16500,21500
+NP-0531,2025,5,Butwal,Devinagar,27.715,83.49962,5.321,Flat,1,761,Semi-Furnished,Average,wifi|parking|water|security,0.58,3,0.53,0.58,0.47,0.81,0.43,8500,11500
+NP-0532,2026,2,Butwal,Devinagar,27.66577,83.52543,8.495,Apartment,5,1090,Unfurnished,Good,wifi|parking|water|security,0.67,9,0.52,0.74,0.32,0.46,0.66,14500,21500
+NP-0533,2026,3,Lalitpur,Patan,27.73212,85.36644,9.13,Villa,2,1436,Semi-Furnished,Excellent,wifi|parking|water|security,0.88,8,0.44,0.74,0.79,0.67,0.91,26500,39000
+NP-0534,2024,9,Butwal,Devinagar,27.62173,83.47721,9.157,Apartment,5,634,Unfurnished,Good,wifi|parking|water|security,0.8,8,0.74,0.53,0.35,0.37,0.76,12000,15500
+NP-0535,2026,7,Biratnagar,Main Road,26.51462,87.33012,9.022,House,5,1425,Semi-Furnished,Excellent,wifi|parking|water|security,0.7,4,0.46,0.35,0.81,0.5,0.45,21000,31000
+NP-0536,2024,8,Pokhara,Lakeside,28.14678,84.02033,7.771,House,4,944,Unfurnished,Good,wifi|parking|water|security,0.4,9,0.65,0.62,0.75,0.15,0.43,18000,23000
+NP-0537,2020,6,Butwal,Devinagar,27.6535,83.4085,6.488,Flat,2,1069,Fully Furnished,Good,wifi|parking|water|security,0.91,7,0.69,0.59,0.33,0.32,0.61,21000,21000
+NP-0538,2026,11,Biratnagar,Main Road,26.49678,87.19988,8.688,Flat,1,546,Semi-Furnished,Average,wifi|parking|water|security,0.94,7,0.53,0.92,0.22,0.7,0.48,8000,12000
+NP-0539,2024,3,Chitwan,Bharatpur,27.58006,84.30424,7.508,Flat,1,608,Semi-Furnished,Good,wifi|parking|water|security,0.67,9,0.42,0.7,0.27,0.18,0.6,10500,13500
+NP-0540,2023,2,Kathmandu,Baneshwor,27.66276,85.26409,8.452,Villa,2,2104,Unfurnished,Average,wifi|parking|water|security,0.7,8,0.69,0.74,0.8,0.66,0.89,27500,33500
+NP-0541,2026,1,Lalitpur,Patan,27.66249,85.38133,5.592,House,2,1160,Unfurnished,Excellent,wifi|parking|water|security,0.75,6,0.81,0.73,0.37,0.44,0.88,22500,33000
+NP-0542,2023,9,Butwal,Devinagar,27.77575,83.50269,9.98,Apartment,4,1052,Fully Furnished,Excellent,wifi|parking|water|security,0.89,5,0.74,0.38,0.66,0.39,0.78,22000,26500
+NP-0543,2026,5,Kathmandu,Thamel,27.6753,85.29428,5.502,Villa,5,2447,Semi-Furnished,Good,wifi|parking|water|security,0.74,7,0.63,0.45,0.29,0.53,0.78,38000,55500
+NP-0544,2021,4,Chitwan,Sauraha,27.50493,84.29996,5.986,House,4,1235,Fully Furnished,Excellent,wifi|parking|water|security,0.54,9,0.57,0.48,0.67,0.62,0.54,31500,33500
+NP-0545,2025,6,Lalitpur,Jawalakhel,27.60565,85.26968,8.018,Flat,3,986,Semi-Furnished,Good,wifi|parking|water|security,0.85,5,0.71,0.43,0.3,0.55,0.7,22500,31000
+NP-0546,2022,2,Chitwan,Sauraha,27.53641,84.33812,1.782,Villa,5,2519,Fully Furnished,Excellent,wifi|parking|water|security,0.4,6,0.91,0.29,0.65,0.19,0.96,43000,49000
+NP-0547,2025,8,Bhaktapur,Suryabinayak,27.70873,85.35825,8.2,Flat,3,1080,Unfurnished,Excellent,wifi|parking|water|security,0.53,4,0.81,0.62,0.68,0.41,0.7,21000,28500
+NP-0548,2021,12,Kathmandu,Baneshwor,27.67112,85.26681,7.613,Villa,2,2547,Unfurnished,Good,wifi|parking|water|security,0.9,3,0.42,0.68,0.27,0.4,0.62,40000,42500
+NP-0549,2023,5,Biratnagar,Main Road,26.46523,87.19941,7.344,Apartment,2,777,Fully Furnished,Average,wifi|parking|water|security,0.59,5,0.49,0.93,0.28,0.79,0.55,15500,19000
+NP-0550,2024,12,Biratnagar,Main Road,26.47114,87.30108,3.577,Apartment,5,645,Fully Furnished,Average,wifi|parking|water|security,0.8,4,0.77,0.55,0.22,0.15,0.95,16000,20500
+NP-0551,2024,2,Pokhara,Lakeside,28.14962,84.05473,9.508,Villa,2,2522,Semi-Furnished,Excellent,wifi|parking|water|security,0.46,5,0.76,0.93,0.82,0.54,0.71,32500,41500
+NP-0552,2023,11,Chitwan,Bharatpur,27.55516,84.28156,7.726,Flat,2,500,Fully Furnished,Excellent,wifi|parking|water|security,0.43,7,0.66,0.69,0.83,0.32,0.72,17000,20500
+NP-0553,2026,6,Bhaktapur,Durbar Square,27.61864,85.39683,6.666,Apartment,2,716,Semi-Furnished,Excellent,wifi|parking|water|security,0.88,5,0.72,0.63,0.36,0.44,0.7,17000,25000
+NP-0554,2025,1,Butwal,Devinagar,27.70659,83.46142,1.485,Apartment,3,837,Unfurnished,Good,wifi|parking|water|security,0.58,5,0.86,0.46,0.56,0.27,0.85,10500,14500
+NP-0555,2026,8,Butwal,Devinagar,27.73279,83.45561,3.716,Apartment,4,765,Unfurnished,Excellent,wifi|parking|water|security,0.4,8,0.52,0.44,0.15,0.16,0.46,12500,18500
+NP-0556,2022,2,Butwal,Devinagar,27.64223,83.41907,7.039,House,2,1425,Semi-Furnished,Average,wifi|parking|water|security,0.35,5,0.53,0.44,0.69,0.41,0.86,16500,18500
+NP-0557,2025,1,Lalitpur,Kupondole,27.73714,85.36179,9.445,House,4,1675,Fully Furnished,Good,wifi|parking|water|security,0.49,7,0.51,0.87,0.23,0.25,0.67,42500,58000
+NP-0558,2025,2,Pokhara,Lakeside,28.15897,83.98562,5.63,Villa,5,1530,Fully Furnished,Excellent,wifi|parking|water|security,0.78,3,0.4,0.79,0.34,0.55,0.7,37000,50500
+NP-0559,2026,6,Biratnagar,Main Road,26.49409,87.30886,5.915,House,5,1229,Fully Furnished,Excellent,wifi|parking|water|security,0.44,9,0.63,0.5,0.68,0.59,0.98,23500,34500
+NP-0560,2024,8,Butwal,Devinagar,27.71926,83.5143,6.841,Villa,3,3021,Semi-Furnished,Average,wifi|parking|water|security,0.39,5,0.47,0.91,0.73,0.2,0.94,20500,26500
+NP-0561,2024,1,Lalitpur,Patan,27.68844,85.30884,3.647,Villa,2,3051,Unfurnished,Excellent,wifi|parking|water|security,0.39,7,0.46,0.58,0.48,0.7,0.52,37000,47500
+NP-0562,2025,12,Biratnagar,Main Road,26.50252,87.26529,5.599,Villa,4,2484,Unfurnished,Average,wifi|parking|water|security,0.81,6,0.7,0.54,0.53,0.29,0.69,18000,24500
+NP-0563,2024,11,Chitwan,Sauraha,27.60171,84.41967,10.336,House,4,885,Unfurnished,Good,wifi|parking|water|security,0.55,4,0.53,0.55,0.67,0.57,0.56,16000,20500
+NP-0564,2026,6,Lalitpur,Jawalakhel,27.71453,85.36206,7.206,Apartment,4,810,Unfurnished,Average,wifi|parking|water|security,0.36,7,0.53,0.57,0.21,0.77,0.81,17500,25500
+NP-0565,2020,3,Bhaktapur,Suryabinayak,27.65812,85.39191,3.997,Villa,5,3188,Unfurnished,Average,wifi|parking|water|security,0.35,3,0.94,0.86,0.57,0.71,0.8,41000,41000
+NP-0566,2026,1,Bhaktapur,Suryabinayak,27.68406,85.37849,5.257,Flat,1,586,Unfurnished,Average,wifi|parking|water|security,0.53,6,0.41,0.45,0.24,0.79,0.59,8000,12000
+NP-0567,2021,11,Chitwan,Sauraha,27.55281,84.34517,2.783,Villa,5,3189,Semi-Furnished,Excellent,wifi|parking|water|security,0.83,9,0.91,0.37,0.8,0.17,0.42,43000,46000
+NP-0568,2022,5,Biratnagar,Main Road,26.47791,87.24811,3.68,Villa,4,2064,Semi-Furnished,Excellent,wifi|parking|water|security,0.9,6,0.46,0.62,0.85,0.79,0.47,28500,32500
+NP-0569,2022,8,Biratnagar,Main Road,26.3919,87.26725,6.753,Flat,1,610,Fully Furnished,Good,wifi|parking|water|security,0.66,3,0.87,0.78,0.68,0.61,0.76,13000,14500
+NP-0570,2024,9,Bhaktapur,Suryabinayak,27.67177,85.40202,2.737,Villa,3,2641,Unfurnished,Average,wifi|parking|water|security,0.69,3,0.88,0.85,0.8,0.34,0.47,26000,33500
+NP-0571,2026,12,Pokhara,Mahendrapul,28.21704,83.96692,2.009,House,4,1678,Fully Furnished,Good,wifi|parking|water|security,0.49,6,0.53,0.41,0.65,0.63,0.83,28000,40500
+NP-0572,2021,7,Kathmandu,Kalanki,27.6379,85.29794,9.184,Apartment,4,1333,Fully Furnished,Good,wifi|parking|water|security,0.62,6,0.82,0.45,0.19,0.33,0.96,50000,53000
+NP-0573,2026,12,Butwal,Devinagar,27.77965,83.51506,11.028,Flat,2,919,Semi-Furnished,Excellent,wifi|parking|water|security,0.68,7,0.52,0.76,0.38,0.35,0.73,13500,19500
+NP-0574,2022,9,Lalitpur,Patan,27.68416,85.34134,3.262,Apartment,3,670,Fully Furnished,Excellent,wifi|parking|water|security,0.85,6,0.78,0.3,0.66,0.44,0.8,29000,33000
+NP-0575,2025,2,Biratnagar,Main Road,26.50007,87.31297,6.691,Villa,5,2671,Semi-Furnished,Good,wifi|parking|water|security,0.48,3,0.67,0.64,0.79,0.78,0.82,24500,33500
+NP-0576,2024,7,Chitwan,Bharatpur,27.60467,84.35559,8.404,House,2,1061,Fully Furnished,Average,wifi|parking|water|security,0.83,8,0.82,0.63,0.83,0.53,0.43,17000,22000
+NP-0577,2026,5,Pokhara,Lakeside,28.26584,84.00293,6.48,House,3,1072,Semi-Furnished,Good,wifi|parking|water|security,0.46,4,0.78,0.68,0.18,0.51,0.4,20000,29500
+NP-0578,2022,11,Bhaktapur,Suryabinayak,27.69937,85.35464,8.045,Apartment,4,1297,Unfurnished,Excellent,wifi|parking|water|security,0.42,5,0.87,0.31,0.56,0.49,0.87,26500,30000
+NP-0579,2023,11,Biratnagar,Main Road,26.48704,87.20162,7.972,Villa,5,2192,Fully Furnished,Average,wifi|parking|water|security,0.35,4,0.6,0.26,0.37,0.57,0.76,25000,30500
+NP-0580,2026,3,Chitwan,Sauraha,27.53643,84.32979,2.542,Villa,2,1484,Unfurnished,Good,wifi|parking|water|security,0.74,3,0.91,0.38,0.54,0.39,0.73,12500,18500
+NP-0581,2024,8,Lalitpur,Jawalakhel,27.71517,85.36678,7.514,Apartment,4,643,Semi-Furnished,Good,wifi|parking|water|security,0.94,3,0.67,0.78,0.67,0.15,0.42,24500,31500
+NP-0582,2022,8,Lalitpur,Jawalakhel,27.72898,85.3177,7.834,House,2,1014,Fully Furnished,Average,wifi|parking|water|security,0.4,4,0.48,0.27,0.58,0.35,0.92,27500,31000
+NP-0583,2025,10,Chitwan,Bharatpur,27.5823,84.28766,8.833,Apartment,3,1011,Semi-Furnished,Excellent,wifi|parking|water|security,0.61,3,0.72,0.66,0.81,0.41,0.95,19500,26500
+NP-0584,2025,9,Lalitpur,Kupondole,27.71731,85.39913,9.8,Villa,3,3021,Fully Furnished,Good,wifi|parking|water|security,0.66,3,0.62,0.67,0.33,0.27,0.68,46000,63000
+NP-0585,2022,7,Butwal,Devinagar,27.68965,83.40512,4.404,House,3,1502,Unfurnished,Excellent,wifi|parking|water|security,0.65,4,0.79,0.48,0.18,0.49,0.73,20500,23500
+NP-0586,2024,11,Chitwan,Bharatpur,27.53091,84.3249,2.896,House,2,1360,Semi-Furnished,Average,wifi|parking|water|security,0.49,4,0.77,0.59,0.51,0.39,0.83,17500,22500
+NP-0587,2025,4,Biratnagar,Main Road,26.45526,87.19769,7.385,Flat,3,496,Semi-Furnished,Excellent,wifi|parking|water|security,0.36,4,0.48,0.43,0.31,0.7,0.43,12500,17000
+NP-0588,2026,6,Chitwan,Sauraha,27.50082,84.42665,7.806,House,3,1032,Unfurnished,Average,wifi|parking|water|security,0.61,3,0.71,0.4,0.44,0.81,0.93,12500,18000
+NP-0589,2023,1,Pokhara,Lakeside,28.18913,84.03461,5.315,Villa,3,1634,Semi-Furnished,Excellent,wifi|parking|water|security,0.56,8,0.51,0.7,0.27,0.8,0.73,30000,36000
+NP-0590,2025,9,Butwal,Devinagar,27.65008,83.5191,8.912,House,2,958,Semi-Furnished,Good,wifi|parking|water|security,0.37,6,0.57,0.58,0.62,0.27,0.43,12500,17000
+NP-0591,2023,10,Lalitpur,Patan,27.62211,85.40452,8.858,Apartment,4,1268,Unfurnished,Excellent,wifi|parking|water|security,0.68,6,0.42,0.73,0.69,0.8,0.5,33000,40000
+NP-0592,2026,5,Pokhara,Mahendrapul,28.17109,84.05523,8.056,Apartment,2,949,Fully Furnished,Average,wifi|parking|water|security,0.48,9,0.59,0.88,0.19,0.24,0.46,18000,26500
+NP-0593,2021,11,Lalitpur,Patan,27.64041,85.28828,4.129,Villa,2,1968,Unfurnished,Average,wifi|parking|water|security,0.62,3,0.41,0.71,0.65,0.37,0.49,27000,29000
+NP-0594,2021,6,Butwal,Devinagar,27.70845,83.39252,5.572,House,2,850,Fully Furnished,Average,wifi|parking|water|security,0.71,7,0.51,0.77,0.17,0.25,0.5,17000,18000
+NP-0595,2022,6,Butwal,Devinagar,27.62811,83.40879,8.891,Apartment,3,777,Semi-Furnished,Excellent,wifi|parking|water|security,0.43,7,0.78,0.63,0.45,0.6,0.41,17500,20000
+NP-0596,2022,7,Pokhara,Lakeside,28.19969,84.00486,2.185,Villa,4,2512,Fully Furnished,Good,wifi|parking|water|security,0.69,8,0.72,0.3,0.22,0.32,0.79,43000,48500
+NP-0597,2022,9,Pokhara,Lakeside,28.28328,84.02743,9.16,Flat,3,606,Unfurnished,Average,wifi|parking|water|security,0.73,7,0.63,0.85,0.41,0.76,0.88,15500,17500
+NP-0598,2025,1,Butwal,Devinagar,27.76827,83.51685,10.156,Flat,2,965,Semi-Furnished,Excellent,wifi|parking|water|security,0.84,7,0.74,0.79,0.37,0.83,0.66,14500,20000
+NP-0599,2022,9,Chitwan,Sauraha,27.55236,84.39982,5.188,Flat,2,638,Fully Furnished,Excellent,wifi|parking|water|security,0.66,9,0.86,0.91,0.42,0.43,0.77,21000,24000
+NP-0600,2023,4,Butwal,Devinagar,27.64066,83.44224,6.625,Villa,4,2798,Unfurnished,Good,wifi|parking|water|security,0.77,6,0.59,0.48,0.59,0.8,0.88,22000,26500
+NP-0601,2026,11,Biratnagar,Main Road,26.3761,87.24248,8.983,Apartment,4,841,Unfurnished,Good,wifi|parking|water|security,0.5,8,0.63,0.64,0.67,0.56,0.49,11500,17000
+NP-0602,2026,2,Pokhara,Lakeside,28.22376,83.99261,1.718,Flat,2,891,Semi-Furnished,Good,wifi|parking|water|security,0.41,4,0.68,0.4,0.22,0.64,0.86,16000,23000
+NP-0603,2024,10,Biratnagar,Main Road,26.44807,87.20615,6.554,Apartment,2,868,Fully Furnished,Good,wifi|parking|water|security,0.46,4,0.81,0.39,0.26,0.7,0.86,15000,19000
+NP-0604,2026,2,Kathmandu,Balaju,27.6725,85.31759,5.011,House,2,874,Semi-Furnished,Good,wifi|parking|water|security,0.48,3,0.82,0.87,0.54,0.73,0.91,21000,31000
+NP-0605,2023,6,Butwal,Devinagar,27.69492,83.43964,1.023,Villa,2,3098,Unfurnished,Excellent,wifi|parking|water|security,0.66,7,0.66,0.78,0.51,0.74,0.96,23000,28000
+NP-0606,2021,12,Chitwan,Bharatpur,27.57101,84.36686,4.824,Apartment,5,1223,Fully Furnished,Average,wifi|parking|water|security,0.81,4,0.67,0.34,0.71,0.29,0.91,27500,29500
+NP-0607,2021,9,Kathmandu,Thamel,27.71737,85.33698,1.278,Villa,2,3103,Fully Furnished,Average,wifi|parking|water|security,0.61,9,0.91,0.91,0.32,0.15,0.92,51000,54500
+NP-0608,2025,3,Pokhara,Mahendrapul,28.23696,83.94271,5.188,Villa,3,2103,Semi-Furnished,Excellent,wifi|parking|water|security,0.81,6,0.72,0.86,0.5,0.83,0.59,31000,42500
+NP-0609,2024,7,Lalitpur,Patan,27.70946,85.39092,8.617,House,5,1201,Fully Furnished,Average,wifi|parking|water|security,0.55,9,0.85,0.79,0.45,0.84,0.7,35500,45500
+NP-0610,2023,1,Pokhara,Lakeside,28.21207,83.92693,5.755,Villa,3,1862,Fully Furnished,Average,wifi|parking|water|security,0.87,3,0.76,0.3,0.6,0.52,0.54,27500,33000
+NP-0611,2026,5,Pokhara,Mahendrapul,28.26405,83.95177,6.903,Flat,1,734,Unfurnished,Good,wifi|parking|water|security,0.61,4,0.77,0.46,0.31,0.25,0.51,9500,13500
+NP-0612,2025,8,Lalitpur,Patan,27.68041,85.34305,3.007,Apartment,2,1093,Unfurnished,Excellent,wifi|parking|water|security,0.37,9,0.79,0.48,0.62,0.49,0.69,20500,28000
+NP-0613,2023,3,Chitwan,Bharatpur,27.51688,84.33575,2.271,Flat,1,562,Fully Furnished,Good,wifi|parking|water|security,0.36,6,0.83,0.54,0.51,0.18,0.67,13000,16000
+NP-0614,2024,8,Pokhara,Lakeside,28.17295,84.04818,7.364,Flat,1,722,Semi-Furnished,Average,wifi|parking|water|security,0.81,8,0.61,0.67,0.4,0.58,0.72,12000,15500
+NP-0615,2023,3,Biratnagar,Main Road,26.4755,87.20481,7.142,Apartment,2,816,Unfurnished,Excellent,wifi|parking|water|security,0.78,7,0.46,0.83,0.66,0.53,0.72,14000,17000
+NP-0616,2025,11,Biratnagar,Main Road,26.38741,87.24689,7.651,Apartment,2,650,Semi-Furnished,Average,wifi|parking|water|security,0.73,7,0.7,0.9,0.48,0.44,0.49,11000,15000
+NP-0617,2024,1,Bhaktapur,Durbar Square,27.66863,85.38668,4.255,Apartment,3,1211,Fully Furnished,Excellent,wifi|parking|water|security,0.65,6,0.45,0.82,0.33,0.4,0.94,31500,40500
+NP-0618,2026,3,Pokhara,Mahendrapul,28.27425,83.93074,8.975,House,5,1725,Fully Furnished,Good,wifi|parking|water|security,0.93,9,0.72,0.32,0.83,0.55,0.47,28000,40500
+NP-0619,2022,6,Chitwan,Bharatpur,27.55639,84.36142,3.117,House,3,1456,Semi-Furnished,Excellent,wifi|parking|water|security,0.39,4,0.83,0.59,0.16,0.24,0.92,27500,31000
+NP-0620,2026,2,Lalitpur,Patan,27.60475,85.33888,6.171,Apartment,3,1050,Unfurnished,Excellent,wifi|parking|water|security,0.65,8,0.76,0.29,0.39,0.52,0.9,20000,29000
+NP-0621,2026,12,Lalitpur,Kupondole,27.63588,85.40281,8.105,House,3,943,Semi-Furnished,Excellent,wifi|parking|water|security,0.36,7,0.62,0.59,0.72,0.42,0.85,25500,37000
+NP-0622,2026,10,Chitwan,Bharatpur,27.51595,84.34687,1.631,Villa,5,3089,Fully Furnished,Excellent,wifi|parking|water|security,0.45,4,0.53,0.94,0.73,0.61,0.81,41000,60000
+NP-0623,2025,1,Chitwan,Bharatpur,27.49939,84.37112,3.701,Apartment,5,687,Fully Furnished,Good,wifi|parking|water|security,0.52,6,0.6,0.53,0.51,0.52,0.79,19000,26000
+NP-0624,2026,7,Chitwan,Bharatpur,27.55317,84.42626,7.592,Flat,1,608,Fully Furnished,Excellent,wifi|parking|water|security,0.45,7,0.55,0.37,0.21,0.47,0.6,12500,18000
+NP-0625,2026,1,Bhaktapur,Durbar Square,27.72976,85.49063,8.863,Villa,4,1990,Fully Furnished,Average,wifi|parking|water|security,0.8,5,0.43,0.7,0.71,0.57,0.77,26500,38500
+NP-0626,2023,6,Pokhara,Lakeside,28.22629,83.98835,1.876,Villa,3,3087,Semi-Furnished,Average,wifi|parking|water|security,0.56,7,0.58,0.45,0.72,0.56,0.58,30000,36500
+NP-0627,2025,2,Pokhara,Mahendrapul,28.15954,84.00943,6.037,Apartment,5,978,Fully Furnished,Good,wifi|parking|water|security,0.76,7,0.78,0.62,0.78,0.46,0.84,25000,34500
+NP-0628,2022,7,Kathmandu,Thamel,27.75377,85.26199,7.334,Flat,3,586,Semi-Furnished,Excellent,wifi|parking|water|security,0.47,9,0.41,0.4,0.15,0.15,0.59,26000,29500
+NP-0629,2026,12,Biratnagar,Main Road,26.47105,87.25495,2.659,Villa,4,1826,Fully Furnished,Average,wifi|parking|water|security,0.88,5,0.89,0.63,0.81,0.24,0.62,19500,28500
+NP-0630,2023,12,Kathmandu,Baneshwor,27.6884,85.36498,5.151,House,5,1327,Unfurnished,Excellent,wifi|parking|water|security,0.92,6,0.95,0.27,0.32,0.3,0.7,36000,43500
+NP-0631,2022,11,Pokhara,Mahendrapul,28.2564,83.99742,5.331,Flat,3,867,Unfurnished,Good,wifi|parking|water|security,0.41,4,0.72,0.76,0.5,0.77,0.51,18000,20500
+NP-0632,2025,12,Pokhara,Mahendrapul,28.18789,84.03936,5.795,Villa,3,1604,Unfurnished,Excellent,wifi|parking|water|security,0.57,5,0.72,0.62,0.16,0.19,0.58,24000,33000
+NP-0633,2025,2,Chitwan,Sauraha,27.52901,84.39788,4.307,Apartment,4,1333,Semi-Furnished,Average,wifi|parking|water|security,0.7,4,0.7,0.32,0.46,0.21,0.47,18500,25500
+NP-0634,2024,7,Chitwan,Bharatpur,27.5167,84.42237,6.863,Villa,4,2326,Semi-Furnished,Average,wifi|parking|water|security,0.59,9,0.55,0.4,0.79,0.2,0.48,22500,29000
+NP-0635,2024,11,Lalitpur,Kupondole,27.6603,85.38881,6.316,House,2,1349,Fully Furnished,Average,wifi|parking|water|security,0.68,7,0.94,0.28,0.81,0.65,0.8,26500,34000
+NP-0636,2024,3,Butwal,Devinagar,27.77226,83.46056,8.125,House,2,1458,Semi-Furnished,Good,wifi|parking|water|security,0.67,3,0.73,0.59,0.47,0.69,0.42,16000,20500
+NP-0637,2022,9,Kathmandu,Baneshwor,27.77701,85.30919,6.809,House,5,1161,Unfurnished,Good,wifi|parking|water|security,0.64,9,0.61,0.47,0.54,0.24,0.73,35000,39500
+NP-0638,2026,9,Biratnagar,Main Road,26.48013,87.22761,5.365,Villa,2,2791,Semi-Furnished,Average,wifi|parking|water|security,0.45,7,0.51,0.66,0.35,0.55,0.86,17500,25500
+NP-0639,2026,9,Bhaktapur,Durbar Square,27.65774,85.43217,1.493,Apartment,5,891,Fully Furnished,Excellent,wifi|parking|water|security,0.41,7,0.4,0.49,0.82,0.32,0.78,26500,38500
+NP-0640,2026,2,Kathmandu,Thamel,27.70701,85.31549,1.409,Flat,1,998,Fully Furnished,Good,wifi|parking|water|security,0.64,9,0.47,0.6,0.41,0.51,0.68,21000,31000
+NP-0641,2025,8,Butwal,Devinagar,27.74113,83.5277,9.055,Villa,4,2901,Semi-Furnished,Good,wifi|parking|water|security,0.83,9,0.55,0.43,0.29,0.64,0.6,22500,31000
+NP-0642,2026,3,Lalitpur,Kupondole,27.63146,85.3196,3.082,Apartment,2,801,Unfurnished,Excellent,wifi|parking|water|security,0.69,4,0.72,0.94,0.59,0.26,0.7,18000,26500
+NP-0643,2024,11,Butwal,Devinagar,27.62077,83.50515,10.439,Flat,3,715,Unfurnished,Average,wifi|parking|water|security,0.5,5,0.82,0.59,0.41,0.22,0.61,10000,13000
+NP-0644,2026,3,Kathmandu,Balaju,27.75074,85.2517,8.034,Apartment,2,803,Unfurnished,Excellent,wifi|parking|water|security,0.93,6,0.4,0.56,0.5,0.68,0.83,20000,29500
+NP-0645,2024,6,Pokhara,Lakeside,28.2712,84.04094,8.735,House,2,1277,Fully Furnished,Good,wifi|parking|water|security,0.75,4,0.94,0.92,0.46,0.34,0.44,24500,31500
+NP-0646,2020,12,Butwal,Devinagar,27.67881,83.37938,7.183,Villa,2,1809,Unfurnished,Excellent,wifi|parking|water|security,0.65,9,0.63,0.77,0.26,0.7,0.8,21500,21500
+NP-0647,2024,3,Lalitpur,Kupondole,27.72145,85.26027,9.422,Apartment,4,1203,Fully Furnished,Excellent,wifi|parking|water|security,0.93,9,0.51,0.71,0.46,0.43,0.68,41000,53000
+NP-0648,2023,4,Bhaktapur,Durbar Square,27.71285,85.49521,7.945,Flat,2,797,Unfurnished,Good,wifi|parking|water|security,0.91,7,0.66,0.39,0.48,0.23,0.64,15500,19000
+NP-0649,2025,8,Pokhara,Mahendrapul,28.17361,84.03424,6.224,Flat,2,729,Semi-Furnished,Good,wifi|parking|water|security,0.72,8,0.49,0.88,0.23,0.63,0.63,15500,21500
+NP-0650,2024,3,Butwal,Devinagar,27.75927,83.49241,7.893,Flat,3,582,Fully Furnished,Excellent,wifi|parking|water|security,0.53,3,0.79,0.85,0.44,0.22,0.41,15500,20000
+NP-0651,2020,8,Biratnagar,Main Road,26.42669,87.33492,6.909,Flat,3,726,Semi-Furnished,Average,wifi|parking|water|security,0.6,4,0.8,0.4,0.8,0.54,0.79,15000,15000
+NP-0652,2026,6,Lalitpur,Jawalakhel,27.59798,85.39889,9.958,Villa,3,2220,Unfurnished,Good,wifi|parking|water|security,0.48,5,0.81,0.36,0.78,0.79,0.46,25000,36500
+NP-0653,2026,9,Bhaktapur,Durbar Square,27.66039,85.50292,7.297,House,3,928,Fully Furnished,Good,wifi|parking|water|security,0.47,6,0.45,0.31,0.3,0.73,0.48,21000,30500
+NP-0654,2026,9,Lalitpur,Patan,27.67403,85.29784,3.141,Apartment,3,983,Unfurnished,Average,wifi|parking|water|security,0.45,3,0.51,0.33,0.7,0.55,0.52,17000,24500
+NP-0655,2024,12,Pokhara,Mahendrapul,28.2433,83.93901,5.906,Villa,2,2456,Unfurnished,Excellent,wifi|parking|water|security,0.91,5,0.74,0.58,0.23,0.77,0.9,25500,33000
+NP-0656,2025,6,Butwal,Devinagar,27.77333,83.52599,11.178,Flat,1,759,Fully Furnished,Average,wifi|parking|water|security,0.66,7,0.56,0.46,0.82,0.24,0.83,9500,13000
+NP-0657,2025,11,Biratnagar,Main Road,26.37702,87.32019,9.678,House,4,1212,Fully Furnished,Good,wifi|parking|water|security,0.49,9,0.9,0.49,0.66,0.6,0.67,19000,26000
+NP-0658,2026,11,Biratnagar,Main Road,26.5089,87.31715,7.727,Apartment,2,1326,Fully Furnished,Good,wifi|parking|water|security,0.81,6,0.53,0.83,0.55,0.56,0.53,16500,24000
+NP-0659,2025,8,Pokhara,Mahendrapul,28.23729,84.02326,4.806,Apartment,4,1033,Fully Furnished,Excellent,wifi|parking|water|security,0.74,3,0.88,0.48,0.39,0.41,0.71,28500,39000
+NP-0660,2025,2,Pokhara,Lakeside,28.25338,84.02813,6.408,Flat,2,733,Fully Furnished,Good,wifi|parking|water|security,0.61,8,0.42,0.66,0.6,0.67,0.66,16500,22500
+NP-0661,2022,9,Pokhara,Mahendrapul,28.23591,84.05884,7.75,House,4,1173,Unfurnished,Excellent,wifi|parking|water|security,0.51,4,0.53,0.35,0.72,0.39,0.43,25500,29000
+NP-0662,2024,3,Kathmandu,Kalanki,27.70018,85.34929,3.127,Apartment,4,1272,Unfurnished,Average,wifi|parking|water|security,0.37,8,0.63,0.53,0.55,0.54,0.76,25500,32500
+NP-0663,2024,10,Lalitpur,Kupondole,27.5981,85.36001,7.593,House,3,1603,Unfurnished,Excellent,wifi|parking|water|security,0.8,6,0.56,0.49,0.19,0.83,0.94,30500,39000
+NP-0664,2025,9,Bhaktapur,Durbar Square,27.70265,85.44487,3.82,Flat,2,751,Unfurnished,Good,wifi|parking|water|security,0.45,6,0.74,0.6,0.44,0.44,0.95,13000,18000
+NP-0665,2026,5,Kathmandu,Baneshwor,27.66614,85.29931,6.176,House,3,1358,Fully Furnished,Good,wifi|parking|water|security,0.41,4,0.42,0.56,0.75,0.74,0.45,32000,47000
+NP-0666,2020,1,Pokhara,Lakeside,28.206,83.96269,2.28,Flat,2,875,Unfurnished,Excellent,wifi|parking|water|security,0.43,7,0.61,0.4,0.55,0.35,0.49,20000,20000
+NP-0667,2026,8,Chitwan,Bharatpur,27.60021,84.30202,9.433,Flat,2,1037,Fully Furnished,Good,wifi|parking|water|security,0.52,7,0.92,0.9,0.19,0.83,0.79,17000,24500
+NP-0668,2021,7,Kathmandu,Baneshwor,27.79573,85.38282,10.477,Apartment,2,1324,Semi-Furnished,Average,wifi|parking|water|security,0.41,4,0.77,0.56,0.27,0.28,0.97,33000,35000
+NP-0669,2020,9,Bhaktapur,Durbar Square,27.59259,85.43958,8.772,Villa,3,2273,Unfurnished,Good,wifi|parking|water|security,0.77,9,0.49,0.72,0.31,0.41,0.72,32000,32000
+NP-0670,2026,5,Butwal,Devinagar,27.73873,83.47116,4.858,Flat,1,575,Fully Furnished,Average,wifi|parking|water|security,0.39,9,0.78,0.53,0.21,0.41,0.9,8000,12000
+NP-0671,2023,7,Kathmandu,Balaju,27.65329,85.24423,10.592,Villa,2,2326,Fully Furnished,Good,wifi|parking|water|security,0.69,3,0.7,0.5,0.17,0.44,0.58,41000,49500
+NP-0672,2023,3,Lalitpur,Jawalakhel,27.70753,85.31998,5.438,House,3,1658,Semi-Furnished,Good,wifi|parking|water|security,0.57,9,0.64,0.37,0.22,0.31,0.72,33000,40000
+NP-0673,2025,8,Chitwan,Sauraha,27.55742,84.34635,3.243,Villa,5,2845,Semi-Furnished,Good,wifi|parking|water|security,0.65,3,0.81,0.66,0.25,0.5,0.63,32000,44000
+NP-0674,2023,7,Lalitpur,Patan,27.68205,85.29534,3.878,Villa,4,1726,Unfurnished,Good,wifi|parking|water|security,0.66,3,0.63,0.75,0.49,0.59,0.63,30000,36500
+NP-0675,2020,1,Bhaktapur,Suryabinayak,27.61352,85.37538,8.342,House,4,1628,Fully Furnished,Average,wifi|parking|water|security,0.84,3,0.4,0.53,0.6,0.25,0.51,39000,39000
+NP-0676,2022,3,Bhaktapur,Suryabinayak,27.7175,85.50294,8.865,Apartment,4,930,Unfurnished,Good,wifi|parking|water|security,0.59,7,0.76,0.55,0.6,0.58,0.76,20500,23500
+NP-0677,2023,11,Chitwan,Sauraha,27.58845,84.27916,9.914,Villa,4,1639,Unfurnished,Excellent,wifi|parking|water|security,0.47,4,0.45,0.3,0.84,0.39,0.42,21000,25500
+NP-0678,2025,2,Lalitpur,Jawalakhel,27.66675,85.37085,4.631,Apartment,4,991,Unfurnished,Good,wifi|parking|water|security,0.44,7,0.63,0.56,0.82,0.37,0.83,21000,28500
+NP-0679,2026,2,Chitwan,Bharatpur,27.4863,84.2803,8.704,Villa,4,2756,Fully Furnished,Excellent,wifi|parking|water|security,0.39,3,0.79,0.63,0.34,0.3,0.95,32000,46500
+NP-0680,2025,1,Biratnagar,Main Road,26.43483,87.26058,2.26,Flat,2,811,Fully Furnished,Average,wifi|parking|water|security,0.56,7,0.8,0.87,0.33,0.48,0.92,14000,19000
+NP-0681,2025,4,Kathmandu,Kalanki,27.70701,85.28053,4.427,Flat,1,593,Semi-Furnished,Excellent,wifi|parking|water|security,0.51,7,0.52,0.81,0.34,0.23,0.59,18000,24500
+NP-0682,2021,7,Chitwan,Bharatpur,27.59044,84.39761,8.052,Villa,4,2630,Unfurnished,Average,wifi|parking|water|security,0.66,5,0.5,0.51,0.84,0.2,0.73,26000,27500
+NP-0683,2020,10,Lalitpur,Patan,27.7264,85.3211,7.526,Flat,2,1028,Unfurnished,Good,wifi|parking|water|security,0.41,5,0.49,0.9,0.24,0.81,0.91,29000,29000
+NP-0684,2026,7,Lalitpur,Patan,27.70771,85.33698,5.571,Flat,3,773,Fully Furnished,Average,wifi|parking|water|security,0.63,9,0.73,0.87,0.5,0.68,0.72,20500,30000
+NP-0685,2025,6,Kathmandu,Thamel,27.75934,85.29006,5.754,House,2,1219,Fully Furnished,Good,wifi|parking|water|security,0.91,9,0.7,0.54,0.82,0.34,0.97,27500,37500
+NP-0686,2026,9,Biratnagar,Main Road,26.38115,87.33851,10.348,Villa,5,2961,Unfurnished,Average,wifi|parking|water|security,0.6,4,0.6,0.39,0.26,0.83,0.92,19500,28500
+NP-0687,2026,11,Biratnagar,Main Road,26.49563,87.26504,4.843,Flat,3,953,Unfurnished,Good,wifi|parking|water|security,0.81,3,0.66,0.58,0.46,0.68,0.84,11000,16000
+NP-0688,2023,8,Chitwan,Sauraha,27.47814,84.34182,5.796,Apartment,5,702,Semi-Furnished,Good,wifi|parking|water|security,0.62,9,0.88,0.44,0.6,0.49,0.88,17500,21000
+NP-0689,2026,8,Butwal,Devinagar,27.76519,83.45622,7.29,Apartment,3,929,Fully Furnished,Good,wifi|parking|water|security,0.61,7,0.6,0.59,0.3,0.26,0.68,14500,21000
+NP-0690,2026,7,Butwal,Devinagar,27.71505,83.41005,4.121,Villa,5,2707,Unfurnished,Good,wifi|parking|water|security,0.55,5,0.74,0.57,0.76,0.61,0.42,19000,27500
+NP-0691,2021,9,Butwal,Devinagar,27.709,83.51537,6.679,Villa,3,2536,Fully Furnished,Excellent,wifi|parking|water|security,0.6,7,0.75,0.65,0.29,0.46,0.57,32500,34500
+NP-0692,2022,3,Lalitpur,Patan,27.65423,85.37735,5.211,Apartment,5,745,Fully Furnished,Average,wifi|parking|water|security,0.66,6,0.42,0.77,0.35,0.17,0.85,31500,36000
+NP-0693,2023,7,Lalitpur,Kupondole,27.66292,85.36023,3.529,Villa,4,1971,Unfurnished,Excellent,wifi|parking|water|security,0.71,8,0.94,0.89,0.47,0.29,0.93,40500,49000
+NP-0694,2023,5,Lalitpur,Patan,27.66781,85.27577,4.922,House,5,1145,Fully Furnished,Good,wifi|parking|water|security,0.43,9,0.73,0.73,0.4,0.35,0.62,37500,45500
+NP-0695,2025,12,Butwal,Devinagar,27.67634,83.50878,6.51,Flat,1,980,Unfurnished,Average,wifi|parking|water|security,0.87,3,0.59,0.66,0.37,0.26,0.58,8000,11000
+NP-0696,2023,5,Bhaktapur,Suryabinayak,27.73138,85.3892,7.813,Villa,3,2943,Unfurnished,Average,wifi|parking|water|security,0.93,9,0.44,0.95,0.81,0.34,0.64,27500,33500
+NP-0697,2021,10,Butwal,Devinagar,27.77307,83.39665,9.584,Flat,2,683,Unfurnished,Good,wifi|parking|water|security,0.9,7,0.81,0.53,0.69,0.17,0.4,11500,12000
+NP-0698,2024,8,Bhaktapur,Suryabinayak,27.63248,85.43999,4.4,Villa,4,1999,Unfurnished,Average,wifi|parking|water|security,0.64,9,0.68,0.71,0.82,0.41,0.74,25000,32000
+NP-0699,2022,6,Butwal,Devinagar,27.72649,83.50889,6.652,Villa,3,1996,Semi-Furnished,Average,wifi|parking|water|security,0.89,6,0.45,0.82,0.67,0.74,0.53,20500,23000
+NP-0700,2024,11,Pokhara,Lakeside,28.26987,83.91024,9.971,Villa,4,2944,Fully Furnished,Excellent,wifi|parking|water|security,0.82,5,0.75,0.77,0.3,0.78,0.45,49000,63000
+NP-0701,2025,2,Lalitpur,Kupondole,27.72158,85.34227,7.192,Flat,2,778,Unfurnished,Average,wifi|parking|water|security,0.86,8,0.9,0.42,0.18,0.15,0.74,15500,21000
+NP-0702,2024,9,Butwal,Devinagar,27.66792,83.39463,6.376,House,3,1317,Semi-Furnished,Excellent,wifi|parking|water|security,0.46,3,0.46,0.73,0.46,0.67,0.59,18500,24000
+NP-0703,2024,3,Bhaktapur,Durbar Square,27.62359,85.46367,6.239,Flat,1,770,Semi-Furnished,Average,wifi|parking|water|security,0.42,6,0.82,0.74,0.58,0.69,0.73,13500,17500
+NP-0704,2022,10,Pokhara,Mahendrapul,28.27173,84.04733,9.182,Flat,1,1040,Fully Furnished,Average,wifi|parking|water|security,0.85,9,0.71,0.87,0.37,0.29,0.52,19500,22000
+NP-0705,2024,6,Pokhara,Lakeside,28.25924,83.95695,6.192,Apartment,4,1036,Fully Furnished,Good,wifi|parking|water|security,0.61,3,0.7,0.35,0.82,0.71,0.65,23500,30000
+NP-0706,2026,3,Kathmandu,Balaju,27.72118,85.39121,6.63,House,4,1668,Unfurnished,Excellent,wifi|parking|water|security,0.57,3,0.9,0.89,0.15,0.5,0.91,33500,49000
+NP-0707,2022,12,Chitwan,Sauraha,27.49375,84.27982,8.322,Flat,2,790,Unfurnished,Excellent,wifi|parking|water|security,0.39,5,0.57,0.33,0.7,0.45,0.7,15000,17000
+NP-0708,2024,1,Bhaktapur,Suryabinayak,27.67578,85.38809,4.142,House,3,1031,Fully Furnished,Good,wifi|parking|water|security,0.8,8,0.74,0.64,0.82,0.44,0.49,25500,32500
+NP-0709,2025,1,Chitwan,Bharatpur,27.47548,84.42181,8.945,House,5,1093,Unfurnished,Good,wifi|parking|water|security,0.48,8,0.51,0.42,0.21,0.56,0.72,18000,24500
+NP-0710,2025,4,Bhaktapur,Suryabinayak,27.62974,85.42976,4.588,Flat,1,805,Semi-Furnished,Good,wifi|parking|water|security,0.46,7,0.9,0.75,0.7,0.16,0.86,14000,19500
+NP-0711,2022,6,Chitwan,Bharatpur,27.54559,84.41291,6.072,Apartment,2,760,Semi-Furnished,Excellent,wifi|parking|water|security,0.8,4,0.69,0.61,0.77,0.57,0.47,17000,19500
+NP-0712,2022,5,Kathmandu,Baneshwor,27.76334,85.33712,5.29,Villa,4,3073,Semi-Furnished,Excellent,wifi|parking|water|security,0.68,5,0.71,0.26,0.38,0.62,0.75,58500,66500
+NP-0713,2023,12,Lalitpur,Kupondole,27.65746,85.31041,1.416,House,3,842,Unfurnished,Excellent,wifi|parking|water|security,0.6,7,0.7,0.26,0.19,0.47,0.88,22500,27000
+NP-0714,2026,11,Kathmandu,Thamel,27.7108,85.39912,7.429,Villa,3,2402,Unfurnished,Excellent,wifi|parking|water|security,0.44,8,0.84,0.77,0.76,0.18,0.92,34500,50500
+NP-0715,2026,11,Chitwan,Sauraha,27.52282,84.28678,6.685,House,2,1096,Semi-Furnished,Excellent,wifi|parking|water|security,0.72,3,0.66,0.28,0.35,0.19,0.82,15000,22000
+NP-0716,2025,10,Chitwan,Bharatpur,27.51559,84.3425,1.895,House,4,970,Fully Furnished,Good,wifi|parking|water|security,0.94,9,0.46,0.36,0.62,0.52,0.8,18000,25000
+NP-0717,2025,11,Chitwan,Bharatpur,27.58616,84.36385,6.415,Villa,4,2034,Unfurnished,Excellent,wifi|parking|water|security,0.44,3,0.7,0.79,0.3,0.71,0.55,23500,32500
+NP-0718,2024,9,Bhaktapur,Suryabinayak,27.68403,85.48527,5.651,Apartment,3,821,Fully Furnished,Average,wifi|parking|water|security,0.52,6,0.55,0.39,0.65,0.3,0.72,19500,25000
+NP-0719,2026,5,Butwal,Devinagar,27.77926,83.45459,8.835,Villa,4,2435,Fully Furnished,Good,wifi|parking|water|security,0.75,6,0.7,0.63,0.83,0.63,0.64,23000,33500
+NP-0720,2025,12,Lalitpur,Kupondole,27.61933,85.3598,5.587,House,4,1143,Fully Furnished,Good,wifi|parking|water|security,0.62,9,0.47,0.62,0.37,0.32,0.5,33000,45500
+NP-0721,2025,4,Pokhara,Mahendrapul,28.19084,83.96559,2.863,House,5,1030,Semi-Furnished,Average,wifi|parking|water|security,0.72,8,0.91,0.94,0.39,0.59,0.46,22500,31000
+NP-0722,2026,2,Biratnagar,Main Road,26.51333,87.30442,7.503,Flat,1,730,Fully Furnished,Average,wifi|parking|water|security,0.77,8,0.73,0.73,0.83,0.55,0.7,9000,13000
+NP-0723,2025,7,Biratnagar,Main Road,26.44619,87.26333,1.097,House,5,1166,Unfurnished,Excellent,wifi|parking|water|security,0.51,6,0.94,0.34,0.62,0.77,0.86,18000,25000
+NP-0724,2021,6,Pokhara,Mahendrapul,28.22198,84.03664,5.187,House,2,1732,Fully Furnished,Excellent,wifi|parking|water|security,0.38,7,0.57,0.54,0.33,0.49,0.5,39000,41500
+NP-0725,2024,5,Lalitpur,Jawalakhel,27.61616,85.32769,4.751,Apartment,2,1301,Fully Furnished,Excellent,wifi|parking|water|security,0.75,4,0.81,0.69,0.7,0.72,0.96,34000,43500
+NP-0726,2024,4,Kathmandu,Baneshwor,27.79716,85.34442,9.116,Flat,1,714,Semi-Furnished,Average,wifi|parking|water|security,0.41,9,0.64,0.89,0.53,0.53,0.46,17000,22000
+NP-0727,2022,12,Chitwan,Sauraha,27.5294,84.42847,7.324,Flat,2,551,Semi-Furnished,Excellent,wifi|parking|water|security,0.94,7,0.81,0.53,0.2,0.76,0.81,16500,18500
+NP-0728,2025,10,Butwal,Devinagar,27.69547,83.52194,7.268,Villa,5,3015,Unfurnished,Excellent,wifi|parking|water|security,0.72,6,0.5,0.43,0.83,0.69,0.52,24000,33000
+NP-0729,2023,3,Kathmandu,Balaju,27.7536,85.27794,6.077,Apartment,5,739,Fully Furnished,Excellent,wifi|parking|water|security,0.78,7,0.86,0.31,0.5,0.78,0.83,36500,44000
+NP-0730,2026,4,Butwal,Devinagar,27.73919,83.38226,7.826,Villa,3,2401,Fully Furnished,Good,wifi|parking|water|security,0.82,3,0.74,0.36,0.33,0.62,0.48,19500,28500
+NP-0731,2024,12,Pokhara,Mahendrapul,28.25406,83.97109,5.145,Villa,5,1989,Semi-Furnished,Average,wifi|parking|water|security,0.83,3,0.81,0.52,0.56,0.28,0.71,27000,35000
+NP-0732,2026,6,Bhaktapur,Durbar Square,27.7268,85.49014,8.59,House,4,874,Semi-Furnished,Excellent,wifi|parking|water|security,0.77,3,0.47,0.52,0.32,0.27,0.71,23000,33500
+NP-0733,2026,10,Lalitpur,Jawalakhel,27.69588,85.40068,8.543,House,2,1336,Fully Furnished,Excellent,wifi|parking|water|security,0.52,3,0.73,0.32,0.43,0.24,0.85,29000,42000
+NP-0734,2025,2,Biratnagar,Main Road,26.38962,87.31203,8.058,Villa,2,1975,Unfurnished,Excellent,wifi|parking|water|security,0.89,3,0.66,0.4,0.53,0.18,0.51,17000,23000
+NP-0735,2026,7,Butwal,Devinagar,27.67086,83.4197,4.293,Flat,3,883,Unfurnished,Good,wifi|parking|water|security,0.39,8,0.81,0.63,0.18,0.4,0.67,10500,15000
+NP-0736,2021,10,Kathmandu,Baneshwor,27.64842,85.35949,8.409,Apartment,3,1150,Unfurnished,Average,wifi|parking|water|security,0.8,7,0.43,0.67,0.2,0.77,0.6,27000,29000
+NP-0737,2025,7,Bhaktapur,Suryabinayak,27.61149,85.38252,8.092,House,5,1027,Unfurnished,Excellent,wifi|parking|water|security,0.43,4,0.41,0.77,0.37,0.43,0.48,25000,34000
+NP-0738,2026,12,Lalitpur,Kupondole,27.61756,85.31774,4.637,Villa,4,2254,Unfurnished,Average,wifi|parking|water|security,0.63,6,0.71,0.36,0.19,0.44,0.68,26500,38500
+NP-0739,2026,5,Butwal,Devinagar,27.7432,83.42304,5.408,Apartment,2,857,Unfurnished,Good,wifi|parking|water|security,0.52,4,0.5,0.57,0.74,0.2,0.57,9500,13500
+NP-0740,2026,12,Lalitpur,Kupondole,27.72168,85.31784,7.024,Flat,2,618,Fully Furnished,Good,wifi|parking|water|security,0.76,7,0.78,0.33,0.48,0.65,0.66,17000,24500
+NP-0741,2026,5,Chitwan,Sauraha,27.59834,84.29288,9.789,Flat,1,633,Semi-Furnished,Good,wifi|parking|water|security,0.48,7,0.62,0.81,0.58,0.21,0.8,9500,13500
+NP-0742,2023,2,Pokhara,Lakeside,28.27945,83.92433,9.816,Villa,4,2245,Semi-Furnished,Good,wifi|parking|water|security,0.36,4,0.67,0.89,0.63,0.29,0.74,33000,40000
+NP-0743,2026,5,Butwal,Devinagar,27.63775,83.38493,9.319,Villa,4,1898,Semi-Furnished,Excellent,wifi|parking|water|security,0.77,9,0.47,0.42,0.2,0.76,0.67,19500,28500
+NP-0744,2022,5,Chitwan,Sauraha,27.46352,84.32091,7.998,Apartment,5,783,Unfurnished,Excellent,wifi|parking|water|security,0.61,9,0.72,0.55,0.65,0.52,0.87,19000,21500
+NP-0745,2023,10,Chitwan,Bharatpur,27.46216,84.28769,9.922,Villa,5,2396,Semi-Furnished,Good,wifi|parking|water|security,0.8,3,0.89,0.44,0.22,0.19,0.61,32000,38500
+NP-0746,2025,8,Bhaktapur,Suryabinayak,27.62063,85.36467,8.516,House,2,1012,Unfurnished,Good,wifi|parking|water|security,0.89,8,0.54,0.57,0.76,0.3,0.46,15500,21500
+NP-0747,2026,8,Chitwan,Sauraha,27.47081,84.31613,7.491,House,2,813,Fully Furnished,Average,wifi|parking|water|security,0.71,8,0.65,0.56,0.33,0.5,0.42,14500,21000
+NP-0748,2026,5,Lalitpur,Kupondole,27.65003,85.37389,4.942,Apartment,3,1195,Semi-Furnished,Good,wifi|parking|water|security,0.43,7,0.68,0.49,0.82,0.67,0.84,22000,32000
+NP-0749,2024,3,Biratnagar,Main Road,26.42018,87.26123,3.745,Villa,3,2632,Fully Furnished,Good,wifi|parking|water|security,0.88,5,0.92,0.59,0.65,0.31,0.53,25000,32000
+NP-0750,2026,5,Biratnagar,Main Road,26.37298,87.2323,9.677,Apartment,3,949,Fully Furnished,Good,wifi|parking|water|security,0.69,4,0.85,0.62,0.76,0.68,0.74,14500,21500
+NP-0751,2026,11,Lalitpur,Patan,27.64999,85.30292,2.358,House,2,1251,Semi-Furnished,Good,wifi|parking|water|security,0.54,6,0.95,0.75,0.76,0.26,0.85,21000,31000
+NP-0752,2025,8,Chitwan,Bharatpur,27.55067,84.28303,7.415,Flat,2,859,Fully Furnished,Excellent,wifi|parking|water|security,0.87,4,0.8,0.37,0.34,0.27,0.89,17500,24000
+NP-0753,2026,3,Kathmandu,Thamel,27.7354,85.29526,3.478,Villa,3,1439,Fully Furnished,Good,wifi|parking|water|security,0.85,7,0.41,0.41,0.37,0.67,0.42,31500,46000
+NP-0754,2025,4,Chitwan,Bharatpur,27.45537,84.29411,10.116,Apartment,3,1234,Fully Furnished,Average,wifi|parking|water|security,0.89,6,0.65,0.6,0.21,0.35,0.82,19500,27000
+NP-0755,2023,10,Pokhara,Lakeside,28.28863,83.97838,8.816,House,5,1132,Unfurnished,Average,wifi|parking|water|security,0.81,9,0.51,0.92,0.49,0.62,0.82,22000,26500
+NP-0756,2024,2,Butwal,Devinagar,27.72795,83.37149,8.175,Flat,3,1025,Fully Furnished,Excellent,wifi|parking|water|security,0.56,5,0.74,0.48,0.15,0.84,0.74,19000,24500
+NP-0757,2022,6,Lalitpur,Kupondole,27.63622,85.32846,2.538,Villa,3,2410,Fully Furnished,Good,wifi|parking|water|security,0.76,5,0.8,0.86,0.67,0.62,0.56,45500,51500
+NP-0758,2024,5,Biratnagar,Main Road,26.4476,87.27365,0.575,Flat,1,1006,Unfurnished,Good,wifi|parking|water|security,0.86,6,0.62,0.79,0.47,0.55,0.62,10000,13000
+NP-0759,2026,12,Kathmandu,Baneshwor,27.67983,85.39605,8.221,Apartment,4,807,Semi-Furnished,Excellent,wifi|parking|water|security,0.93,4,0.75,0.82,0.15,0.41,0.94,30000,43500
+NP-0760,2021,4,Bhaktapur,Suryabinayak,27.6842,85.41448,2.104,Apartment,4,1107,Unfurnished,Average,wifi|parking|water|security,0.48,8,0.88,0.46,0.49,0.22,0.82,21500,23000
+NP-0761,2026,3,Lalitpur,Kupondole,27.669,85.27404,5.116,Villa,5,2628,Semi-Furnished,Excellent,wifi|parking|water|security,0.94,4,0.51,0.74,0.26,0.8,0.66,47000,68500
+NP-0762,2021,10,Chitwan,Bharatpur,27.50971,84.39076,4.201,Villa,5,1607,Semi-Furnished,Average,wifi|parking|water|security,0.59,9,0.91,0.61,0.24,0.59,0.7,28000,30000
+NP-0763,2025,7,Bhaktapur,Durbar Square,27.71271,85.42222,4.698,Flat,1,760,Fully Furnished,Good,wifi|parking|water|security,0.95,3,0.84,0.61,0.29,0.32,0.8,15500,21500
+NP-0764,2026,2,Biratnagar,Main Road,26.40457,87.34164,8.762,Villa,3,2902,Unfurnished,Excellent,wifi|parking|water|security,0.55,8,0.72,0.31,0.2,0.21,0.44,20500,30000
+NP-0765,2026,1,Chitwan,Bharatpur,27.53083,84.28386,6.938,Flat,3,832,Unfurnished,Average,wifi|parking|water|security,0.91,8,0.59,0.93,0.57,0.35,0.73,12000,17500
+NP-0766,2024,3,Bhaktapur,Suryabinayak,27.72946,85.4033,7.005,House,2,1141,Unfurnished,Good,wifi|parking|water|security,0.79,6,0.77,0.46,0.25,0.56,0.47,18500,24000
+NP-0767,2024,11,Bhaktapur,Durbar Square,27.6922,85.38458,5.038,Flat,3,1036,Semi-Furnished,Excellent,wifi|parking|water|security,0.59,9,0.87,0.27,0.23,0.45,0.54,25000,32000
+NP-0768,2026,4,Chitwan,Bharatpur,27.48842,84.34446,4.624,House,3,847,Unfurnished,Average,wifi|parking|water|security,0.41,4,0.75,0.34,0.7,0.26,0.87,10500,15500
+NP-0769,2023,9,Kathmandu,Baneshwor,27.66554,85.35357,6.44,House,2,810,Fully Furnished,Average,wifi|parking|water|security,0.54,3,0.41,0.39,0.75,0.51,0.77,25000,30000
+NP-0770,2022,5,Chitwan,Bharatpur,27.49794,84.41981,7.339,House,3,1419,Fully Furnished,Good,wifi|parking|water|security,0.39,4,0.64,0.5,0.76,0.16,0.69,25500,29000
+NP-0771,2024,6,Lalitpur,Jawalakhel,27.61537,85.27698,6.74,Villa,3,1838,Unfurnished,Average,wifi|parking|water|security,0.78,9,0.43,0.5,0.78,0.34,0.76,23000,29500
+NP-0772,2025,9,Pokhara,Lakeside,28.14384,84.05087,9.715,Apartment,2,699,Semi-Furnished,Good,wifi|parking|water|security,0.44,7,0.43,0.43,0.61,0.64,0.77,15000,20500
+NP-0773,2021,11,Kathmandu,Thamel,27.68658,85.31295,3.575,House,5,965,Unfurnished,Average,wifi|parking|water|security,0.52,9,0.9,0.83,0.68,0.36,0.82,33000,35000
+NP-0774,2025,6,Lalitpur,Jawalakhel,27.72006,85.35665,7.503,House,3,1029,Semi-Furnished,Excellent,wifi|parking|water|security,0.45,4,0.63,0.39,0.44,0.16,0.86,27500,38000
+NP-0775,2020,11,Pokhara,Lakeside,28.18597,84.05861,7.622,Flat,1,601,Unfurnished,Excellent,wifi|parking|water|security,0.38,8,0.77,0.68,0.53,0.4,0.5,16000,16000
+NP-0776,2022,3,Bhaktapur,Durbar Square,27.60065,85.43417,7.834,Flat,3,988,Unfurnished,Excellent,wifi|parking|water|security,0.35,7,0.9,0.36,0.64,0.6,0.96,22500,25500
+NP-0777,2025,1,Bhaktapur,Suryabinayak,27.74992,85.3503,11.758,Villa,4,1969,Unfurnished,Good,wifi|parking|water|security,0.83,4,0.56,0.89,0.65,0.59,0.66,25500,35000
+NP-0778,2025,3,Lalitpur,Kupondole,27.6593,85.28664,3.749,Flat,1,620,Unfurnished,Excellent,wifi|parking|water|security,0.59,6,0.75,0.68,0.19,0.76,0.86,14000,19500
+NP-0779,2026,10,Chitwan,Sauraha,27.50753,84.31176,4.824,House,2,918,Unfurnished,Average,wifi|parking|water|security,0.68,4,0.62,0.64,0.74,0.47,0.97,10500,15000
+NP-0780,2024,9,Butwal,Devinagar,27.7131,83.45047,1.472,House,4,1543,Fully Furnished,Excellent,wifi|parking|water|security,0.73,3,0.8,0.35,0.53,0.43,0.71,23500,30000
+NP-0781,2021,1,Biratnagar,Main Road,26.50414,87.20502,8.783,Flat,1,1037,Unfurnished,Average,wifi|parking|water|security,0.81,9,0.87,0.54,0.25,0.22,0.48,11500,12500
+NP-0782,2026,12,Butwal,Devinagar,27.69253,83.39538,5.276,Flat,3,782,Semi-Furnished,Good,wifi|parking|water|security,0.55,8,0.84,0.51,0.25,0.75,0.55,11500,17000
+NP-0783,2023,6,Biratnagar,Main Road,26.49353,87.25387,4.899,House,3,1681,Unfurnished,Average,wifi|parking|water|security,0.64,5,0.5,0.27,0.16,0.85,0.41,16000,19500
+NP-0784,2023,11,Butwal,Devinagar,27.7425,83.46289,4.939,Apartment,5,623,Unfurnished,Good,wifi|parking|water|security,0.35,3,0.51,0.49,0.81,0.29,0.91,12500,15000
+NP-0785,2024,10,Bhaktapur,Suryabinayak,27.69142,85.36445,6.824,House,2,1049,Unfurnished,Excellent,wifi|parking|water|security,0.45,7,0.73,0.68,0.35,0.32,0.4,19500,25000
+NP-0786,2024,9,Butwal,Devinagar,27.63162,83.4777,8.135,Flat,3,637,Unfurnished,Excellent,wifi|parking|water|security,0.86,5,0.47,0.36,0.4,0.65,0.49,11500,15000
+NP-0787,2025,11,Biratnagar,Main Road,26.41819,87.32546,6.565,Flat,2,739,Fully Furnished,Excellent,wifi|parking|water|security,0.47,6,0.8,0.74,0.62,0.35,0.55,15500,21500
+NP-0788,2026,11,Biratnagar,Main Road,26.45175,87.21402,5.752,Flat,1,510,Semi-Furnished,Average,wifi|parking|water|security,0.83,3,0.87,0.58,0.39,0.77,0.84,8000,10500
+NP-0789,2024,12,Bhaktapur,Suryabinayak,27.61536,85.37687,8.09,Apartment,2,788,Semi-Furnished,Excellent,wifi|parking|water|security,0.82,4,0.74,0.65,0.3,0.51,0.57,21500,27500
+NP-0790,2026,8,Chitwan,Sauraha,27.46883,84.28193,9.784,House,3,1039,Fully Furnished,Average,wifi|parking|water|security,0.86,9,0.46,0.48,0.63,0.38,0.77,16000,23000
+NP-0791,2020,2,Pokhara,Lakeside,28.1963,83.97099,2.059,Villa,5,2434,Unfurnished,Excellent,wifi|parking|water|security,0.36,8,0.62,0.43,0.84,0.18,0.83,38500,38500
+NP-0792,2026,4,Pokhara,Lakeside,28.27614,83.94129,8.578,Apartment,3,1164,Unfurnished,Average,wifi|parking|water|security,0.43,5,0.78,0.65,0.36,0.56,0.4,15000,22000
+NP-0793,2023,8,Kathmandu,Thamel,27.73417,85.25224,7.311,House,5,1082,Fully Furnished,Good,wifi|parking|water|security,0.37,4,0.84,0.33,0.42,0.34,0.8,40000,48500
+NP-0794,2022,11,Kathmandu,Kalanki,27.79413,85.39436,11.005,Villa,2,1965,Semi-Furnished,Excellent,wifi|parking|water|security,0.73,5,0.6,0.87,0.81,0.5,0.45,39500,45000
+NP-0795,2025,12,Lalitpur,Jawalakhel,27.61422,85.28316,6.427,House,4,1736,Unfurnished,Average,wifi|parking|water|security,0.56,8,0.91,0.93,0.7,0.39,0.6,27500,38000
+NP-0796,2026,1,Kathmandu,Kalanki,27.78595,85.29147,8.288,Apartment,3,675,Semi-Furnished,Excellent,wifi|parking|water|security,0.67,3,0.75,0.29,0.6,0.35,0.69,21500,31500
+NP-0797,2021,10,Chitwan,Bharatpur,27.59512,84.35993,7.363,Apartment,2,1283,Fully Furnished,Good,wifi|parking|water|security,0.53,7,0.49,0.3,0.32,0.67,0.59,22500,24000
+NP-0798,2025,3,Kathmandu,Baneshwor,27.70119,85.2754,5.104,House,2,1170,Semi-Furnished,Excellent,wifi|parking|water|security,0.67,8,0.45,0.47,0.33,0.7,0.8,28500,39000
+NP-0799,2024,3,Butwal,Devinagar,27.72433,83.48362,4.405,Flat,2,867,Semi-Furnished,Good,wifi|parking|water|security,0.39,4,0.83,0.69,0.49,0.37,0.94,12500,16000
+NP-0800,2024,7,Pokhara,Mahendrapul,28.20053,83.96742,2.048,Flat,1,694,Unfurnished,Good,wifi|parking|water|security,0.78,7,0.52,0.88,0.84,0.54,0.46,11500,14500
+NP-0801,2023,3,Lalitpur,Patan,27.58757,85.24938,10.854,Villa,4,3003,Fully Furnished,Good,wifi|parking|water|security,0.37,8,0.9,0.32,0.24,0.76,0.76,52500,63500
+NP-0802,2023,2,Lalitpur,Patan,27.66185,85.33978,1.523,Flat,3,577,Semi-Furnished,Good,wifi|parking|water|security,0.46,6,0.91,0.93,0.33,0.21,0.96,21000,25500
+NP-0803,2023,7,Butwal,Devinagar,27.66754,83.50986,7.055,Villa,5,1749,Fully Furnished,Average,wifi|parking|water|security,0.95,4,0.72,0.54,0.62,0.26,0.8,23500,28500
+NP-0804,2023,2,Butwal,Devinagar,27.62226,83.46994,8.903,Apartment,4,1310,Semi-Furnished,Average,wifi|parking|water|security,0.62,4,0.88,0.32,0.26,0.16,0.52,17500,21000
+NP-0805,2021,2,Lalitpur,Kupondole,27.60324,85.26486,8.54,House,5,1534,Semi-Furnished,Excellent,wifi|parking|water|security,0.84,9,0.92,0.79,0.17,0.35,0.65,54500,58000
+NP-0806,2025,7,Chitwan,Sauraha,27.46557,84.31828,7.903,House,2,812,Unfurnished,Average,wifi|parking|water|security,0.94,5,0.72,0.42,0.76,0.73,0.94,11000,15000
+NP-0807,2025,4,Kathmandu,Thamel,27.73989,85.31684,2.619,Apartment,3,647,Semi-Furnished,Excellent,wifi|parking|water|security,0.59,7,0.62,0.78,0.79,0.61,0.44,23000,31500
+NP-0808,2023,6,Kathmandu,Thamel,27.6969,85.28747,4.246,Apartment,2,707,Unfurnished,Excellent,wifi|parking|water|security,0.87,3,0.46,0.46,0.74,0.71,0.87,21000,25500
+NP-0809,2026,6,Kathmandu,Balaju,27.68309,85.34511,4.325,Villa,3,3136,Semi-Furnished,Excellent,wifi|parking|water|security,0.48,3,0.59,0.78,0.2,0.74,0.98,46500,67500
+NP-0810,2026,6,Bhaktapur,Suryabinayak,27.62304,85.46897,6.582,Apartment,5,995,Unfurnished,Good,wifi|parking|water|security,0.48,7,0.89,0.82,0.76,0.26,0.78,18500,27000
+NP-0811,2022,6,Biratnagar,Main Road,26.47682,87.29934,3.851,Apartment,5,1317,Unfurnished,Good,wifi|parking|water|security,0.75,7,0.67,0.37,0.41,0.69,0.78,19000,21500
+NP-0812,2020,3,Lalitpur,Kupondole,27.65188,85.29696,2.839,Apartment,4,1210,Semi-Furnished,Good,wifi|parking|water|security,0.95,8,0.67,0.73,0.84,0.74,0.45,39500,39500
+NP-0813,2023,9,Bhaktapur,Durbar Square,27.64203,85.39276,4.867,Villa,2,2188,Fully Furnished,Excellent,wifi|parking|water|security,0.41,5,0.62,0.41,0.76,0.18,0.81,34000,41000
+NP-0814,2022,1,Butwal,Devinagar,27.6306,83.39593,9.282,Apartment,5,1183,Semi-Furnished,Excellent,wifi|parking|water|security,0.77,8,0.68,0.93,0.23,0.66,0.95,25000,28500
+NP-0815,2024,1,Lalitpur,Jawalakhel,27.65557,85.33324,0.915,House,4,1513,Fully Furnished,Excellent,wifi|parking|water|security,0.43,7,0.49,0.4,0.66,0.82,0.62,41000,52500
+NP-0816,2020,11,Kathmandu,Kalanki,27.65661,85.38857,9.263,Flat,2,1027,Unfurnished,Good,wifi|parking|water|security,0.56,8,0.82,0.46,0.72,0.39,0.55,27000,27000
+NP-0817,2020,11,Lalitpur,Jawalakhel,27.69184,85.39218,7.593,Apartment,2,1049,Unfurnished,Average,wifi|parking|water|security,0.39,9,0.92,0.31,0.44,0.6,0.83,21500,21500
+NP-0818,2025,3,Chitwan,Bharatpur,27.51955,84.3487,1.192,Apartment,4,1068,Unfurnished,Excellent,wifi|parking|water|security,0.44,9,0.44,0.55,0.6,0.64,0.48,17000,23500
+NP-0819,2026,11,Butwal,Devinagar,27.66644,83.50367,6.607,House,3,1600,Semi-Furnished,Good,wifi|parking|water|security,0.73,3,0.93,0.29,0.22,0.53,0.41,16000,23500
+NP-0820,2021,3,Biratnagar,Main Road,26.43796,87.32058,5.118,House,2,1635,Fully Furnished,Average,wifi|parking|water|security,0.68,5,0.7,0.3,0.8,0.55,0.81,19500,21000
+NP-0821,2021,7,Pokhara,Lakeside,28.17987,83.94706,5.019,Flat,3,617,Semi-Furnished,Average,wifi|parking|water|security,0.36,6,0.7,0.46,0.22,0.66,0.52,18500,19500
+NP-0822,2025,8,Bhaktapur,Suryabinayak,27.66726,85.36789,6.111,Villa,2,1847,Unfurnished,Excellent,wifi|parking|water|security,0.47,9,0.64,0.68,0.33,0.32,0.59,22500,30500
+NP-0823,2022,4,Chitwan,Sauraha,27.49082,84.41449,7.312,House,4,1554,Fully Furnished,Good,wifi|parking|water|security,0.9,6,0.75,0.53,0.67,0.56,0.77,30500,34500
+NP-0824,2025,10,Lalitpur,Kupondole,27.67755,85.40276,7.965,Villa,2,2248,Semi-Furnished,Good,wifi|parking|water|security,0.59,4,0.63,0.56,0.8,0.26,0.79,27000,37000
+NP-0825,2020,9,Lalitpur,Patan,27.69628,85.36756,5.932,Flat,1,924,Semi-Furnished,Excellent,wifi|parking|water|security,0.64,3,0.88,0.75,0.54,0.73,0.81,26000,26000
+NP-0826,2026,12,Biratnagar,Main Road,26.51635,87.23941,7.798,Flat,1,619,Unfurnished,Good,wifi|parking|water|security,0.67,8,0.65,0.43,0.51,0.48,0.77,8000,10000
+NP-0827,2026,3,Bhaktapur,Durbar Square,27.59431,85.44686,8.692,Apartment,4,888,Fully Furnished,Average,wifi|parking|water|security,0.95,3,0.75,0.62,0.24,0.18,0.76,21000,30500
+NP-0828,2026,2,Bhaktapur,Durbar Square,27.69342,85.44383,2.85,House,4,1439,Semi-Furnished,Good,wifi|parking|water|security,0.38,5,0.85,0.61,0.64,0.16,0.95,24000,35000
+NP-0829,2024,2,Kathmandu,Kalanki,27.65183,85.28682,8.139,House,5,1275,Semi-Furnished,Average,wifi|parking|water|security,0.38,8,0.72,0.57,0.3,0.65,0.75,33500,43000
+NP-0830,2025,2,Pokhara,Mahendrapul,28.21271,83.95683,2.84,Flat,2,803,Semi-Furnished,Average,wifi|parking|water|security,0.61,3,0.82,0.28,0.72,0.57,0.55,12500,17000
+NP-0831,2026,2,Biratnagar,Main Road,26.45091,87.24023,3.148,Apartment,4,919,Semi-Furnished,Average,wifi|parking|water|security,0.76,5,0.46,0.26,0.54,0.3,0.63,12500,18500
+NP-0832,2025,7,Chitwan,Bharatpur,27.4565,84.35741,8.079,Apartment,3,1007,Fully Furnished,Average,wifi|parking|water|security,0.8,8,0.64,0.46,0.5,0.55,0.89,16500,22500
+NP-0833,2026,5,Pokhara,Lakeside,28.18431,83.91023,7.904,House,2,1237,Fully Furnished,Average,wifi|parking|water|security,0.45,4,0.88,0.29,0.74,0.46,0.69,19000,27500
+NP-0834,2026,7,Chitwan,Sauraha,27.60856,84.33336,9.071,House,5,1699,Semi-Furnished,Average,wifi|parking|water|security,0.49,4,0.87,0.31,0.37,0.63,0.95,20500,30000
+NP-0835,2024,4,Kathmandu,Balaju,27.71598,85.25927,6.373,House,4,794,Semi-Furnished,Average,wifi|parking|water|security,0.44,9,0.77,0.73,0.36,0.82,0.54,26500,34000
+NP-0836,2026,8,Butwal,Devinagar,27.74843,83.44418,5.4,Flat,1,784,Semi-Furnished,Excellent,wifi|parking|water|security,0.68,9,0.88,0.55,0.26,0.33,0.71,9500,13500
+NP-0837,2026,12,Lalitpur,Jawalakhel,27.68221,85.33011,2.656,Villa,4,1621,Semi-Furnished,Good,wifi|parking|water|security,0.65,8,0.43,0.86,0.49,0.49,0.71,30000,43500
+NP-0838,2026,11,Pokhara,Mahendrapul,28.17638,84.02716,5.499,Apartment,5,849,Unfurnished,Excellent,wifi|parking|water|security,0.61,7,0.59,0.7,0.3,0.65,0.83,20000,29500
+NP-0839,2025,5,Lalitpur,Jawalakhel,27.61644,85.25706,8.16,Flat,1,647,Fully Furnished,Good,wifi|parking|water|security,0.45,5,0.88,0.7,0.45,0.71,0.8,17000,23000
+NP-0840,2026,5,Biratnagar,Main Road,26.45069,87.28679,1.506,Apartment,3,697,Semi-Furnished,Excellent,wifi|parking|water|security,0.61,9,0.4,0.76,0.67,0.17,0.95,13500,20000
+NP-0841,2023,8,Lalitpur,Jawalakhel,27.6245,85.36386,5.425,Apartment,2,1358,Unfurnished,Good,wifi|parking|water|security,0.48,6,0.85,0.9,0.74,0.29,0.46,24500,29500
+NP-0842,2026,8,Kathmandu,Balaju,27.70847,85.36701,4.343,Flat,1,604,Unfurnished,Excellent,wifi|parking|water|security,0.87,4,0.78,0.86,0.62,0.3,0.9,14500,21500
+NP-0843,2023,10,Kathmandu,Baneshwor,27.71897,85.30457,1.922,Apartment,5,632,Unfurnished,Average,wifi|parking|water|security,0.61,7,0.65,0.69,0.45,0.2,0.55,23000,27500
+NP-0844,2025,5,Biratnagar,Main Road,26.43823,87.3088,4.01,Apartment,5,742,Fully Furnished,Average,wifi|parking|water|security,0.56,5,0.46,0.77,0.63,0.48,0.97,17000,23000
+NP-0845,2026,8,Butwal,Devinagar,27.75009,83.50608,7.96,House,5,1201,Unfurnished,Average,wifi|parking|water|security,0.66,6,0.77,0.49,0.66,0.36,0.7,13500,19500
+NP-0846,2026,12,Bhaktapur,Suryabinayak,27.71441,85.36357,8.113,Flat,3,1059,Semi-Furnished,Good,wifi|parking|water|security,0.92,4,0.75,0.3,0.73,0.48,0.88,18500,27000
+NP-0847,2025,5,Kathmandu,Kalanki,27.64321,85.31278,8.302,Apartment,3,755,Semi-Furnished,Excellent,wifi|parking|water|security,0.87,8,0.72,0.5,0.38,0.67,0.63,27000,37000
+NP-0848,2026,5,Lalitpur,Patan,27.68004,85.27521,5.416,House,4,1485,Unfurnished,Excellent,wifi|parking|water|security,0.77,9,0.75,0.53,0.56,0.42,0.87,29000,42000
+NP-0849,2025,6,Kathmandu,Baneshwor,27.71289,85.39213,6.724,House,4,1683,Semi-Furnished,Excellent,wifi|parking|water|security,0.55,4,0.77,0.81,0.75,0.77,0.95,40500,55500
+NP-0850,2025,2,Lalitpur,Jawalakhel,27.72728,85.31637,7.658,Villa,4,2447,Semi-Furnished,Excellent,wifi|parking|water|security,0.55,8,0.67,0.28,0.79,0.35,0.97,41000,56000
