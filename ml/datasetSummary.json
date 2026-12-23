@@ -1,0 +1,158 @@
+{
+  "data_provenance": "synthetic_demo",
+  "period": "2020–2026",
+  "total_listings": 850,
+  "avg_rent_npr": 22895,
+  "avg_rent_2026_npr": 29356,
+  "median_rent_npr": 21000,
+  "median_rent_2026_npr": 27500,
+  "min_rent_npr": 8000,
+  "max_rent_npr": 62500,
+  "annual_inflation_rate": 0.065,
+  "rent_by_year": [
+    {
+      "year": 2020,
+      "count": 30,
+      "avg_rent_npr": 29350
+    },
+    {
+      "year": 2021,
+      "count": 53,
+      "avg_rent_npr": 30453
+    },
+    {
+      "year": 2022,
+      "count": 90,
+      "avg_rent_npr": 26444
+    },
+    {
+      "year": 2023,
+      "count": 103,
+      "avg_rent_npr": 24888
+    },
+    {
+      "year": 2024,
+      "count": 162,
+      "avg_rent_npr": 22552
+    },
+    {
+      "year": 2025,
+      "count": 188,
+      "avg_rent_npr": 21077
+    },
+    {
+      "year": 2026,
+      "count": 224,
+      "avg_rent_npr": 19674
+    }
+  ],
+  "rent_trend_2026": [
+    {
+      "year": 2020,
+      "count": 30,
+      "avg_rent_npr": 29350
+    },
+    {
+      "year": 2021,
+      "count": 53,
+      "avg_rent_npr": 32443
+    },
+    {
+      "year": 2022,
+      "count": 90,
+      "avg_rent_npr": 30011
+    },
+    {
+      "year": 2023,
+      "count": 103,
+      "avg_rent_npr": 30073
+    },
+    {
+      "year": 2024,
+      "count": 162,
+      "avg_rent_npr": 28988
+    },
+    {
+      "year": 2025,
+      "count": 188,
+      "avg_rent_npr": 28880
+    },
+    {
+      "year": 2026,
+      "count": 224,
+      "avg_rent_npr": 28699
+    }
+  ],
+  "rent_by_type": [
+    {
+      "property_type": "Villa",
+      "count": 205,
+      "avg_rent_npr": 30415,
+      "avg_rent_2026_npr": 38605
+    },
+    {
+      "property_type": "House",
+      "count": 207,
+      "avg_rent_npr": 24215,
+      "avg_rent_2026_npr": 31478
+    },
+    {
+      "property_type": "Apartment",
+      "count": 230,
+      "avg_rent_npr": 21511,
+      "avg_rent_2026_npr": 27365
+    },
+    {
+      "property_type": "Flat",
+      "count": 208,
+      "avg_rent_npr": 15702,
+      "avg_rent_2026_npr": 20329
+    }
+  ],
+  "rent_by_city": [
+    {
+      "city": "Kathmandu",
+      "count": 113,
+      "avg_rent_npr": 31243,
+      "avg_rent_2026_npr": 39947
+    },
+    {
+      "city": "Lalitpur",
+      "count": 126,
+      "avg_rent_npr": 28944,
+      "avg_rent_2026_npr": 37222
+    },
+    {
+      "city": "Pokhara",
+      "count": 122,
+      "avg_rent_npr": 23545,
+      "avg_rent_2026_npr": 29934
+    },
+    {
+      "city": "Bhaktapur",
+      "count": 123,
+      "avg_rent_npr": 23313,
+      "avg_rent_2026_npr": 29821
+    },
+    {
+      "city": "Chitwan",
+      "count": 112,
+      "avg_rent_npr": 20384,
+      "avg_rent_2026_npr": 25924
+    },
+    {
+      "city": "Biratnagar",
+      "count": 122,
+      "avg_rent_npr": 17709,
+      "avg_rent_2026_npr": 23107
+    },
+    {
+      "city": "Butwal",
+      "count": 132,
+      "avg_rent_npr": 15909,
+      "avg_rent_2026_npr": 20500
+    }
+  ],
+  "generated_at": "2026-05-21T04:50:32.048Z",
+  "source_file": "backend/ml/data/nepal_rentals.csv"
+}

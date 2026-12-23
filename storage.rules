@@ -1,0 +1,58 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn() &&
+        firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) &&
+        firestore.get(/databases/(default)/documents/users/$(request.auth.uid))
+          .data.get('role', 'tenant') == 'admin';
+    }
+
+    match /listing-images/{uid}/{imageId} {
+      allow read: if true;
+      allow write: if signedIn() &&
+        (request.auth.uid == uid || isAdmin() || request.auth.token.operator == true) &&
+        (
+          request.resource == null ||
+          (request.resource.size <= 5 * 1024 * 1024 &&
+            request.resource.contentType.matches('image/(jpeg|png|webp)'))
+        );
+    }
+
+    match /payment-proofs/{uid}/{bookingId}/{fileName} {
+      function bookingPath() {
+        return /databases/(default)/documents/bookings/$(bookingId);
+      }
+
+      function bookingExists() {
+        return firestore.exists(bookingPath());
+      }
+
+      function ownsBooking() {
+        return signedIn() &&
+          request.auth.uid == uid &&
+          bookingExists() &&
+          firestore.get(bookingPath()).data.userId == uid;
+      }
+
+      allow read: if ownsBooking() ||
+        (signedIn() && request.auth.token.operator == true);
+      allow write: if ownsBooking() &&
+        firestore.get(bookingPath()).data.status in ['Awaiting Payment', 'Rejected'] &&
+        (
+          request.resource == null ||
+          (
+            request.resource.size > 0 &&
+            request.resource.size <= 10 * 1024 * 1024 &&
+            request.resource.contentType.matches('image/(jpeg|png|webp)') &&
+            request.resource.metadata.userId == uid &&
+            request.resource.metadata.bookingId == bookingId
+          )
+        );
+    }
+  }
+}

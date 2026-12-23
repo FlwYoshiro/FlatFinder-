@@ -1,0 +1,272 @@
+{
+  "version": 3,
+  "data_provenance": "synthetic_demo",
+  "dataset_period": "2020-2026",
+  "dataset_size": 850,
+  "dataset_summary": {
+    "period": "2020–2026",
+    "total_listings": 850,
+    "avg_rent_npr": 22895,
+    "avg_rent_2026_npr": 29356,
+    "annual_inflation_rate": 0.065,
+    "rent_by_year": [
+      {
+        "year": 2020,
+        "count": 30,
+        "avg_rent_npr": 29350
+      },
+      {
+        "year": 2021,
+        "count": 53,
+        "avg_rent_npr": 30453
+      },
+      {
+        "year": 2022,
+        "count": 90,
+        "avg_rent_npr": 26444
+      },
+      {
+        "year": 2023,
+        "count": 103,
+        "avg_rent_npr": 24888
+      },
+      {
+        "year": 2024,
+        "count": 162,
+        "avg_rent_npr": 22552
+      },
+      {
+        "year": 2025,
+        "count": 188,
+        "avg_rent_npr": 21077
+      },
+      {
+        "year": 2026,
+        "count": 224,
+        "avg_rent_npr": 19674
+      }
+    ],
+    "rent_trend_2026": [
+      {
+        "year": 2020,
+        "count": 30,
+        "avg_rent_npr": 29350
+      },
+      {
+        "year": 2021,
+        "count": 53,
+        "avg_rent_npr": 32443
+      },
+      {
+        "year": 2022,
+        "count": 90,
+        "avg_rent_npr": 30011
+      },
+      {
+        "year": 2023,
+        "count": 103,
+        "avg_rent_npr": 30073
+      },
+      {
+        "year": 2024,
+        "count": 162,
+        "avg_rent_npr": 28988
+      },
+      {
+        "year": 2025,
+        "count": 188,
+        "avg_rent_npr": 28880
+      },
+      {
+        "year": 2026,
+        "count": 224,
+        "avg_rent_npr": 28699
+      }
+    ],
+    "rent_by_type": [
+      {
+        "property_type": "House",
+        "avg_rent_npr": 24215
+      },
+      {
+        "property_type": "Villa",
+        "avg_rent_npr": 30415
+      },
+      {
+        "property_type": "Flat",
+        "avg_rent_npr": 15702
+      },
+      {
+        "property_type": "Apartment",
+        "avg_rent_npr": 21511
+      }
+    ],
+    "generated_at": "2026-05-20T17:13:20.061Z"
+  },
+  "best_model": "linear_regression",
+  "metrics": [
+    {
+      "model": "linear_regression",
+      "rmse": 6168.36,
+      "mae": 4779.36,
+      "r2": 0.5964
+    },
+    {
+      "model": "random_forest",
+      "rmse": 7286.18,
+      "mae": 5456.08,
+      "r2": 0.4368
+    },
+    {
+      "model": "xgboost",
+      "rmse": 6875.95,
+      "mae": 5270.25,
+      "r2": 0.4984
+    }
+  ],
+  "feature_cols": [
+    "distance_from_center_km",
+    "rooms",
+    "area_sqft",
+    "amenity_score",
+    "nearby_facilities",
+    "demand_index",
+    "availability",
+    "booking_frequency",
+    "location_popularity",
+    "furnishing_score",
+    "condition_score",
+    "type_score"
+  ],
+  "linear_regression": {
+    "feature_names": [
+      "distance_from_center_km",
+      "rooms",
+      "area_sqft",
+      "amenity_score",
+      "nearby_facilities",
+      "demand_index",
+      "availability",
+      "booking_frequency",
+      "location_popularity",
+      "furnishing_score",
+      "condition_score",
+      "type_score",
+      "listing_year_index",
+      "city_Kathmandu",
+      "city_Lalitpur",
+      "city_Bhaktapur",
+      "city_Pokhara",
+      "city_Biratnagar",
+      "city_Chitwan",
+      "city_Butwal",
+      "type_House",
+      "type_Villa",
+      "type_Flat",
+      "type_Apartment"
+    ],
+    "coefficients": [
+      0.0037102712277355316,
+      0.2269792289238648,
+      0.0006325491172452412,
+      0.012346250902132315,
+      -0.011560719433132026,
+      0.4342809107875456,
+      -0.2524133560181793,
+      -0.078324267017929,
+      0.09699920312053006,
+      0.36136140631615665,
+      0.24967050511956262,
+      0.058052657558268043,
+      -0.16701531533795488,
+      0.8506331625707381,
+      0.5980247132784388,
+      0.13632945920338607,
+      0.04914545100012767,
+      -0.569333240993281,
+      -0.32226583639099626,
+      -0.6831718968813385,
+      0.08643376480335294,
+      0.014831869382204347,
+      -0.07891557796659374,
+      -0.020529409809298738
+    ],
+    "intercept": 3444.6835786950396,
+    "scaler_mean": [
+      6.356431764705871,
+      3.090588235294118,
+      1331.5094117647059,
+      0.6390588235294123,
+      0.6770588235294123,
+      0.5995999999999992,
+      0.4961647058823533,
+      0.4924588235294117,
+      0.6881176470588253,
+      0.9776470588235294,
+      2.052941176470588,
+      3.065176470588236,
+      4.087058823529412,
+      0.13294117647058823,
+      0.14823529411764705,
+      0.14470588235294118,
+      0.14352941176470588,
+      0.14352941176470588,
+      0.13176470588235295,
+      0.15529411764705883,
+      0.24352941176470588,
+      0.2411764705882353,
+      0.2447058823529412,
+      0.27058823529411763
+    ],
+    "scaler_std": [
+      2.417861277230805,
+      1.2300285534143258,
+      663.6233698192385,
+      0.17314681651478359,
+      0.15616298822939315,
+      0.19582964986106138,
+      0.20283199927722395,
+      0.19665604807804601,
+      0.1690318043004095,
+      0.8120962664738478,
+      0.8150190521474485,
+      0.48150404497648747,
+      1.714147926576597,
+      0.3395111486670286,
+      0.3553330714913839,
+      0.35180405052443037,
+      0.3506119218212404,
+      0.3506119218212405,
+      0.3382347826083057,
+      0.3621848349548635,
+      0.42921187934427385,
+      0.4277971255429806,
+      0.42991268124447185,
+      0.44426370796468856
+    ]
+  },
+  "city_centers": {
+    "Kathmandu": [
+      27.7172,
+      85.324
+    ],
+    "Lalitpur": [
+      27.6588,
+      85.3247
+    ],
+    "Bhaktapur": [
+      27.671,
+      85.4298
+    ],
+    "Pokhara": [
+      28.2096,
+      83.9856
+    ],
+    "Biratnagar": [
+      26.4525,
+      87.2718
+    ]
+  },
+  "trained_at": "2026-05-20T17:13:20.198Z",
+  "trainer": "node"
+}
