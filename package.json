@@ -25,7 +25,7 @@
     "test:provenance": "node testing/dataProvenanceTests.js",
     "test:advance-payment": "node testing/advancePaymentTests.js",
     "test:booking-workflow": "node testing/bookingWorkflowTests.js",
-    "ml:regenerate": "node scripts/trainModels.js",
+    "ml:regenerate": "node scripts/generateDataset.js && node scripts/trainModels.js",
     "ml:regenerate:demo": "node scripts/generateDataset.js --overwrite && node scripts/trainModels.js --allow-synthetic",
     "seed:firestore": "node scripts/seedFirestore.js",
     "seed:firestore:demo": "node scripts/seedFirestore.js --allow-synthetic"
